@@ -543,7 +543,10 @@ function LandingPage(page) {
   const serviceParam = encodeURIComponent(page.title);
   const directAnswer = page.directAnswer ? '<section class="insight-answer-box landing-answer-box reveal" aria-labelledby="landingDirectAnswerTitle"><div>' + icon('Lightbulb', 28) + '<h2 id="landingDirectAnswerTitle">先直接回答</h2></div><p>' + page.directAnswer + '</p></section>' : '';
   const evidence = page.evidence ? '<section class="insight-evidence landing-evidence reveal" aria-labelledby="landingEvidenceTitle"><span>判断依据与边界</span><h2 id="landingEvidenceTitle">这项服务依据什么判断？</h2><dl><div><dt>判断依据</dt><dd>' + page.evidence.basis + '</dd></div><div><dt>适用范围</dt><dd>' + page.evidence.scope + '</dd></div><div><dt>使用限制</dt><dd>' + page.evidence.limits + '</dd></div></dl></section>' : '';
+  const geoIntro = page.slug === 'geo-consulting' ? geoReportPreview() +
+    '<section class="section"><div class="container narrow-container"><h2>一份基础报告，能帮你看清什么？</h2><p>免费基础报告基于品牌公开信息，梳理品牌事实、官网和搜索入口，给出优先行动建议。发送品牌名称、官网或店铺链接、主要平台和目标市场即可开始；需要深入实施或持续监测时，再另行确认范围。</p><h3>以品沐自身为例</h3><p>2026年11月的一次公开问题实测中，某 AI 回答把 GEO 说成品沐自创。这个例子提示我们：即使品牌被提及，服务定义也可能被误解。建议先检查官网和公开资料对 GEO 的解释是否清楚，再用相同问题记录后续回答；目前不能据此宣称错误已经消除。</p><p><a class="text-link" href="/cases/chenpi-brand-geo-diagnosis/">查看陈皮品牌的诊断与规划案例 ↗</a></p><p><a class="btn btn-primary" data-event="report_open" href="/contact/?service=geo-report">免费领取品牌 GEO 基础报告</a></p><p><a class="text-link" href="/services/ecommerce-diagnosis/">也可以先聊店铺经营问题 ↗</a></p></div></section>' : '';
   return PageHero(page.title, page.subtitle, false, '<div class="lead-keywords">' + intent + '</div>') +
+    geoIntro +
     '<section class="section landing-section"><div class="container landing-layout"><div class="landing-main">' +
     directAnswer + evidence +
     '<div class="reveal detail-block"><div class="detail-title">' + icon('Search', 24) + '<h2>你可能正遇到这些问题</h2></div><ul>' + pain + '</ul></div>' +
@@ -552,7 +555,7 @@ function LandingPage(page) {
     RelatedLeadSection(page) +
     '<div class="reveal detail-block"><div class="detail-title">' + icon('ShieldCheck', 24) + '<h2>合作边界说明</h2></div><p>品沐不做“保证增长”“百分百提升”这类绝对承诺。我们更重视诊断依据、行动优先级、执行节奏和复盘机制，帮助品牌提高增长决策的清晰度和确定性。</p></div>' +
     '</div><aside class="landing-aside"><div class="aside-card reveal"><h2>适合先做什么？</h2><p>' + page.proof + '</p><a class="btn btn-primary" href="' + localizeHref('/contact/?service=' + serviceParam) + '"><span>预约基础诊断</span></a></div><div class="aside-card reveal"><h2>联系方式</h2><p>' + SITE.contactLabel + '</p><p>' + SITE.contactNote + '</p></div></aside></div></section>' +
-    (page.slug === 'geo-consulting' ? GeoServiceModulesSection() + geoReportPreview() : '') + ProofSection() +
+    (page.slug === 'geo-consulting' ? GeoServiceModulesSection() : '') + ProofSection() +
     '<section class="section cases-preview"><div class="container">' + SectionIntro('相关项目经验', '先看相似问题如何被拆解，再判断是否适合预约一次基础诊断。') + '<div class="home-case-grid">' + related + '</div></div></section>' +
     '<section class="section faq-section"><div class="container narrow-container">' + SectionIntro('常见问题') + '<div class="faq-list">' + faqs + '</div></div></section>' +
     CtaBand('想判断这个问题是否值得优先解决？', '预约一次基础诊断，我们会从平台、商品、流量、转化和团队执行五个维度先帮你看清楚。', '预约基础诊断');
