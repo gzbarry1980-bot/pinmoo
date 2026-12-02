@@ -18,7 +18,7 @@ test('new articles and old updates retain separate URLs and factual boundaries',
     assert.equal(item.authorType, 'Organization');
     assert.equal(item.faqs.length, 0);
     assert.ok(item.disclosure.includes('AI参与'));
-    assert.equal(item.updated, '2026-10-25');
+    assert.equal(item.updated, source.slug === 'ecommerce-coaching-pilot-working-methods' ? '2026-12-01' : '2026-10-25');
     assert.ok(pageIds.includes('insights-' + item.slug));
     for (const slug of readingPaths[item.slug]) assert.ok(insights.some(entry => entry.slug === slug));
   }

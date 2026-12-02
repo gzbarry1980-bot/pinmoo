@@ -105,7 +105,7 @@ export function servicesContent(en = false) {
     [['Product messaging case', '/en/cases/personal-care-device-positioning/'], ['Discuss a conversion issue', '/en/contact/']],
     [['Diagnosis and roadmap case', '/en/cases/chenpi-brand-geo-diagnosis/'], ['Discuss brand discovery', '/en/contact/']]
   ] : [
-    [['先看需要哪些资料', '/insights/business-advisor-data-diagnosis-checklist/'], ['比较诊断与陪跑', '/insights/store-diagnosis-vs-coaching-vs-project-optimization/']],
+    [['先看需要哪些资料', '/insights/business-advisor-data-diagnosis-checklist/'], ['比较诊断与陪跑', '/insights/store-diagnosis-vs-coaching-vs-project-optimization/'], ['广州电商陪跑怎样试合作', '/insights/ecommerce-coaching-pilot-working-methods/'], ['广州品牌怎样选电商顾问', '/insights/guangzhou-ecommerce-consulting-selection/']],
     [['看个护产品表达案例', '/cases/personal-care-device-positioning/'], ['如何减少规格误选', '/insights/sku-choice-overload-and-product-differences/']],
     [['看陈皮品牌诊断案例', '/cases/chenpi-brand-geo-diagnosis/'], ['品牌事实自查表', '/resources/operating-templates/#geo-facts']]
   ];

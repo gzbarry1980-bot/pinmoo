@@ -509,7 +509,7 @@ function RelatedLeadSection(page) {
     'business-advisor-data-diagnosis': ['business-advisor-data-diagnosis-checklist', 'pinmoo-diagnosis-data-minimization'],
     'tmall-refund-rate-analysis': ['ecommerce-refund-governance-playbook', 'refund-event-time-versus-order-period-weekly-report'],
     'store-diagnosis': ['store-traffic-no-conversion-diagnosis'],
-    'ecommerce-diagnosis': ['ecommerce-consulting-procurement-brief', 'business-advisor-data-diagnosis-checklist'],
+    'ecommerce-diagnosis': ['guangzhou-ecommerce-consulting-selection', 'ecommerce-consulting-procurement-brief', 'business-advisor-data-diagnosis-checklist'],
     'tmall-jd-consultant': ['ecommerce-coaching-pilot-working-methods', 'tmall-jd-same-product-conversion-diagnosis'],
     'page-conversion-optimization': ['cross-channel-assortment-price-comparison', 'sku-choice-overload-and-product-differences'],
     'ecommerce-roi-review': ['paid-traffic-roi-quality-review', 'creator-campaign-refund-settlement-review'],
