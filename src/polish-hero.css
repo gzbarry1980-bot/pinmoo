@@ -1194,30 +1194,170 @@ body:has(.studio-hero) .geo-process-grid article {
 }
 
 /* Services, GEO Report, Cases, Insights Index, About & Contact Pages */
-.service-capabilities article {
-  border-top-color: #d0d7e2;
+.service-capabilities {
+  gap: 22px;
 }
 
-.service-capabilities article > span,
-.service-capabilities strong {
+.service-capabilities article {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #dfe4ec;
+  border-radius: 14px;
+  padding: 25px 24px 18px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(15, 18, 24, 0.035);
+}
+
+.service-capabilities article::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #c6352f;
+}
+
+.service-capabilities article > span {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
   color: #a32e27;
+}
+
+.service-capabilities h3 {
+  margin: 10px 0 12px;
+  font-size: 21px;
+  line-height: 1.4;
+  color: #171d26;
+}
+
+.service-capabilities h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (hover: hover) {
+  .service-capabilities h3 a:hover {
+    color: #b8322e;
+  }
+}
+
+.service-capabilities p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.78;
+  color: #3a424d;
+}
+
+.service-capabilities-three > article > p {
+  flex: 0 0 auto;
+  margin-bottom: 16px;
+}
+
+.service-capabilities-three strong {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 0 8px 8px 0;
+  border: 1px solid #e6e9ee;
+  border-left: 3px solid #c6352f;
+  background: #f6f7f9;
+  color: #1c222b;
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.65;
+}
+
+.service-capabilities-three .service-family-links {
+  display: grid;
+  gap: 0;
+  width: 100%;
+  margin-top: 18px;
+  padding-top: 8px;
+  border-top: 1px solid #e6e9ee;
+}
+
+.service-capabilities-three .service-family-links a {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 0;
+  border-bottom: 1px dashed #e6e9ee;
+  font-size: 14.5px;
+}
+
+.service-capabilities-three .service-family-links a:last-child {
+  border-bottom: 0;
+  padding-bottom: 2px;
 }
 
 .working-options-section {
   background: #f6f7f9;
 }
 
+.comparison-scroll {
+  border: 1px solid #dfe4ec;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(15, 18, 24, 0.03);
+}
+
+.working-options {
+  font-size: 15px;
+  background: #fff;
+}
+
 .working-options thead {
+  background: #f6f7f9;
   color: #a32e27;
+}
+
+.working-options thead th {
+  padding: 15px 18px;
+  font-size: 14px;
+  font-weight: 700;
 }
 
 .working-options th,
 .working-options td {
-  border-bottom-color: #dde2ea;
+  padding: 18px;
+  border-bottom: 1px solid #e6e9ee;
+  border-right: 1px solid #edf0f5;
+  line-height: 1.72;
+}
+
+.working-options th:last-child,
+.working-options td:last-child {
+  border-right: 0;
+}
+
+.working-options tbody th {
+  color: #171d26;
+  font-weight: 700;
+  background: #fcfcfd;
+}
+
+.working-options tbody tr:last-child th,
+.working-options tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.service-detail-list {
+  border: 1px solid #dfe4ec;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
 }
 
 .service-detail-card {
-  border-top-color: #dce1e8;
+  border-top-color: #e6e9ee;
+}
+
+.service-detail-card:first-child {
+  border-top: 0;
 }
 
 .service-detail-card[open] {
@@ -1626,9 +1766,14 @@ body:has(.studio-hero) .geo-process-grid article {
     gap: 2px;
     padding: 4px 0;
     border-bottom: 0;
+    border-right: 0;
     font-size: 14.5px;
     line-height: 1.65;
     color: #363e4a;
+  }
+  .working-options tbody th {
+    border-right: 0;
+    background: transparent;
   }
   .working-options td::before,
   .case-deliverable-example .insight-table-wrap td::before {
