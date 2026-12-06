@@ -80,6 +80,51 @@ function initCaseFilters() {
   });
 }
 
+function initWechatModal() {
+  const modal = document.getElementById('wechatModal');
+  if (!modal) return;
+  const triggers = [...document.querySelectorAll('[data-open-wechat]')];
+  const closeButtons = [...modal.querySelectorAll('[data-close-wechat]')];
+  let lastTrigger = null;
+
+  const setExpanded = expanded => {
+    triggers.forEach(el => {
+      if (el.hasAttribute('aria-expanded')) el.setAttribute('aria-expanded', String(expanded));
+    });
+  };
+
+  const openModal = trigger => {
+    lastTrigger = trigger || document.activeElement;
+    modal.hidden = false;
+    document.body.classList.add('modal-open');
+    setExpanded(true);
+    const closeBtn = modal.querySelector('.wechat-modal-close');
+    if (closeBtn) closeBtn.focus();
+  };
+
+  const closeModal = () => {
+    if (modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove('modal-open');
+    setExpanded(false);
+    if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
+    lastTrigger = null;
+  };
+
+  triggers.forEach(trigger => {
+    trigger.addEventListener('click', event => {
+      event.preventDefault();
+      if (trigger.tagName !== 'A') trackEvent('consult_open', eventPlacement(trigger));
+      openModal(trigger);
+    });
+  });
+
+  closeButtons.forEach(el => el.addEventListener('click', closeModal));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeModal();
+  });
+}
+
 function initFloatingContact() {
   const wrap = document.querySelector('.floating-contact');
   if (!wrap) return;
@@ -157,12 +202,15 @@ function initConversion() {
       const originalLabel = button.getAttribute('aria-label');
       const copied = await copyText(button.dataset.copyWechat);
       if (copied) {
-        button.textContent = document.documentElement.lang.startsWith('en') ? 'Copied' : '已复制微信号';
-        const status = button.closest('.contact-conversation')?.querySelector('.copy-status');
-        if (status) status.textContent = document.documentElement.lang.startsWith('en') ? 'WeChat number copied.' : '已复制微信号，可粘贴到微信。';
+        const isMobileBar = button.classList.contains('mobile-consult-copy');
+        button.textContent = document.documentElement.lang.startsWith('en')
+          ? (isMobileBar ? 'Copied — open WeChat' : 'Copied')
+          : (isMobileBar ? '已复制，打开微信添加' : '已复制微信号');
+        const status = button.closest('.contact-conversation, .wechat-modal-info')?.querySelector('.copy-status');
+        if (status) status.textContent = document.documentElement.lang.startsWith('en') ? 'WeChat number copied.' : '已复制微信号，请打开微信粘贴添加。';
         trackEvent('wechat_copy', eventPlacement(button));
       } else {
-        const status = button.closest('.contact-conversation')?.querySelector('.copy-status');
+        const status = button.closest('.contact-conversation, .wechat-modal-info')?.querySelector('.copy-status');
         if (status) status.textContent = document.documentElement.lang.startsWith('en') ? 'Copy unavailable. Select the WeChat number above.' : '复制未成功，请选中上方微信号手动复制。';
         else button.textContent = button.dataset.copyWechat;
         button.setAttribute('aria-label', (document.documentElement.lang.startsWith('en') ? 'WeChat number ' : '微信号 ') + button.dataset.copyWechat);
@@ -170,7 +218,7 @@ function initConversion() {
       window.setTimeout(() => {
         button.textContent = original;
         if (originalLabel === null) button.removeAttribute('aria-label'); else button.setAttribute('aria-label', originalLabel);
-        const status = button.closest('.contact-conversation')?.querySelector('.copy-status');
+        const status = button.closest('.contact-conversation, .wechat-modal-info')?.querySelector('.copy-status');
         if (status) status.textContent = '';
       }, 3000);
     });
@@ -318,6 +366,7 @@ initHeader();
 initFaq();
 initCaseFilters();
 initFloatingContact();
+initWechatModal();
 initTemplateCopy();
 initReportTabs();
 initInsightSearch();

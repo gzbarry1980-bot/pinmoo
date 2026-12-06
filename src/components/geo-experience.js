@@ -1,15 +1,19 @@
 // Shared by the static generator and the optional React preview.
 export function geoHero(en = false) {
   const steps = en ? ['Be discovered', 'Win the decision', 'Grow with evidence'] : ['被发现', '形成购买', '持续增长'];
-  return `<section class="geo-hero studio-hero"><img class="studio-backdrop" src="/assets/visuals/human-home.webp" width="1672" height="941" alt="" fetchpriority="high"><div class="container geo-hero-content">
-    <p class="geo-eyebrow">PINMOO CONSULTING <span>BRAND / COMMERCE / AI</span></p>
+  const eyebrow = en ? 'PINMOO CONSULTING · GUANGZHOU' : 'PINMOO CONSULTING · 广州品牌电商增长顾问';
+  const desc = en
+    ? 'Based in Guangzhou, PINMOO helps consumer brands improve store conversion, refunds, retention and AI search visibility across China e-commerce.'
+    : '品沐咨询位于广州，帮消费品牌解决天猫、京东、抖音等渠道的店铺转化、退款与复购问题，并让品牌在 AI 搜索中被准确发现和介绍。';
+  return `<section class="geo-hero studio-hero studio-hero-polished"><img class="studio-backdrop" src="/assets/visuals/human-home.webp" width="1672" height="941" alt="" fetchpriority="high"><div class="container geo-hero-content">
+    <p class="geo-eyebrow">${eyebrow}</p>
     <h1>${en ? 'PINMOO<br><span>China e-commerce growth consulting</span>' : '品沐咨询<br><span>品牌电商增长顾问</span>'}</h1>
     <p class="studio-statement">${en ? 'Find the opportunity.<br>Build what comes next.' : '看清增长机会。<br>把关键动作做扎实。'}</p>
-    <p class="geo-hero-description">${en ? 'Strategy diagnosis, product conversion, paid-media review and brand discovery. Practical support for your next business decision.' : '从店铺诊断、商品转化到投放复盘与品牌 GEO，帮助消费品牌看清问题，推进关键经营动作。'}</p>
-    <div class="geo-hero-actions"><a class="btn btn-primary" href="${en ? '/en/contact/' : '/contact/'}" data-event="consult_open" data-placement="hero">${en ? 'Discuss your project' : '聊聊你的经营问题'}</a><a class="geo-text-link" href="${en ? '/en/services/' : '/services/'}">${en ? 'Services and deliverables' : '查看服务与交付'} <span aria-hidden="true">↗</span></a></div>
+    <p class="geo-hero-description">${desc}</p>
+    <div class="geo-hero-actions"><a class="btn btn-primary hero-wechat-cta" href="${en ? '/en/contact/' : '/contact/'}" data-open-wechat data-event="consult_open" data-placement="hero">${en ? 'WeChat inquiry' : '微信咨询'}</a><a class="btn hero-report-cta" href="${en ? '/en/contact/?service=geo-report' : '/contact/?service=geo-report'}" data-event="report_open" data-placement="hero">${en ? 'Free brand GEO report' : '免费品牌 GEO 基础报告'}</a></div>
     <div class="geo-journey" aria-label="${en ? 'Commerce growth journey' : '品牌电商增长链路'}">${steps.map((step,i) => `<a class="geo-journey-step" href="${en ? '/en/services/' : ['/services/geo-consulting/','/services/page-conversion-optimization/','/services/tmall-jd-consultant/'][i]}" style="--step:${i}"><span>0${i+1}</span><strong>${step}</strong><span class="studio-arrow" aria-hidden="true">↗</span></a>`).join('')}</div>
     <p class="geo-hero-note">${en ? 'Start with one concrete business question.' : 'GEO 与 SEO 解决“被发现”，电商经营能力承接“为什么买、如何增长”'}</p>
-  </div><span class="studio-image-credit">${en ? 'GROWTH, BY DESIGN / AI visual' : 'GROWTH, BY DESIGN / AI 创意视觉'}</span></section><div class="studio-disciplines"><div class="container"><span>STRATEGY</span><span>${en ? 'Commerce operations' : '电商经营'}</span><span>${en ? 'Brand discovery' : '品牌发现'}</span><span>${en ? 'Conversion' : '成交转化'}</span><span>DATA & AI</span></div></div>`;
+  </div></section><div class="studio-disciplines"><div class="container"><span>STRATEGY</span><span>${en ? 'Commerce operations' : '电商经营'}</span><span>${en ? 'Brand discovery' : '品牌发现'}</span><span>${en ? 'Conversion' : '成交转化'}</span><span>DATA & AI</span></div></div>`;
 }
 
 export function consultingOverview(en = false) {

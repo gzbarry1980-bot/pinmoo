@@ -151,7 +151,7 @@ function isActive(item) {
 
 function logo(cls) {
   const webp = assetWebp(SITE.logo);
-  return '<span class="logo-frame ' + cls + '"><picture>' + (webp ? '<source srcset="' + webp + '" type="image/webp">' : '') + '<img src="' + SITE.logo + '" alt="PINMOO 品沐咨询 Logo" decoding="async" fetchpriority="high"></picture></span>';
+  return '<span class="logo-frame ' + cls + '"><picture>' + (webp ? '<source srcset="' + webp + '" type="image/webp">' : '') + '<img src="' + SITE.logo + '" alt="PINMOO 品沐咨询 Logo" width="210" height="42" decoding="async" fetchpriority="high"></picture></span>';
 }
 
 function assetWebp(src) {
@@ -173,7 +173,7 @@ function Header() {
   const language = '<div class="language-switch" aria-label="Language switch"><a class="' + (!isEn() ? 'active' : '') + '" href="' + currentPathForLang('zh') + '">中文</a><a class="' + (isEn() ? 'active' : '') + '" href="' + currentPathForLang('en') + '"' + (overview ? ' aria-label="English overview"' : '') + '>' + (overview ? 'EN overview' : 'EN') + '</a></div>';
   const nav = NAV_ITEMS.filter(function(item) { return !item.zhOnly || !isEn(); }).map(function(item) { const active = isActive(item); return '<a class="' + (active ? 'active' : '') + '"' + (active ? ' aria-current="page"' : '') + ' href="' + localizeHref(item.href) + '">' + (isEn() ? (EN_TEXT[item.label] || item.label) : item.label) + '</a>'; }).join('') + language;
   const headerHref = '/contact/';
-  return '<header class="site-header"><div class="container header-shell"><a class="brand-link" href="' + localizeHref('/') + '" aria-label="' + (isEn() ? 'PINMOO home' : 'PINMOO 品沐咨询首页') + '">' + logo('logo-frame-header') + '</a><nav class="desktop-nav" aria-label="' + (isEn() ? 'Main navigation' : '主导航') + '">' + nav + '</nav><div class="header-actions"><a class="header-cta" data-event="consult_open" href="' + localizeHref(headerHref) + '">' + (isEn() ? 'Discuss a project' : '咨询经营问题') + '</a></div><button class="mobile-menu-btn" type="button" aria-label="' + (isEn() ? 'Open navigation' : '打开导航') + '" aria-expanded="false">' + icon('Menu', 24) + '</button></div><div class="mobile-nav-panel"><nav aria-label="' + (isEn() ? 'Mobile navigation' : '移动端导航') + '">' + nav + '<a class="mobile-nav-cta" href="' + localizeHref(headerHref) + '">' + (isEn() ? 'Discuss your project' : '咨询经营问题') + '</a></nav></div></header>';
+  return '<header class="site-header"><div class="container header-shell"><a class="brand-link" href="' + localizeHref('/') + '" aria-label="' + (isEn() ? 'PINMOO home' : 'PINMOO 品沐咨询首页') + '">' + logo('logo-frame-header') + '</a><nav class="desktop-nav" aria-label="' + (isEn() ? 'Main navigation' : '主导航') + '">' + nav + '</nav><div class="header-actions"><a class="header-cta" data-open-wechat data-event="consult_open" data-placement="header" href="' + localizeHref(headerHref) + '">' + (isEn() ? 'WeChat inquiry' : '微信咨询') + '</a></div><button class="mobile-menu-btn" type="button" aria-label="' + (isEn() ? 'Open navigation' : '打开导航') + '" aria-expanded="false">' + icon('Menu', 24) + '</button></div><div class="mobile-nav-panel"><nav aria-label="' + (isEn() ? 'Mobile navigation' : '移动端导航') + '">' + nav + '<a class="mobile-nav-cta" data-open-wechat data-event="consult_open" data-placement="header" href="' + localizeHref(headerHref) + '">' + (isEn() ? 'WeChat inquiry' : '微信咨询') + '</a></nav></div></header>';
 }
 
 function Footer() {
@@ -199,7 +199,7 @@ function SectionIntro(title, text, align) {
 }
 
 function PageHero(title, subtitle, compact, extra, visual) {
-  return '<section class="page-hero ' + (compact ? 'page-hero-compact ' : '') + '"><img class="page-brand-backdrop" src="' + pageVisual(pathname) + '" alt="" decoding="async" fetchpriority="high"><div class="container page-hero-inner"><div class="reveal page-hero-copy"><h1>' + title + '</h1>' + (subtitle ? '<p>' + subtitle + '</p>' : '') + (extra || '') + '</div></div><span class="page-visual-credit">' + (isEn() ? 'AI brand illustration' : 'AI 品牌创意视觉') + '</span></section>';
+  return '<section class="page-hero ' + (compact ? 'page-hero-compact ' : '') + '"><img class="page-brand-backdrop" src="' + pageVisual(pathname) + '" alt="" decoding="async" fetchpriority="high"><div class="container page-hero-inner"><div class="reveal page-hero-copy"><h1>' + title + '</h1>' + (subtitle ? '<p>' + subtitle + '</p>' : '') + (extra || '') + '</div></div></section>';
 }
 
 function CtaBand(title, text, button) {
@@ -637,7 +637,10 @@ function InsightRelatedServices(article) {
 
 function InsightsPage() {
   const index = indexForPath(pathname) || { topic: 'all', page: 1 };
-  return PageHero('经营洞察', '从品牌经营中的具体问题出发，找到可以用于下一次决策的方法。', false) + insightIndexContent(index.topic, index.page);
+  const cluster = index.topic && index.topic !== 'all' ? insightClusters.find(item => item.id === index.topic) : null;
+  const heroTitle = cluster ? '经营洞察 · ' + cluster.title : '经营洞察';
+  const heroSubtitle = cluster ? cluster.summary : '从品牌经营中的具体问题出发，找到可以用于下一次决策的方法。';
+  return PageHero(heroTitle, heroSubtitle, false) + insightIndexContent(index.topic, index.page);
 }
 
 function articleSources(article) {
@@ -740,11 +743,14 @@ function About() {
 
 function FloatingContact() {
   const compact = pathname.indexOf('/insights') === 0 ? ' floating-contact-compact' : '';
-  const label = isEn() ? 'WeChat' : '微信咨询';
+  const label = isEn() ? 'WeChat inquiry' : '微信咨询';
   const alt = isEn() ? 'Mufeng WeChat QR code' : '沐风微信二维码';
   const contactLabel = isEn() ? 'WeChat / Mobile: ' + SITE.phoneDisplay : SITE.contactLabel;
-  const note = isEn() ? 'Add WeChat to discuss brand e-commerce growth. Mention “brand GEO report” for a free public-information review.' : SITE.contactNote;
-  return '<div class="floating-contact' + compact + '"><button type="button" class="floating-button" aria-label="' + label + '" aria-expanded="false">' + icon('MessageCircle', 20) + '<span>' + label + '</span></button><div class="floating-panel" hidden><div class="floating-qr-crop"><img src="/assets/wechat-qr-mufeng.jpg" alt="' + alt + '" loading="lazy"></div><strong>' + contactLabel + '</strong><p>' + note + '</p><a href="tel:' + SITE.phone + '">' + (isEn() ? 'Call' : '拨打电话') + '</a></div></div>';
+  const remark = isEn()
+    ? 'Remark “brand + platform + current issue”. For a free public-information review, remark “brand GEO report”.'
+    : '建议备注“品牌名 + 平台 + 当前问题”；领取免费基础报告请备注“品牌GEO报告”。';
+  const modal = '<div class="wechat-modal" id="wechatModal" role="dialog" aria-modal="true" aria-labelledby="wechatModalTitle" hidden><div class="wechat-modal-backdrop" data-close-wechat></div><div class="wechat-modal-dialog"><button type="button" class="wechat-modal-close" data-close-wechat aria-label="' + (isEn() ? 'Close' : '关闭') + '">' + icon('X', 20) + '</button><h2 id="wechatModalTitle">' + label + '</h2><p class="wechat-modal-lead">' + (isEn() ? 'Scan the QR code or copy the WeChat ID to connect with Bao Junwen directly.' : '扫码或复制微信号，直接与主理人鲍俊文沟通经营问题。') + '</p><div class="wechat-modal-grid"><figure class="wechat-modal-qr"><img src="/assets/wechat-qr-mufeng.jpg" alt="' + alt + '" width="320" height="420" loading="lazy"></figure><div class="wechat-modal-info"><p class="wechat-modal-number">' + contactLabel + '</p><div class="wechat-modal-actions"><button type="button" class="btn btn-primary wechat-modal-copy" data-copy-wechat="' + SITE.phone + '" data-placement="body">' + (isEn() ? 'Copy WeChat ID' : '复制微信号') + '</button></div><p class="copy-status" role="status" aria-live="polite"></p><p class="wechat-modal-remark">' + remark + '</p></div></div><div class="wechat-modal-footer"><a href="tel:' + SITE.phone + '" data-placement="body">' + (isEn() ? 'Call ' + SITE.phoneDisplay : '拨打电话 ' + SITE.phoneDisplay) + '</a><a href="' + localizeHref('/contact/') + '">' + (isEn() ? 'Open contact page' : '查看完整联系方式') + '</a></div></div></div>';
+  return '<div class="floating-contact' + compact + '"><button type="button" class="floating-button" data-open-wechat aria-label="' + label + '" aria-expanded="false" aria-controls="wechatModal">' + icon('MessageCircle', 20) + '<span>' + label + '</span></button></div>' + modal;
 }
 
 function renderPage() {
@@ -808,7 +814,7 @@ export function renderSite(route) {
   currentLang = languageForPath(requestedPathname);
   pathname = stripLangPath(requestedPathname);
   const pageId = requestedPathname === '/' ? 'home' : requestedPathname.slice(1).replace(/\//g, '-');
-  const mobileContact = '<div class="mobile-consult"><a href="' + localizeHref('/contact/') + '" data-placement="mobile">' + (isEn() ? 'Book consulting' : '咨询品牌电商增长') + '</a><button type="button" class="geo-copy-button" data-copy-wechat="' + SITE.phone + '" data-placement="mobile">' + (isEn() ? 'Copy WeChat' : '复制微信号') + '</button></div>';
+  const mobileContact = '<div class="mobile-consult"><button type="button" class="mobile-consult-copy" data-copy-wechat="' + SITE.phone + '" data-placement="mobile">' + (isEn() ? 'Copy WeChat' : '复制微信号') + '</button><a class="mobile-consult-call" href="tel:' + SITE.phone + '" data-placement="mobile">' + (isEn() ? 'Call' : '打电话') + '</a></div>';
   const html = Header() + '<main id="main-content" data-page-id="' + pageId + '">' + renderPage() + '</main>' + Footer() + FloatingContact() + mobileContact;
   const localizedHtml = internationalHost
     ? html.replace(/href="(\/[^"#?]*)"/g, function(match, href) { return 'href="' + localizeHref(href) + '"'; })
