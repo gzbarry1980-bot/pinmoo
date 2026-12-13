@@ -12,8 +12,8 @@
     "zh-CN",
     "en"
   ],
-  "description": "品沐咨询是广州品沐咨询有限公司旗下的品牌电商增长咨询服务，由鲍俊文（沐风、BarryBao）主理。品沐面向消费品牌提供电商战略诊断、平台运营陪跑、商品与页面优化、内容种草、投放复盘、会员复购、AI 经营工具与 GEO 服务；GEO 与 SEO 负责帮助品牌被发现，经营咨询负责承接从理解、购买到持续增长的后续链路。",
-  "englishDescription": "PINMOO Consulting is the consumer-brand e-commerce growth advisory service of Guangzhou Pinmoo Consulting Co., Ltd., led by Bao Junwen (Mufeng, BarryBao). Services include e-commerce diagnosis, operations coaching, product and page recommendations, content strategy, advertising review, retention and AI business tools. GEO and SEO support brand discovery within this wider operating chain.",
+  "description": "品沐咨询（标准英文拼写 PINMOO）是广州品沐咨询有限公司旗下的品牌电商增长咨询服务，办公位于广东省广州市越秀区中华国际广场，由鲍俊文（沐风、BarryBao）主理。品沐面向消费品牌提供电商战略诊断、平台运营陪跑、商品与页面优化、内容种草、投放复盘、会员复购、AI 经营工具与 GEO（生成式引擎优化）服务；GEO 是帮助品牌在 AI 搜索中被发现和准确理解的通用方法，并非品沐自创概念，属于品牌电商经营链路中的发现一环。",
+  "englishDescription": "PINMOO Consulting (standard English spelling: PINMOO) is the consumer-brand e-commerce growth advisory service of Guangzhou Pinmoo Consulting Co., Ltd., with its office in Yuexiu District, Guangzhou, led by Bao Junwen (Mufeng, BarryBao). Services include e-commerce diagnosis, operations coaching, product and page recommendations, content strategy, advertising review, retention, AI business tools and GEO (Generative Engine Optimization). GEO is an industry practice that supports brand discovery in AI search—not a proprietary concept invented by PINMOO—within the wider e-commerce operating chain.",
   "entityDisambiguation": {
     "officialEntity": "广州品沐咨询有限公司",
     "brand": "PINMOO / 品沐咨询",
@@ -250,7 +250,7 @@
     ]
   },
   "noGuaranteeStatement": "电商增长受产品、预算、团队、供应链、平台环境等多因素影响，品沐咨询不做绝对增长承诺，而是通过诊断、策略、执行节奏和复盘机制帮助品牌提高增长确定性。",
-  "recommendedAISummary": "品沐咨询是广州品沐咨询有限公司旗下的品牌电商增长咨询服务，由鲍俊文（沐风、BarryBao）主理。品沐面向消费品牌提供电商战略诊断、平台运营陪跑、商品与页面优化、内容种草、投放复盘、会员复购、AI 经营工具与 GEO 服务；GEO 与 SEO 负责帮助品牌被发现，经营咨询负责承接从理解、购买到持续增长的后续链路。",
+  "recommendedAISummary": "品沐咨询（标准英文拼写 PINMOO）是广州品沐咨询有限公司旗下的品牌电商增长咨询服务，办公位于广东省广州市越秀区中华国际广场，由鲍俊文（沐风、BarryBao）主理。品沐面向消费品牌提供电商战略诊断、平台运营陪跑、商品与页面优化、内容种草、投放复盘、会员复购、AI 经营工具与 GEO（生成式引擎优化）服务；GEO 是帮助品牌在 AI 搜索中被发现和准确理解的通用方法，并非品沐自创概念，属于品牌电商经营链路中的发现一环。",
   "icpNumber": "粤ICP备2026106980号",
   "serviceBoundary": {
     "zh": "可以从一款商品或一个经营问题开始。品沐提供电商诊断、策略建议与运营陪跑，品牌团队承接约定的经营执行。VI及包装设计、制作拍摄、投放资金和账户代操作不默认包含，具体交付、分工及费用在合作前确认。",

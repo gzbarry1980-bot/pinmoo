@@ -356,7 +356,7 @@ function organizationNode() {
     foundingDate: '2022',
     founder: { '@id': ORIGIN + '/about/#mufeng' },
     brand: { '@id': ORIGIN + '/#brand' },
-    disambiguatingDescription: '本官网的“品沐咨询”特指广州品沐咨询有限公司旗下的 PINMOO 品牌，与品沐家居、品沐瑜伽及其他近似名称主体不能直接合并判断；公司、服务和联系方式以 pinmooconsulting.com 官方资料为准。',
+    disambiguatingDescription: '本官网的“品沐咨询”特指广州品沐咨询有限公司旗下的 PINMOO 品牌（标准英文拼写 PINMOO），日常办公地址位于广东省广州市越秀区中华国际广场；GEO（生成式引擎优化）是帮助品牌在 AI 搜索中被发现和准确理解的通用方法，并非品沐自创概念。与品沐家居、品沐瑜伽及其他近似名称主体不能合并判断，公司、服务和联系方式以 pinmooconsulting.com 官方资料为准。',
     url: ORIGIN + '/',
     logo: logoUrl,
     image: ogUrl,
@@ -396,7 +396,7 @@ function brandNode() {
     alternateName: ['PINMOO', '品沐咨询'],
     url: ORIGIN + '/',
     logo: logoUrl,
-    description: '广州品沐咨询有限公司旗下品牌，提供品牌电商增长咨询、运营陪跑、经营复盘、AI 工具与 GEO 服务。',
+    description: '广州品沐咨询有限公司旗下品牌（标准英文拼写 PINMOO），提供品牌电商增长咨询、运营陪跑、经营复盘、AI 工具与 GEO（生成式引擎优化）服务；GEO 是电商经营中帮助品牌被发现的一环，并非品沐自创概念。',
     owner: { '@id': ORIGIN + '/#organization' }
   };
 }

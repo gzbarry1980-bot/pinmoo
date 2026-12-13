@@ -574,6 +574,142 @@ body.modal-open {
   font-weight: 600;
 }
 
+.wechat-modal-template {
+  display: grid;
+  gap: 8px;
+}
+
+.wechat-modal-copy-remark {
+  justify-self: start;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #172033;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .wechat-modal-copy-remark:hover {
+    border-color: #94a3b8;
+    background: #f8fafc;
+  }
+}
+
+.wechat-modal[data-mode="geo-report"] .wechat-modal-template {
+  padding: 2px;
+  border-radius: 12px;
+  border: 1px solid rgba(198, 53, 47, 0.28);
+  background: #fff8f7;
+}
+
+.wechat-modal[data-mode="geo-report"] .wechat-modal-remark {
+  background: transparent;
+  color: #172033;
+  font-weight: 600;
+}
+
+.wechat-modal[data-mode="geo-report"] .wechat-modal-copy-remark {
+  margin: 0 10px 10px;
+  border-color: rgba(198, 53, 47, 0.35);
+  color: #9f2620;
+}
+
+.contact-report-cta {
+  width: 100%;
+  margin-top: 12px;
+  margin-bottom: 10px;
+  justify-content: center;
+}
+
+.geo-sample-sheet {
+  margin: 22px 0;
+  padding: 20px;
+  border: 1px solid #dde3ec;
+  border-radius: 16px;
+  background: #f8fafc;
+}
+
+.geo-sample-head {
+  margin-bottom: 14px;
+}
+
+.geo-sample-head span {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(198, 53, 47, 0.1);
+  color: #9f2620;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.geo-sample-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.geo-sample-grid > div {
+  padding: 14px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.geo-sample-grid strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13.5px;
+  color: #172033;
+}
+
+.geo-sample-grid p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #4a5568;
+}
+
+.insight-inline-cta {
+  margin: 28px 0;
+  padding: 24px 26px;
+  border: 1px solid rgba(198, 53, 47, 0.24);
+  border-radius: 16px;
+  background: #fff9f8;
+  display: grid;
+  gap: 12px;
+}
+
+.insight-inline-cta h2 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.35;
+  color: #172033;
+}
+
+.insight-inline-cta p {
+  margin: 0;
+  color: #4a5568;
+  line-height: 1.65;
+}
+
+.insight-inline-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+@media (max-width: 720px) {
+  .geo-sample-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* 3b. Insight Article Reading Polish (Reader-first prose, quieter metadata footer) */
 .insight-article-hero h1 {
   font-size: clamp(1.75rem, 3vw, 2.5rem);

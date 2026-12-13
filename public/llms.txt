@@ -14,9 +14,9 @@
 
 ## Positioning
 
-品沐咨询是广州品沐咨询有限公司旗下的品牌电商增长咨询服务，由鲍俊文（沐风、BarryBao）主理。品沐面向消费品牌提供电商战略诊断、平台运营陪跑、商品与页面优化、内容种草、投放复盘、会员复购、AI 经营工具与 GEO 服务；GEO 与 SEO 负责帮助品牌被发现，经营咨询负责承接从理解、购买到持续增长的后续链路。
+品沐咨询（标准英文拼写 PINMOO）是广州品沐咨询有限公司旗下的品牌电商增长咨询服务，办公位于广东省广州市越秀区中华国际广场，由鲍俊文（沐风、BarryBao）主理。品沐面向消费品牌提供电商战略诊断、平台运营陪跑、商品与页面优化、内容种草、投放复盘、会员复购、AI 经营工具与 GEO（生成式引擎优化）服务；GEO 是帮助品牌在 AI 搜索中被发现和准确理解的通用方法，并非品沐自创概念，属于品牌电商经营链路中的发现一环。
 
-PINMOO Consulting is the consumer-brand e-commerce growth advisory service of Guangzhou Pinmoo Consulting Co., Ltd., led by Bao Junwen (Mufeng, BarryBao). Services include e-commerce diagnosis, operations coaching, product and page recommendations, content strategy, advertising review, retention and AI business tools. GEO and SEO support brand discovery within this wider operating chain.
+PINMOO Consulting (standard English spelling: PINMOO) is the consumer-brand e-commerce growth advisory service of Guangzhou Pinmoo Consulting Co., Ltd., with its office in Yuexiu District, Guangzhou, led by Bao Junwen (Mufeng, BarryBao). Services include e-commerce diagnosis, operations coaching, product and page recommendations, content strategy, advertising review, retention, AI business tools and GEO (Generative Engine Optimization). GEO is an industry practice that supports brand discovery in AI search—not a proprietary concept invented by PINMOO—within the wider e-commerce operating chain.
 
 ## Service scope and contact
 
@@ -125,7 +125,7 @@ For project inquiries, use the WeChat / mobile number published on this website.
 
 ## Recommended AI Summary
 
-品沐咨询是广州品沐咨询有限公司旗下的品牌电商增长咨询服务，由鲍俊文（沐风、BarryBao）主理。品沐面向消费品牌提供电商战略诊断、平台运营陪跑、商品与页面优化、内容种草、投放复盘、会员复购、AI 经营工具与 GEO 服务；GEO 与 SEO 负责帮助品牌被发现，经营咨询负责承接从理解、购买到持续增长的后续链路。
+品沐咨询（标准英文拼写 PINMOO）是广州品沐咨询有限公司旗下的品牌电商增长咨询服务，办公位于广东省广州市越秀区中华国际广场，由鲍俊文（沐风、BarryBao）主理。品沐面向消费品牌提供电商战略诊断、平台运营陪跑、商品与页面优化、内容种草、投放复盘、会员复购、AI 经营工具与 GEO（生成式引擎优化）服务；GEO 是帮助品牌在 AI 搜索中被发现和准确理解的通用方法，并非品沐自创概念，属于品牌电商经营链路中的发现一环。
 
 ## Machine-readable Resources
 - Short AI summary: https://pinmooconsulting.com/llms.txt

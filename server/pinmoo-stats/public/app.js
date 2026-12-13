@@ -224,6 +224,17 @@ function renderSummary(data) {
   document.getElementById('kpiConv').textContent = fmtNum(data.kpis.conversions);
   document.getElementById('kpiConvSub').textContent = `事件记录浏览器 PV：${fmtNum(data.kpis.eventPageViews)}`;
   document.getElementById('kpiBots').textContent = fmtNum(data.kpis.botHits);
+  const aiLiveEl = document.getElementById('kpiAiLive');
+  if (aiLiveEl) aiLiveEl.textContent = fmtNum(data.kpis.aiLiveHits);
+  const aiLiveSub = document.getElementById('kpiAiLiveSub');
+  if (aiLiveSub) {
+    const botParts = (data.aiLiveBots || []).map((b) => `${b.name} ${fmtNum(b.hits)}`);
+    aiLiveSub.textContent = botParts.length ? botParts.join(' · ') : 'ChatGPT-User / Perplexity-User 暂无';
+  }
+  const baiduEl = document.getElementById('kpiBaidu');
+  if (baiduEl) baiduEl.textContent = `${fmtNum(data.kpis.baiduHits)} / ${fmtNum(data.kpis.searchHumanPv)}`;
+  const baiduSub = document.getElementById('kpiBaiduSub');
+  if (baiduSub) baiduSub.textContent = `Baiduspider ${fmtNum(data.kpis.baiduHits)} · 搜索/AI 来访 ${fmtNum(data.kpis.searchHumanPv)}`;
   document.getElementById('syncTimeText').textContent = `最近同步：${data.generatedAtText}`;
 
   const cov = data.coverage || {};
@@ -299,6 +310,34 @@ function renderSummary(data) {
       [{ label: '被抓取页面 / GEO 入口' }, { label: '抓取次数', num: true }],
       data.crawlerTopPages.map((p) => [makePageCell(p.title, p.path), fmtNum(p.hits)])
     ));
+  }
+
+  // AI live reads (ChatGPT-User / Perplexity-User)
+  const aiLiveWrap = document.getElementById('aiLivePagesWrap');
+  if (aiLiveWrap) {
+    aiLiveWrap.replaceChildren();
+    if (!data.aiLivePages?.length) {
+      aiLiveWrap.appendChild(emptyBox('当前区间暂未观测到 AI 用户实时查阅页面。'));
+    } else {
+      aiLiveWrap.appendChild(buildTable(
+        [{ label: '实时查阅页面' }, { label: '次数', num: true }, { label: '最近触发', num: true }],
+        data.aiLivePages.map((p) => [makePageCell(p.title, p.path), fmtNum(p.hits), p.lastSeenText])
+      ));
+    }
+  }
+
+  // AI machine-readable entrypoints
+  const aiEntriesWrap = document.getElementById('aiEntriesWrap');
+  if (aiEntriesWrap) {
+    aiEntriesWrap.replaceChildren();
+    if (!data.aiEntrySummary?.length) {
+      aiEntriesWrap.appendChild(emptyBox('暂无 AI 机器入口记录。'));
+    } else {
+      aiEntriesWrap.appendChild(buildTable(
+        [{ label: 'AI 入口文件' }, { label: '抓取数', num: true }, { label: '最近抓取', num: true }],
+        data.aiEntrySummary.map((p) => [makePageCell(p.title, p.path), fmtNum(p.hits), p.lastSeenText])
+      ));
+    }
   }
 
   // Devices

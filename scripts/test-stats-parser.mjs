@@ -92,19 +92,28 @@ test('SQLite store syncs gzip and live logs idempotently across rotation without
   assert.equal(r1.insertedHits, 2);
   assert.equal(r1.insertedEvents, 1);
 
-  // Rotate primary file to .gz while appending a second line to a new live file
+  // Rotate primary file to .gz while appending new bot lines to the live file
   fs.writeFileSync(path.join(nginxDir, 'pinmoo-primary-access.log-20261208.gz'), zlib.gzipSync(Buffer.from(primaryLine)));
-  const botLine = `10.0.0.3 - - [${t2}] "GET /robots.txt HTTP/1.1" 200 100 "-" "GPTBot/1.0"\n`;
-  fs.writeFileSync(path.join(nginxDir, 'pinmoo-primary-access.log'), botLine);
+  const botLines = [
+    `10.0.0.3 - - [${t2}] "GET /robots.txt HTTP/1.1" 200 100 "-" "GPTBot/1.0"`,
+    `10.0.0.4 - - [${t2}] "GET /cases/womenswear-refund-optimization/ HTTP/1.1" 200 1200 "-" "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0"`,
+    `10.0.0.5 - - [${t2}] "GET / HTTP/1.1" 200 2000 "-" "Baiduspider/2.0"`,
+    `10.0.0.6 - - [${t2}] "GET /llms.txt HTTP/1.1" 200 500 "-" "OAI-SearchBot/1.0"`
+  ].join('\n') + '\n';
+  fs.writeFileSync(path.join(nginxDir, 'pinmoo-primary-access.log'), botLines);
 
   const r2 = await store.sync();
-  assert.equal(r2.insertedHits, 1);
+  assert.equal(r2.insertedHits, 4);
 
   const summary = store.getSummary(7);
   assert.equal(summary.kpis.humanPv, 2);
-  assert.equal(summary.kpis.botHits, 1);
+  assert.equal(summary.kpis.botHits, 4);
   assert.equal(summary.kpis.conversions, 1);
-  assert.equal(summary.crawlers[0].name, 'GPTBot');
+  assert.equal(summary.kpis.aiLiveHits, 1);
+  assert.equal(summary.kpis.baiduHits, 1);
+  assert.equal(summary.aiLivePages[0].path, '/cases/womenswear-refund-optimization/');
+  assert.equal(summary.aiEntrySummary.find((x) => x.path === '/llms.txt').hits, 1);
+  assert.ok(summary.crawlers.some((c) => c.name === 'GPTBot'));
   store.close();
   fs.rmSync(tmp, { recursive: true, force: true });
 });

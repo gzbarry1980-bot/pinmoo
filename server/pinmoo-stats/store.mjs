@@ -345,6 +345,68 @@ export class StatsStore {
       WHERE day BETWEEN ? AND ? AND is_bot = 1
     `).get(startDay, endDay);
 
+    const aiLiveAgg = this.db.prepare(`
+      SELECT COUNT(*) AS hits
+      FROM page_hits
+      WHERE day BETWEEN ? AND ? AND is_bot = 1 AND bot_name IN ('ChatGPT-User', 'Perplexity-User')
+    `).get(startDay, endDay);
+
+    const baiduAgg = this.db.prepare(`
+      SELECT COUNT(*) AS hits
+      FROM page_hits
+      WHERE day BETWEEN ? AND ? AND is_bot = 1 AND bot_name = 'Baiduspider'
+    `).get(startDay, endDay);
+
+    const searchHumanAgg = this.db.prepare(`
+      SELECT COUNT(*) AS pv
+      FROM page_hits
+      WHERE day BETWEEN ? AND ? AND is_bot = 0
+        AND source IN ('百度搜索', 'Google 搜索', '必应搜索', '其他搜索引擎', 'AI 搜索入口')
+    `).get(startDay, endDay);
+
+    const aiLiveBots = this.db.prepare(`
+      SELECT bot_name AS name, COUNT(*) AS hits, MAX(ts) AS last_seen
+      FROM page_hits
+      WHERE day BETWEEN ? AND ? AND is_bot = 1 AND bot_name IN ('ChatGPT-User', 'Perplexity-User')
+      GROUP BY bot_name
+      ORDER BY hits DESC
+    `).all(startDay, endDay).map((r) => ({
+      ...r,
+      lastSeenText: formatShanghaiShort(r.last_seen)
+    }));
+
+    const aiLivePages = this.db.prepare(`
+      SELECT path, COUNT(*) AS hits, MAX(ts) AS last_seen
+      FROM page_hits
+      WHERE day BETWEEN ? AND ? AND is_bot = 1 AND bot_name IN ('ChatGPT-User', 'Perplexity-User')
+      GROUP BY path
+      ORDER BY hits DESC, last_seen DESC
+      LIMIT 10
+    `).all(startDay, endDay).map((r) => ({
+      ...r,
+      title: this.pageLabel(r.path),
+      lastSeenText: formatShanghaiShort(r.last_seen)
+    }));
+
+    const machineEntryPaths = ['/llms.txt', '/llms-full.txt', '/ai-context.json', '/pinmoo-profile.json', '/knowledge-index.json'];
+    const machineEntryRows = this.db.prepare(`
+      SELECT path, COUNT(*) AS hits, MAX(ts) AS last_seen
+      FROM page_hits
+      WHERE day BETWEEN ? AND ? AND is_bot = 1
+        AND path IN ('/llms.txt', '/llms-full.txt', '/ai-context.json', '/pinmoo-profile.json', '/knowledge-index.json')
+      GROUP BY path
+    `).all(startDay, endDay);
+    const machineEntryMap = new Map(machineEntryRows.map((r) => [r.path, r]));
+    const aiEntrySummary = machineEntryPaths.map((p) => {
+      const row = machineEntryMap.get(p);
+      return {
+        path: p,
+        title: this.pageLabel(p),
+        hits: row?.hits || 0,
+        lastSeenText: row?.last_seen ? formatShanghaiShort(row.last_seen) : '暂未抓取'
+      };
+    });
+
     const eventTotalsRows = this.db.prepare(`
       SELECT event, COUNT(*) AS count
       FROM event_hits
@@ -517,7 +579,10 @@ export class StatsStore {
         activePages: humanAgg?.pages || 0,
         conversions: conversionCount,
         eventPageViews: eventTotals.page_view || 0,
-        botHits: botAgg?.hits || 0
+        botHits: botAgg?.hits || 0,
+        aiLiveHits: aiLiveAgg?.hits || 0,
+        baiduHits: baiduAgg?.hits || 0,
+        searchHumanPv: searchHumanAgg?.pv || 0
       },
       daily,
       conversionBreakdown,
@@ -527,6 +592,9 @@ export class StatsStore {
       topEventPages,
       crawlers,
       crawlerTopPages,
+      aiLiveBots,
+      aiLivePages,
+      aiEntrySummary,
       recentVisits,
       coverage: {
         primaryNginxFrom: coverage?.primary_from || null,

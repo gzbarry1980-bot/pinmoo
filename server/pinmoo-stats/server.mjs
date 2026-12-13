@@ -174,6 +174,16 @@ function renderDashboardHtml() {
         <strong id="kpiBots">-</strong>
         <small id="kpiBotsSub">GEO &amp; SEO 重点监测</small>
       </article>
+      <article class="kpi-card">
+        <span>AI 用户实时查阅</span>
+        <strong id="kpiAiLive">-</strong>
+        <small id="kpiAiLiveSub">ChatGPT-User / Perplexity-User</small>
+      </article>
+      <article class="kpi-card">
+        <span>百度抓取 / 搜索来访</span>
+        <strong id="kpiBaidu">-</strong>
+        <small id="kpiBaiduSub">Baiduspider / 搜索与 AI 入口真人</small>
+      </article>
     </section>
 
     <section class="panel">
@@ -250,6 +260,28 @@ function renderDashboardHtml() {
           </div>
         </div>
         <div id="crawlerPagesWrap"></div>
+      </article>
+    </section>
+
+    <section class="two-col">
+      <article class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>AI 用户实时查阅页面</h2>
+            <p>ChatGPT-User / Perplexity-User 实时打开的页面分布</p>
+          </div>
+        </div>
+        <div id="aiLivePagesWrap"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>AI 机器入口抓取监测</h2>
+            <p>llms.txt、llms-full.txt、ai-context.json 与知识索引抓取状态</p>
+          </div>
+        </div>
+        <div id="aiEntriesWrap"></div>
       </article>
     </section>
 

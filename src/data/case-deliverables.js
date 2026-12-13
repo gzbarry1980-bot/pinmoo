@@ -1,10 +1,10 @@
 export const caseDeliverables = {
   'womenswear-refund-optimization': {
-    updated: '2026-11-26',
-    reason: '先追查退款，是因为成交前后的预期偏差能帮助定位页面与客服的问题。把版型、尺码和面料顾虑拆开，才知道下一步应调整信息表达，还是需要商品与履约团队进一步核查。',
-    reasonEn: 'Refund reasons help locate gaps between the buying promise and the received product. Separating fit, size and fabric concerns helps determine whether messaging, product facts or fulfilment needs attention.',
-    takeaway: '先选一个重点SKU，把顾客的退款原话对应到商品页面和客服答复。退款发生期说明本周发生了多少退款，其中可能包含历史订单；原订单期用于跟踪同一批订单后续退款，两者不能直接相减或混算退款率。顾问梳理原因、页面建议和复盘清单；品牌商品团队确认尺码与面料事实，运营负责修改，客服同步答复，下周共同核对已完成动作与尚待观察的问题。这里的阶段结果是建立持续改善机制，不是已公开的退款率降幅。',
-    takeawayEn: 'Start with one priority SKU and connect customer return reasons to the product page and support replies. Refunds recorded this week may relate to older orders; an order-cohort view tracks later refunds against the same group of orders. Do not mix the two periods when calculating a rate. The adviser organises the diagnosis, page recommendations and review checklist; the brand confirms product facts, updates the page and aligns support replies. In the next review, both teams check completed actions and open questions. The published outcome is an improvement process, not a measured reduction in return rate.',
+    updated: '2026-12-13',
+    reason: '天猫高客单女装出现高退款时，品沐咨询不会先归咎于流量，而是先追查退款原因与口径，把版型、尺码和面料顾虑对应到页面表达与客服话术，判断该改页面信息，还是交由商品与履约团队核查。',
+    reasonEn: 'When Tmall higher-ticket womenswear shows high return rates, PINMOO first inspects return reasons and reporting periods before blaming traffic, separating fit, sizing and fabric concerns to see whether messaging or fulfilment needs work.',
+    takeaway: '顾问介入时先做三件事：一是核对近 30 天高退款 SKU 的退款发生期与原订单期口径，避免混算；二是逐条比对买家退款原话、详情页尺码提示与客服聊天记录；三是交付可执行的《退款原因清单》《页面与客服修改清单》及《周度复盘记录表》。品牌商品团队确认尺码与面料事实，运营修改页面，客服同步答复，下周共同核对落地进度。这里的阶段成果是建立持续治理机制，并非承诺具体的退款率降幅。',
+    takeawayEn: 'PINMOO starts by aligning refund-event and order-cohort definitions on priority SKUs, then maps customer return wording against product pages and support chats. Deliverables include a refund-reason log, a prioritized page-and-support change sheet, and a weekly review template; the brand confirms product facts and owns execution. The published outcome is a repeatable governance process rather than a promised rate reduction.',
     links: [['退款治理服务', '/services/tmall-refund-rate-analysis/'], ['退款发生期与原订单期', '/insights/refund-event-time-versus-order-period-weekly-report/']],
     linksEn: [['China e-commerce advisory', '/china-ecommerce-consulting/'], ['Product and conversion support', '/en/services/'], ['Discuss a similar issue', '/en/contact/']],
     rows: [
@@ -17,8 +17,8 @@ export const caseDeliverables = {
       ['Page and support actions', 'Connect audience fit, sizing references and fit guidance to page locations and support replies.', 'Confirm an owner, due date and review material for each change.'],
       ['Weekly review record', 'Keep current-period sales, refund-event periods and priority SKU observations distinct.', 'Use consistent definitions and list outstanding actions separately.']
     ],
-    next: '如需继续改善，先选定重点SKU，确认退款口径与团队分工，再用实际页面修改和后续观察记录验收；不要只以支付销售额判断。',
-    nextEn: 'For further work, agree priority SKUs, refund definitions and team responsibilities, then review actual page changes and subsequent observations rather than payment sales alone.'
+    next: '如需继续诊断，通过微信 13600008584 或联系页发来 1 至 3 款重点商品链接和近期退款概况即可开始；品沐咨询会先核对口径与团队分工，再以实际页面改动和后续观察记录验收。',
+    nextEn: 'To begin a review with PINMOO, share 1 to 3 priority SKU links and your recent refund overview via /contact/ or WeChat 13600008584. We will align definitions and team responsibilities first, then track actual page changes and follow-up observations.'
   },
   'personal-care-device-positioning': {
     updated: '2026-10-25',

@@ -95,6 +95,16 @@ function initWechatModal() {
 
   const openModal = trigger => {
     lastTrigger = trigger || document.activeElement;
+    const isReport = trigger?.dataset.openWechat === 'geo-report' || trigger?.dataset.event === 'report_open';
+    modal.dataset.mode = isReport ? 'geo-report' : 'consult';
+    const titleEl = modal.querySelector('#wechatModalTitle');
+    const leadEl = modal.querySelector('.wechat-modal-lead');
+    const remarkEl = modal.querySelector('#wechatModalRemark');
+    const remarkBtn = modal.querySelector('[data-copy-remark]');
+    if (titleEl) titleEl.textContent = isReport ? (modal.dataset.reportTitle || titleEl.textContent) : (modal.dataset.defaultTitle || titleEl.textContent);
+    if (leadEl) leadEl.textContent = isReport ? (modal.dataset.reportLead || leadEl.textContent) : (modal.dataset.defaultLead || leadEl.textContent);
+    if (remarkEl) remarkEl.textContent = isReport ? (modal.dataset.reportRemark || remarkEl.textContent) : (modal.dataset.defaultRemark || remarkEl.textContent);
+    if (remarkBtn) remarkBtn.dataset.copyRemark = isReport ? (modal.dataset.reportCopyText || '') : (modal.dataset.defaultCopyText || '');
     modal.hidden = false;
     document.body.classList.add('modal-open');
     setExpanded(true);
@@ -120,9 +130,39 @@ function initWechatModal() {
   });
 
   closeButtons.forEach(el => el.addEventListener('click', closeModal));
+  const remarkBtn = modal.querySelector('[data-copy-remark]');
+  if (remarkBtn) {
+    remarkBtn.addEventListener('click', async () => {
+      const text = remarkBtn.dataset.copyRemark || modal.querySelector('#wechatModalRemark')?.textContent?.trim();
+      if (!text) return;
+      const en = document.documentElement.lang.startsWith('en');
+      const original = remarkBtn.textContent;
+      const copied = await copyText(text);
+      const status = modal.querySelector('.wechat-modal-info .copy-status');
+      remarkBtn.textContent = copied ? (en ? 'Remark copied' : '已复制备注话术') : (en ? 'Select text above to copy' : '请手动复制上方话术');
+      if (status) status.textContent = copied ? (en ? 'Remark copied. Paste it when adding WeChat.' : '已复制备注话术，添加微信时粘贴即可。') : (en ? 'Copy unavailable. Select the remark above.' : '复制未成功，请选中上方话术手动复制。');
+      window.setTimeout(() => {
+        remarkBtn.textContent = original;
+        if (status) status.textContent = '';
+      }, 3000);
+    });
+  }
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape') closeModal();
   });
+}
+
+function initGeoReportQuery() {
+  if (new URLSearchParams(location.search).get('service') !== 'geo-report') return;
+  const details = document.querySelector('.contact-report-details');
+  if (details) details.open = true;
+  const template = document.getElementById('inquiryTemplate0');
+  if (template) {
+    const en = document.documentElement.lang.startsWith('en');
+    template.textContent = en
+      ? 'Brand GEO report | Brand: ___ | Website/Store: ___ | Main platform: ___ | Target market: ___'
+      : '品牌GEO报告｜品牌名：___｜官网/店铺：___｜主营平台：___｜目标市场：___';
+  }
 }
 
 function initFloatingContact() {
@@ -367,6 +407,7 @@ initFaq();
 initCaseFilters();
 initFloatingContact();
 initWechatModal();
+initGeoReportQuery();
 initTemplateCopy();
 initReportTabs();
 initInsightSearch();
