@@ -1,44 +1,98 @@
 {
-  "schemaVersion": "1.0.0",
-  "generatedAt": "2026-08-01T15:10:47.325Z",
-  "parserVersion": "1.0.0",
+  "schemaVersion": "2.0.0",
+  "generatedAt": "2026-12-26T03:31:32.548Z",
+  "parserVersion": "2.0.0",
   "years": [
+    2022,
+    2023,
+    2024,
     2025,
     2026
   ],
   "scoreModel": {
+    "years": [
+      2025,
+      2026
+    ],
     "maximum": 100,
     "middleSchoolStudyScoreWeight": 0.7,
     "schoolAssessmentWeight": 0.3,
-    "note": "自主招生合成成绩不是中考总分；须先满足学校公布的最低控制线和参考科目等级要求。"
+    "note": "2025、2026年合成成绩不等于中考分数。先满足当年控制线、参考科目和学校资格。"
   },
   "notes": [
-    "“--”表示该考生口径或该招生计划没有考生被录取。",
-    "历史名称或校区发生变化时不强行合并，避免把不同招生口径误当作同一学校。"
+    "2022—2024年按末位考生的校考、中考和同分序号分别记录，不推算合成分。",
+    "空缺表示该口径没有录取记录。民办为统一口径。",
+    "同名匹配，不把原学校数据分配给后设校区。"
   ],
   "counts": {
-    "records": 112,
-    "matchedSchoolRecords": 109,
-    "unmatchedHistoricalNames": 3
+    "byYear": {
+      "2022": 36,
+      "2023": 38,
+      "2024": 50,
+      "2025": 56,
+      "2026": 56
+    },
+    "records": 236,
+    "matchedSchoolRecords": 236,
+    "unmatchedHistoricalNames": 0
   },
   "sources": [
     {
       "year": 2026,
-      "id": "official-2026-first-batch-result",
-      "title": "2026年普通高中第一批次录取结果（自主招生）",
       "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "sha256": "91ac6bb1925abe9519a3402b40dea9392c0a792da493b797f6a26fcd5a07e329",
-      "fetchedAt": "2026-08-01T15:10:47.066Z",
-      "parserVersion": "1.0.0"
+      "sha256": "c8548227c74af226660a608262cf5be144facd56781afc380e441567e9e7a2b1",
+      "fetchedAt": "2026-12-26T03:26:38.775Z",
+      "parserVersion": "2.0.0",
+      "id": "official-2026-first-batch-result",
+      "title": "2026年普通高中第一批次录取结果（自主招生）"
     },
     {
       "year": 2025,
-      "id": "official-2025-first-batch-result",
-      "title": "2025年普通高中第一批次录取结果（自主招生）",
       "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "sha256": "96f5b7ad38cd00b61c7d31e85fd6d262948ba39242bd7123246d2795a93b005a",
-      "fetchedAt": "2026-08-01T15:10:47.305Z",
-      "parserVersion": "1.0.0"
+      "sha256": "307f179ea91200568a52bec4e6a7f189eb5fecb2f255384242980380346bf14f",
+      "fetchedAt": "2026-12-26T03:26:38.687Z",
+      "parserVersion": "2.0.0",
+      "id": "official-2025-first-batch-result",
+      "title": "2025年普通高中第一批次录取结果（自主招生）"
+    },
+    {
+      "year": 2024,
+      "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "sha256": "4db9e7b222b1518f9ce27ae248d6476639b012ff2323e9295a14b7c589b78e56",
+      "fetchedAt": "2026-12-26T03:26:38.600Z",
+      "parserVersion": "2.0.0",
+      "id": "official-2024-first-batch-result",
+      "title": "2024年普通高中第一批次录取结果（自主招生）"
+    },
+    {
+      "year": 2023,
+      "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "sha256": "b33fbbad4d5acf698c8fed3ab09d1361b12ccf57f32f2c4f74f8a30d40bec287",
+      "fetchedAt": "2026-12-26T03:26:38.522Z",
+      "parserVersion": "2.0.0",
+      "id": "official-2023-first-batch-result",
+      "title": "2023年普通高中第一批次录取结果（自主招生）"
+    },
+    {
+      "year": 2022,
+      "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "sha256": "99a668d1d2599cc1d9b4f6ce5ee24da557a9adba8a22dac5ec76e9e8dd6c0f64",
+      "fetchedAt": "2026-12-26T03:26:38.320Z",
+      "imageUrl": "https://gzzk.gz.gov.cn/img/0/686/686402/8417077.png",
+      "imageSha256": "9d9b99313a9589250601b83d1940a96937c37bcef1c2f73dce3a95b6ba996f53",
+      "parserVersion": "2.0.0",
+      "id": "official-2022-first-batch-result",
+      "title": "2022年普通高中第一批次录取结果（自主招生）"
+    },
+    {
+      "year": 2021,
+      "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_7408833.html",
+      "sha256": "07a60700082d1ba6d18205d94f01ac411cb43b2bc6f021dec441295a56c4f611",
+      "fetchedAt": "2026-12-26T03:26:38.254Z",
+      "parserVersion": "2.0.0",
+      "id": "official-2021-first-batch-result",
+      "title": "2021年普通高中第一批次录取结果（自主招生）",
+      "note": "该公告说明预录取条件，未提供逐校末位成绩。"
     }
   ],
   "records": [
@@ -50,11 +104,12 @@
       "sourceSchoolName": "华南师范大学附属中学（石牌校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 87.1827,
-      "nonHouseholdCompositeScore": 87.4012,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.1827,
+      "nonHouseholdCompositeScore": 87.4012
     },
     {
       "year": 2026,
@@ -64,11 +119,12 @@
       "sourceSchoolName": "华南师范大学附属中学（知识城校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 85.942,
-      "nonHouseholdCompositeScore": 86.6284,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 85.942,
+      "nonHouseholdCompositeScore": 86.6284
     },
     {
       "year": 2026,
@@ -78,11 +134,12 @@
       "sourceSchoolName": "广东实验中学（荔湾校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 90.4662,
-      "nonHouseholdCompositeScore": 91.0904,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 90.4662,
+      "nonHouseholdCompositeScore": 91.0904
     },
     {
       "year": 2026,
@@ -92,11 +149,12 @@
       "sourceSchoolName": "广东实验中学（白云校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 89.9114,
-      "nonHouseholdCompositeScore": 90.1805,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 89.9114,
+      "nonHouseholdCompositeScore": 90.1805
     },
     {
       "year": 2026,
@@ -106,11 +164,13 @@
       "sourceSchoolName": "广东广雅中学（荔湾校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 90.6148,
-      "nonHouseholdCompositeScore": 90.7778,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdTieRank": 14,
+      "householdCompositeScore": 90.6148,
+      "nonHouseholdCompositeScore": 90.7778
     },
     {
       "year": 2026,
@@ -120,11 +180,12 @@
       "sourceSchoolName": "广东广雅中学（花都校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 88.9173,
-      "nonHouseholdCompositeScore": 89.7358,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 88.9173,
+      "nonHouseholdCompositeScore": 89.7358
     },
     {
       "year": 2026,
@@ -134,11 +195,12 @@
       "sourceSchoolName": "广州市执信中学（执信路校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 84.8669,
-      "nonHouseholdCompositeScore": 85.6219,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 84.8669,
+      "nonHouseholdCompositeScore": 85.6219
     },
     {
       "year": 2026,
@@ -148,11 +210,12 @@
       "sourceSchoolName": "广州市执信中学（天河校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 83.897,
-      "nonHouseholdCompositeScore": 83.8993,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 83.897,
+      "nonHouseholdCompositeScore": 83.8993
     },
     {
       "year": 2026,
@@ -162,11 +225,12 @@
       "sourceSchoolName": "广州市第二中学",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 86.242,
-      "nonHouseholdCompositeScore": 87.1519,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 86.242,
+      "nonHouseholdCompositeScore": 87.1519
     },
     {
       "year": 2026,
@@ -176,11 +240,12 @@
       "sourceSchoolName": "广州市第六中学（海珠校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 88.7373,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 88.7373,
+      "nonHouseholdCompositeScore": null
     },
     {
       "year": 2026,
@@ -190,11 +255,12 @@
       "sourceSchoolName": "广州市第六中学（从化校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 82.0481,
-      "nonHouseholdCompositeScore": 82.9388,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 82.0481,
+      "nonHouseholdCompositeScore": 82.9388
     },
     {
       "year": 2026,
@@ -204,11 +270,12 @@
       "sourceSchoolName": "广州市第六中学（花都校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 77.858,
-      "nonHouseholdCompositeScore": 77.9037,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 77.858,
+      "nonHouseholdCompositeScore": 77.9037
     },
     {
       "year": 2026,
@@ -218,11 +285,12 @@
       "sourceSchoolName": "广东华侨中学",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 82.2241,
-      "nonHouseholdCompositeScore": 82.7054,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 82.2241,
+      "nonHouseholdCompositeScore": 82.7054
     },
     {
       "year": 2026,
@@ -232,11 +300,12 @@
       "sourceSchoolName": "广州协和学校",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 84.7988,
-      "nonHouseholdCompositeScore": 87.5901,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 84.7988,
+      "nonHouseholdCompositeScore": 87.5901
     },
     {
       "year": 2026,
@@ -246,11 +315,12 @@
       "sourceSchoolName": "广州大学附属中学",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 81.5136,
-      "nonHouseholdCompositeScore": 81.7321,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 81.5136,
+      "nonHouseholdCompositeScore": 81.7321
     },
     {
       "year": 2026,
@@ -260,11 +330,12 @@
       "sourceSchoolName": "广州市铁一中学（越秀校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 76.4691,
-      "nonHouseholdCompositeScore": 78.6636,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 76.4691,
+      "nonHouseholdCompositeScore": 78.6636
     },
     {
       "year": 2026,
@@ -274,11 +345,12 @@
       "sourceSchoolName": "广州市铁一中学（番禺校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 78.0815,
-      "nonHouseholdCompositeScore": 78.3099,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 78.0815,
+      "nonHouseholdCompositeScore": 78.3099
     },
     {
       "year": 2026,
@@ -288,11 +360,12 @@
       "sourceSchoolName": "广州市铁一中学（白云校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 75.4222,
-      "nonHouseholdCompositeScore": 75.5315,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 75.4222,
+      "nonHouseholdCompositeScore": 75.5315
     },
     {
       "year": 2026,
@@ -302,11 +375,12 @@
       "sourceSchoolName": "广州外国语学校",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 83.1264,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 83.1264,
+      "nonHouseholdCompositeScore": null
     },
     {
       "year": 2026,
@@ -316,11 +390,12 @@
       "sourceSchoolName": "清华附中湾区学校（智谷校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 80.661,
-      "nonHouseholdCompositeScore": 81.1952,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 80.661,
+      "nonHouseholdCompositeScore": 81.1952
     },
     {
       "year": 2026,
@@ -330,11 +405,12 @@
       "sourceSchoolName": "清华附中湾区学校（智慧城校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 82.6988,
-      "nonHouseholdCompositeScore": 83.5844,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 82.6988,
+      "nonHouseholdCompositeScore": 83.5844
     },
     {
       "year": 2026,
@@ -344,25 +420,27 @@
       "sourceSchoolName": "广州市第一中学",
       "ownership": "公办",
       "scope": "荔湾区",
-      "householdCompositeScore": 79.2098,
-      "nonHouseholdCompositeScore": 78.7969,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 79.2098,
+      "nonHouseholdCompositeScore": 78.7969
     },
     {
       "year": 2026,
       "sequence": 23,
       "schoolId": "gz-d93473f23283",
-      "schoolName": "广州市真光中学（校本部）",
+      "schoolName": "广州市真光中学",
       "sourceSchoolName": "广州市真光中学",
       "ownership": "公办",
       "scope": "荔湾区",
-      "householdCompositeScore": 85.7293,
-      "nonHouseholdCompositeScore": 86.2486,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 85.7293,
+      "nonHouseholdCompositeScore": 86.2486
     },
     {
       "year": 2026,
@@ -372,11 +450,12 @@
       "sourceSchoolName": "广州市真光中学（汾水校区）",
       "ownership": "公办",
       "scope": "荔湾区",
-      "householdCompositeScore": 75.5765,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 75.5765,
+      "nonHouseholdCompositeScore": null
     },
     {
       "year": 2026,
@@ -386,25 +465,27 @@
       "sourceSchoolName": "广州市真光中学（广钢校区）",
       "ownership": "公办",
       "scope": "荔湾区",
-      "householdCompositeScore": 82.1654,
-      "nonHouseholdCompositeScore": 82.5519,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 82.1654,
+      "nonHouseholdCompositeScore": 82.5519
     },
     {
       "year": 2026,
       "sequence": 26,
       "schoolId": "gz-8310deb2ea5a",
-      "schoolName": "广州市第七中学（校本部）",
+      "schoolName": "广州市第七中学",
       "sourceSchoolName": "广州市第七中学",
       "ownership": "公办",
       "scope": "越秀区",
-      "householdCompositeScore": 88.4579,
-      "nonHouseholdCompositeScore": 89.1407,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 88.4579,
+      "nonHouseholdCompositeScore": 89.1407
     },
     {
       "year": 2026,
@@ -414,25 +495,27 @@
       "sourceSchoolName": "广州市第七中学（麓湖校区）",
       "ownership": "公办",
       "scope": "越秀区",
-      "householdCompositeScore": 79.2062,
-      "nonHouseholdCompositeScore": 78.8641,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 79.2062,
+      "nonHouseholdCompositeScore": 78.8641
     },
     {
       "year": 2026,
       "sequence": 28,
       "schoolId": "gz-ec1a75c75160",
-      "schoolName": "广州市第十六中学（校本部）",
+      "schoolName": "广州市第十六中学",
       "sourceSchoolName": "广州市第十六中学",
       "ownership": "公办",
       "scope": "越秀区",
-      "householdCompositeScore": 86.8822,
-      "nonHouseholdCompositeScore": 87.1079,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 86.8822,
+      "nonHouseholdCompositeScore": 87.1079
     },
     {
       "year": 2026,
@@ -442,11 +525,12 @@
       "sourceSchoolName": "广州市第十六中学（水荫校区）",
       "ownership": "公办",
       "scope": "越秀区",
-      "householdCompositeScore": 81.5506,
-      "nonHouseholdCompositeScore": 82.032,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 81.5506,
+      "nonHouseholdCompositeScore": 82.032
     },
     {
       "year": 2026,
@@ -456,25 +540,27 @@
       "sourceSchoolName": "广州市育才中学",
       "ownership": "公办",
       "scope": "越秀区",
-      "householdCompositeScore": 83.4469,
-      "nonHouseholdCompositeScore": 83.4433,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 83.4469,
+      "nonHouseholdCompositeScore": 83.4433
     },
     {
       "year": 2026,
       "sequence": 31,
       "schoolId": "gz-3ffdae4a2e72",
-      "schoolName": "广州市第五中学（校本部）",
+      "schoolName": "广州市第五中学",
       "sourceSchoolName": "广州市第五中学",
       "ownership": "公办",
       "scope": "海珠区",
-      "householdCompositeScore": 86.8988,
-      "nonHouseholdCompositeScore": 89.0753,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 86.8988,
+      "nonHouseholdCompositeScore": 89.0753
     },
     {
       "year": 2026,
@@ -484,39 +570,42 @@
       "sourceSchoolName": "广州市第五中学（金碧校区）",
       "ownership": "公办",
       "scope": "海珠区",
-      "householdCompositeScore": 78.8704,
-      "nonHouseholdCompositeScore": 81.179,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 78.8704,
+      "nonHouseholdCompositeScore": 81.179
     },
     {
       "year": 2026,
       "sequence": 33,
       "schoolId": "gz-e46ea8053870",
-      "schoolName": "广州市南武中学（校本部）",
+      "schoolName": "广州市南武中学",
       "sourceSchoolName": "广州市南武中学",
       "ownership": "公办",
       "scope": "海珠区",
-      "householdCompositeScore": 85.9652,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 85.9652,
+      "nonHouseholdCompositeScore": null
     },
     {
       "year": 2026,
       "sequence": 34,
       "schoolId": "gz-7d41f8668918",
-      "schoolName": "广州市海珠外国语实验中学（校本部）",
+      "schoolName": "广州市海珠外国语实验中学",
       "sourceSchoolName": "广州市海珠外国语实验中学",
       "ownership": "公办",
       "scope": "海珠区",
-      "householdCompositeScore": 85.3938,
-      "nonHouseholdCompositeScore": 86.1926,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 85.3938,
+      "nonHouseholdCompositeScore": 86.1926
     },
     {
       "year": 2026,
@@ -526,11 +615,12 @@
       "sourceSchoolName": "广州市海珠外国语实验中学（江海校区）",
       "ownership": "公办",
       "scope": "海珠区",
-      "householdCompositeScore": 77.7272,
-      "nonHouseholdCompositeScore": 77.6358,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 77.7272,
+      "nonHouseholdCompositeScore": 77.6358
     },
     {
       "year": 2026,
@@ -540,11 +630,12 @@
       "sourceSchoolName": "广州中学",
       "ownership": "公办",
       "scope": "天河区",
-      "householdCompositeScore": 82.2944,
-      "nonHouseholdCompositeScore": 82.41,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 82.2944,
+      "nonHouseholdCompositeScore": 82.41
     },
     {
       "year": 2026,
@@ -554,11 +645,12 @@
       "sourceSchoolName": "广州市天河外国语学校（珠江新城校区）",
       "ownership": "公办",
       "scope": "天河区",
-      "householdCompositeScore": 87.5758,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.5758,
+      "nonHouseholdCompositeScore": null
     },
     {
       "year": 2026,
@@ -568,11 +660,12 @@
       "sourceSchoolName": "广州市天河外国语学校（智慧城校区）",
       "ownership": "公办",
       "scope": "天河区",
-      "householdCompositeScore": 84.6179,
-      "nonHouseholdCompositeScore": 85.183,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 84.6179,
+      "nonHouseholdCompositeScore": 85.183
     },
     {
       "year": 2026,
@@ -582,11 +675,12 @@
       "sourceSchoolName": "广州市培英中学（白云新城校区）",
       "ownership": "公办",
       "scope": "白云区",
-      "householdCompositeScore": 88.1995,
-      "nonHouseholdCompositeScore": 88.6294,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 88.1995,
+      "nonHouseholdCompositeScore": 88.6294
     },
     {
       "year": 2026,
@@ -596,11 +690,12 @@
       "sourceSchoolName": "广州市培英中学（鹤洞校区）",
       "ownership": "公办",
       "scope": "白云区",
-      "householdCompositeScore": 83.2674,
-      "nonHouseholdCompositeScore": 83.5504,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 83.2674,
+      "nonHouseholdCompositeScore": 83.5504
     },
     {
       "year": 2026,
@@ -610,11 +705,12 @@
       "sourceSchoolName": "广州市第六十五中学（江高校区）",
       "ownership": "公办",
       "scope": "白云区",
-      "householdCompositeScore": 78.149,
-      "nonHouseholdCompositeScore": 78.3532,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 78.149,
+      "nonHouseholdCompositeScore": 78.3532
     },
     {
       "year": 2026,
@@ -624,11 +720,12 @@
       "sourceSchoolName": "广州市第六十五中学（同德校区）",
       "ownership": "公办",
       "scope": "白云区",
-      "householdCompositeScore": 77.2741,
-      "nonHouseholdCompositeScore": 76.9983,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 77.2741,
+      "nonHouseholdCompositeScore": 76.9983
     },
     {
       "year": 2026,
@@ -638,11 +735,12 @@
       "sourceSchoolName": "广州市第六十五中学（江府校区）",
       "ownership": "公办",
       "scope": "白云区",
-      "householdCompositeScore": 75.5104,
-      "nonHouseholdCompositeScore": 78.7589,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 75.5104,
+      "nonHouseholdCompositeScore": 78.7589
     },
     {
       "year": 2026,
@@ -652,11 +750,12 @@
       "sourceSchoolName": "广州市第八十六中学",
       "ownership": "公办",
       "scope": "黄埔区",
-      "householdCompositeScore": 87.248,
-      "nonHouseholdCompositeScore": 87.9936,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.248,
+      "nonHouseholdCompositeScore": 87.9936
     },
     {
       "year": 2026,
@@ -666,11 +765,12 @@
       "sourceSchoolName": "广州市玉岩中学",
       "ownership": "公办",
       "scope": "黄埔区",
-      "householdCompositeScore": 87.7679,
-      "nonHouseholdCompositeScore": 88.3272,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.7679,
+      "nonHouseholdCompositeScore": 88.3272
     },
     {
       "year": 2026,
@@ -680,11 +780,12 @@
       "sourceSchoolName": "广州实验中学",
       "ownership": "公办",
       "scope": "黄埔区",
-      "householdCompositeScore": 78.989,
-      "nonHouseholdCompositeScore": 80.5867,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 78.989,
+      "nonHouseholdCompositeScore": 80.5867
     },
     {
       "year": 2026,
@@ -694,11 +795,12 @@
       "sourceSchoolName": "广东仲元中学",
       "ownership": "公办",
       "scope": "番禺区",
-      "householdCompositeScore": 87.1522,
-      "nonHouseholdCompositeScore": 87.36,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.1522,
+      "nonHouseholdCompositeScore": 87.36
     },
     {
       "year": 2026,
@@ -708,11 +810,12 @@
       "sourceSchoolName": "广东番禺中学",
       "ownership": "公办",
       "scope": "番禺区",
-      "householdCompositeScore": 81.0653,
-      "nonHouseholdCompositeScore": 81.1625,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 81.0653,
+      "nonHouseholdCompositeScore": 81.1625
     },
     {
       "year": 2026,
@@ -722,11 +825,12 @@
       "sourceSchoolName": "广州市番禺区象贤中学",
       "ownership": "公办",
       "scope": "番禺区",
-      "householdCompositeScore": 75.5019,
-      "nonHouseholdCompositeScore": 77.2575,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 75.5019,
+      "nonHouseholdCompositeScore": 77.2575
     },
     {
       "year": 2026,
@@ -736,11 +840,12 @@
       "sourceSchoolName": "广州市花都区秀全中学",
       "ownership": "公办",
       "scope": "花都区",
-      "householdCompositeScore": 85.9074,
-      "nonHouseholdCompositeScore": 85.911,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 85.9074,
+      "nonHouseholdCompositeScore": 85.911
     },
     {
       "year": 2026,
@@ -750,11 +855,12 @@
       "sourceSchoolName": "广州市第二中学南沙天元学校",
       "ownership": "公办",
       "scope": "南沙区",
-      "householdCompositeScore": 85.8438,
-      "nonHouseholdCompositeScore": 86.803,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 85.8438,
+      "nonHouseholdCompositeScore": 86.803
     },
     {
       "year": 2026,
@@ -764,11 +870,12 @@
       "sourceSchoolName": "广州大学附属中学南沙实验学校",
       "ownership": "公办",
       "scope": "南沙区",
-      "householdCompositeScore": 89.143,
-      "nonHouseholdCompositeScore": 89.6109,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 89.143,
+      "nonHouseholdCompositeScore": 89.6109
     },
     {
       "year": 2026,
@@ -778,11 +885,12 @@
       "sourceSchoolName": "广州市增城区增城中学",
       "ownership": "公办",
       "scope": "增城区",
-      "householdCompositeScore": 82.7704,
-      "nonHouseholdCompositeScore": 83.3789,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 82.7704,
+      "nonHouseholdCompositeScore": 83.3789
     },
     {
       "year": 2026,
@@ -792,11 +900,12 @@
       "sourceSchoolName": "广州市增城区应元学校",
       "ownership": "公办",
       "scope": "增城区",
-      "householdCompositeScore": 84.321,
-      "nonHouseholdCompositeScore": 84.5381,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 84.321,
+      "nonHouseholdCompositeScore": 84.5381
     },
     {
       "year": 2026,
@@ -806,11 +915,12 @@
       "sourceSchoolName": "广州市从化区从化中学",
       "ownership": "公办",
       "scope": "从化区",
-      "householdCompositeScore": 73.3951,
-      "nonHouseholdCompositeScore": 75.7235,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 73.3951,
+      "nonHouseholdCompositeScore": 75.7235
     },
     {
       "year": 2026,
@@ -820,11 +930,13 @@
       "sourceSchoolName": "广州天省实验学校",
       "ownership": "民办",
       "scope": "全市",
-      "householdCompositeScore": 78.989,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2026-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 78.989,
+      "nonHouseholdCompositeScore": null,
+      "unifiedCompositeScore": 78.989
     },
     {
       "year": 2025,
@@ -834,11 +946,12 @@
       "sourceSchoolName": "华南师范大学附属中学（石牌校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 87.6556,
-      "nonHouseholdCompositeScore": 88.0728,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.6556,
+      "nonHouseholdCompositeScore": 88.0728
     },
     {
       "year": 2025,
@@ -848,11 +961,12 @@
       "sourceSchoolName": "华南师范大学附属中学（知识城校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 85.958,
-      "nonHouseholdCompositeScore": 86.0852,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 85.958,
+      "nonHouseholdCompositeScore": 86.0852
     },
     {
       "year": 2025,
@@ -862,11 +976,12 @@
       "sourceSchoolName": "广东实验中学（荔湾校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 87.8852,
-      "nonHouseholdCompositeScore": 88.274,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.8852,
+      "nonHouseholdCompositeScore": 88.274
     },
     {
       "year": 2025,
@@ -876,11 +991,12 @@
       "sourceSchoolName": "广东实验中学（白云校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 88.337,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 88.337,
+      "nonHouseholdCompositeScore": null
     },
     {
       "year": 2025,
@@ -890,11 +1006,12 @@
       "sourceSchoolName": "广东广雅中学（荔湾校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 89.7905,
-      "nonHouseholdCompositeScore": 90.0072,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 89.7905,
+      "nonHouseholdCompositeScore": 90.0072
     },
     {
       "year": 2025,
@@ -904,11 +1021,12 @@
       "sourceSchoolName": "广东广雅中学（花都校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 89.6888,
-      "nonHouseholdCompositeScore": 90.6165,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 89.6888,
+      "nonHouseholdCompositeScore": 90.6165
     },
     {
       "year": 2025,
@@ -918,11 +1036,12 @@
       "sourceSchoolName": "广州市执信中学（执信路校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 85.9012,
-      "nonHouseholdCompositeScore": 88.3062,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 85.9012,
+      "nonHouseholdCompositeScore": 88.3062
     },
     {
       "year": 2025,
@@ -932,11 +1051,12 @@
       "sourceSchoolName": "广州市执信中学（天河校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 87.1469,
-      "nonHouseholdCompositeScore": 89.237,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.1469,
+      "nonHouseholdCompositeScore": 89.237
     },
     {
       "year": 2025,
@@ -946,11 +1066,12 @@
       "sourceSchoolName": "广州市第二中学",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 87.7012,
-      "nonHouseholdCompositeScore": 90.8691,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.7012,
+      "nonHouseholdCompositeScore": 90.8691
     },
     {
       "year": 2025,
@@ -960,11 +1081,12 @@
       "sourceSchoolName": "广州市第六中学（海珠校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 82.8143,
-      "nonHouseholdCompositeScore": 83.1165,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 82.8143,
+      "nonHouseholdCompositeScore": 83.1165
     },
     {
       "year": 2025,
@@ -974,11 +1096,12 @@
       "sourceSchoolName": "广州市第六中学（从化校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 79.3598,
-      "nonHouseholdCompositeScore": 79.7373,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 79.3598,
+      "nonHouseholdCompositeScore": 79.7373
     },
     {
       "year": 2025,
@@ -988,11 +1111,12 @@
       "sourceSchoolName": "广州市第六中学（花都校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 80.6346,
-      "nonHouseholdCompositeScore": 81.5086,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 80.6346,
+      "nonHouseholdCompositeScore": 81.5086
     },
     {
       "year": 2025,
@@ -1002,11 +1126,12 @@
       "sourceSchoolName": "广东华侨中学",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 81.4477,
-      "nonHouseholdCompositeScore": 83.6404,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 81.4477,
+      "nonHouseholdCompositeScore": 83.6404
     },
     {
       "year": 2025,
@@ -1016,11 +1141,12 @@
       "sourceSchoolName": "广州大学附属中学",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 83.7605,
-      "nonHouseholdCompositeScore": 88.5519,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 83.7605,
+      "nonHouseholdCompositeScore": 88.5519
     },
     {
       "year": 2025,
@@ -1030,11 +1156,12 @@
       "sourceSchoolName": "广州协和学校",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 82.5877,
-      "nonHouseholdCompositeScore": 83.0247,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 82.5877,
+      "nonHouseholdCompositeScore": 83.0247
     },
     {
       "year": 2025,
@@ -1044,11 +1171,12 @@
       "sourceSchoolName": "广州市铁一中学（越秀校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 86.777,
-      "nonHouseholdCompositeScore": 88.8005,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 86.777,
+      "nonHouseholdCompositeScore": 88.8005
     },
     {
       "year": 2025,
@@ -1058,11 +1186,12 @@
       "sourceSchoolName": "广州市铁一中学（番禺校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 86.5388,
-      "nonHouseholdCompositeScore": 86.5321,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 86.5388,
+      "nonHouseholdCompositeScore": 86.5321
     },
     {
       "year": 2025,
@@ -1072,11 +1201,12 @@
       "sourceSchoolName": "广州市铁一中学（白云校区）",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 83.3373,
-      "nonHouseholdCompositeScore": 83.6879,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 83.3373,
+      "nonHouseholdCompositeScore": 83.6879
     },
     {
       "year": 2025,
@@ -1086,25 +1216,27 @@
       "sourceSchoolName": "广州外国语学校",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 83.1914,
-      "nonHouseholdCompositeScore": 83.5778,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 83.1914,
+      "nonHouseholdCompositeScore": 83.5778
     },
     {
       "year": 2025,
       "sequence": 20,
-      "schoolId": null,
+      "schoolId": "gz-0c0a8676ec8c",
       "schoolName": "清华附中湾区学校",
       "sourceSchoolName": "清华附中湾区学校",
       "ownership": "公办",
       "scope": "全市",
-      "householdCompositeScore": 82.1081,
-      "nonHouseholdCompositeScore": 83.0758,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": "官方历史名称或校区口径与2026名单不同，未强行合并"
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 82.1081,
+      "nonHouseholdCompositeScore": 83.0758
     },
     {
       "year": 2025,
@@ -1114,25 +1246,27 @@
       "sourceSchoolName": "广州市第一中学",
       "ownership": "公办",
       "scope": "荔湾区",
-      "householdCompositeScore": 81.8032,
-      "nonHouseholdCompositeScore": 82.0226,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 81.8032,
+      "nonHouseholdCompositeScore": 82.0226
     },
     {
       "year": 2025,
       "sequence": 22,
       "schoolId": "gz-d93473f23283",
-      "schoolName": "广州市真光中学（校本部）",
+      "schoolName": "广州市真光中学",
       "sourceSchoolName": "广州市真光中学",
       "ownership": "公办",
       "scope": "荔湾区",
-      "householdCompositeScore": 84.638,
-      "nonHouseholdCompositeScore": 84.5951,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 84.638,
+      "nonHouseholdCompositeScore": 84.5951
     },
     {
       "year": 2025,
@@ -1142,11 +1276,12 @@
       "sourceSchoolName": "广州市真光中学（汾水校区）",
       "ownership": "公办",
       "scope": "荔湾区",
-      "householdCompositeScore": 66.4444,
-      "nonHouseholdCompositeScore": 76.0185,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 66.4444,
+      "nonHouseholdCompositeScore": 76.0185
     },
     {
       "year": 2025,
@@ -1156,53 +1291,57 @@
       "sourceSchoolName": "广州市真光中学（广钢校区）",
       "ownership": "公办",
       "scope": "荔湾区",
-      "householdCompositeScore": 80.2033,
-      "nonHouseholdCompositeScore": 80.7362,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 80.2033,
+      "nonHouseholdCompositeScore": 80.7362
     },
     {
       "year": 2025,
       "sequence": 25,
       "schoolId": "gz-8310deb2ea5a",
-      "schoolName": "广州市第七中学（校本部）",
+      "schoolName": "广州市第七中学",
       "sourceSchoolName": "广州市第七中学",
       "ownership": "公办",
       "scope": "越秀区",
-      "householdCompositeScore": 87.5001,
-      "nonHouseholdCompositeScore": 88.5815,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.5001,
+      "nonHouseholdCompositeScore": 88.5815
     },
     {
       "year": 2025,
       "sequence": 26,
-      "schoolId": null,
+      "schoolId": "gz-65aee10eb2d8",
       "schoolName": "广州市第七中学（桂花校区）",
       "sourceSchoolName": "广州市第七中学（桂花校区）",
       "ownership": "公办",
       "scope": "越秀区",
-      "householdCompositeScore": 81.2148,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": "官方历史名称或校区口径与2026名单不同，未强行合并"
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 81.2148,
+      "nonHouseholdCompositeScore": null
     },
     {
       "year": 2025,
       "sequence": 27,
       "schoolId": "gz-ec1a75c75160",
-      "schoolName": "广州市第十六中学（校本部）",
+      "schoolName": "广州市第十六中学",
       "sourceSchoolName": "广州市第十六中学",
       "ownership": "公办",
       "scope": "越秀区",
-      "householdCompositeScore": 87.5301,
-      "nonHouseholdCompositeScore": 87.4486,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.5301,
+      "nonHouseholdCompositeScore": 87.4486
     },
     {
       "year": 2025,
@@ -1212,11 +1351,12 @@
       "sourceSchoolName": "广州市第十六中学（水荫校区）",
       "ownership": "公办",
       "scope": "越秀区",
-      "householdCompositeScore": 79.8544,
-      "nonHouseholdCompositeScore": 80.6394,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 79.8544,
+      "nonHouseholdCompositeScore": 80.6394
     },
     {
       "year": 2025,
@@ -1226,25 +1366,27 @@
       "sourceSchoolName": "广州市育才中学",
       "ownership": "公办",
       "scope": "越秀区",
-      "householdCompositeScore": 83.2212,
-      "nonHouseholdCompositeScore": 84.119,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 83.2212,
+      "nonHouseholdCompositeScore": 84.119
     },
     {
       "year": 2025,
       "sequence": 30,
       "schoolId": "gz-3ffdae4a2e72",
-      "schoolName": "广州市第五中学（校本部）",
+      "schoolName": "广州市第五中学",
       "sourceSchoolName": "广州市第五中学",
       "ownership": "公办",
       "scope": "海珠区",
-      "householdCompositeScore": 88.2605,
-      "nonHouseholdCompositeScore": 89.1864,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 88.2605,
+      "nonHouseholdCompositeScore": 89.1864
     },
     {
       "year": 2025,
@@ -1254,39 +1396,42 @@
       "sourceSchoolName": "广州市第五中学（金碧校区）",
       "ownership": "公办",
       "scope": "海珠区",
-      "householdCompositeScore": 86.7519,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 86.7519,
+      "nonHouseholdCompositeScore": null
     },
     {
       "year": 2025,
       "sequence": 32,
       "schoolId": "gz-e46ea8053870",
-      "schoolName": "广州市南武中学（校本部）",
+      "schoolName": "广州市南武中学",
       "sourceSchoolName": "广州市南武中学",
       "ownership": "公办",
       "scope": "海珠区",
-      "householdCompositeScore": 86.8916,
-      "nonHouseholdCompositeScore": 87.1459,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 86.8916,
+      "nonHouseholdCompositeScore": 87.1459
     },
     {
       "year": 2025,
       "sequence": 33,
       "schoolId": "gz-7d41f8668918",
-      "schoolName": "广州市海珠外国语实验中学（校本部）",
+      "schoolName": "广州市海珠外国语实验中学",
       "sourceSchoolName": "广州市海珠外国语实验中学",
       "ownership": "公办",
       "scope": "海珠区",
-      "householdCompositeScore": 87.3309,
-      "nonHouseholdCompositeScore": 87.316,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.3309,
+      "nonHouseholdCompositeScore": 87.316
     },
     {
       "year": 2025,
@@ -1296,11 +1441,12 @@
       "sourceSchoolName": "广州市海珠外国语实验中学（江海校区）",
       "ownership": "公办",
       "scope": "海珠区",
-      "householdCompositeScore": 81.0679,
-      "nonHouseholdCompositeScore": 82.3444,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 81.0679,
+      "nonHouseholdCompositeScore": 82.3444
     },
     {
       "year": 2025,
@@ -1310,11 +1456,12 @@
       "sourceSchoolName": "广州中学",
       "ownership": "公办",
       "scope": "天河区",
-      "householdCompositeScore": 84.9765,
-      "nonHouseholdCompositeScore": 86.8907,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 84.9765,
+      "nonHouseholdCompositeScore": 86.8907
     },
     {
       "year": 2025,
@@ -1324,11 +1471,12 @@
       "sourceSchoolName": "广州市天河外国语学校（珠江新城校区）",
       "ownership": "公办",
       "scope": "天河区",
-      "householdCompositeScore": 86.143,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 86.143,
+      "nonHouseholdCompositeScore": null
     },
     {
       "year": 2025,
@@ -1338,11 +1486,12 @@
       "sourceSchoolName": "广州市天河外国语学校（智慧城校区）",
       "ownership": "公办",
       "scope": "天河区",
-      "householdCompositeScore": 85.7444,
-      "nonHouseholdCompositeScore": 90.3542,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 85.7444,
+      "nonHouseholdCompositeScore": 90.3542
     },
     {
       "year": 2025,
@@ -1352,11 +1501,12 @@
       "sourceSchoolName": "广州市培英中学（白云新城校区）",
       "ownership": "公办",
       "scope": "白云区",
-      "householdCompositeScore": 87.0501,
-      "nonHouseholdCompositeScore": 88.5273,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.0501,
+      "nonHouseholdCompositeScore": 88.5273
     },
     {
       "year": 2025,
@@ -1366,11 +1516,12 @@
       "sourceSchoolName": "广州市培英中学（鹤洞校区）",
       "ownership": "公办",
       "scope": "白云区",
-      "householdCompositeScore": 83.0054,
-      "nonHouseholdCompositeScore": 83.584,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 83.0054,
+      "nonHouseholdCompositeScore": 83.584
     },
     {
       "year": 2025,
@@ -1380,11 +1531,12 @@
       "sourceSchoolName": "广州市第六十五中学（江高校区）",
       "ownership": "公办",
       "scope": "白云区",
-      "householdCompositeScore": 77.0838,
-      "nonHouseholdCompositeScore": 77.3668,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 77.0838,
+      "nonHouseholdCompositeScore": 77.3668
     },
     {
       "year": 2025,
@@ -1394,11 +1546,12 @@
       "sourceSchoolName": "广州市第六十五中学（同德校区）",
       "ownership": "公办",
       "scope": "白云区",
-      "householdCompositeScore": 75.7441,
-      "nonHouseholdCompositeScore": 77.1519,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 75.7441,
+      "nonHouseholdCompositeScore": 77.1519
     },
     {
       "year": 2025,
@@ -1408,11 +1561,12 @@
       "sourceSchoolName": "广州市第六十五中学（江府校区）",
       "ownership": "公办",
       "scope": "白云区",
-      "householdCompositeScore": 77.9619,
-      "nonHouseholdCompositeScore": 78.5538,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 77.9619,
+      "nonHouseholdCompositeScore": 78.5538
     },
     {
       "year": 2025,
@@ -1422,11 +1576,12 @@
       "sourceSchoolName": "广州市第八十六中学",
       "ownership": "公办",
       "scope": "黄埔区",
-      "householdCompositeScore": 86.3148,
-      "nonHouseholdCompositeScore": 86.5123,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 86.3148,
+      "nonHouseholdCompositeScore": 86.5123
     },
     {
       "year": 2025,
@@ -1436,11 +1591,12 @@
       "sourceSchoolName": "广州市玉岩中学",
       "ownership": "公办",
       "scope": "黄埔区",
-      "householdCompositeScore": 88.2765,
-      "nonHouseholdCompositeScore": 88.6222,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 88.2765,
+      "nonHouseholdCompositeScore": 88.6222
     },
     {
       "year": 2025,
@@ -1450,11 +1606,12 @@
       "sourceSchoolName": "广州实验中学",
       "ownership": "公办",
       "scope": "黄埔区",
-      "householdCompositeScore": 79.3383,
-      "nonHouseholdCompositeScore": 81.0832,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 79.3383,
+      "nonHouseholdCompositeScore": 81.0832
     },
     {
       "year": 2025,
@@ -1464,11 +1621,12 @@
       "sourceSchoolName": "广东仲元中学",
       "ownership": "公办",
       "scope": "番禺区",
-      "householdCompositeScore": 87.7415,
-      "nonHouseholdCompositeScore": 87.9215,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 87.7415,
+      "nonHouseholdCompositeScore": 87.9215
     },
     {
       "year": 2025,
@@ -1478,11 +1636,12 @@
       "sourceSchoolName": "广东番禺中学",
       "ownership": "公办",
       "scope": "番禺区",
-      "householdCompositeScore": 78.4432,
-      "nonHouseholdCompositeScore": 79.0759,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 78.4432,
+      "nonHouseholdCompositeScore": 79.0759
     },
     {
       "year": 2025,
@@ -1492,11 +1651,12 @@
       "sourceSchoolName": "广州市番禺区象贤中学",
       "ownership": "公办",
       "scope": "番禺区",
-      "householdCompositeScore": 73.6777,
-      "nonHouseholdCompositeScore": 74.8884,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 73.6777,
+      "nonHouseholdCompositeScore": 74.8884
     },
     {
       "year": 2025,
@@ -1506,11 +1666,12 @@
       "sourceSchoolName": "广州市花都区秀全中学",
       "ownership": "公办",
       "scope": "花都区",
-      "householdCompositeScore": 85.9159,
-      "nonHouseholdCompositeScore": 87.8409,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 85.9159,
+      "nonHouseholdCompositeScore": 87.8409
     },
     {
       "year": 2025,
@@ -1520,11 +1681,12 @@
       "sourceSchoolName": "广州市第二中学南沙天元学校",
       "ownership": "公办",
       "scope": "南沙区",
-      "householdCompositeScore": 83.5088,
-      "nonHouseholdCompositeScore": 83.7519,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 83.5088,
+      "nonHouseholdCompositeScore": 83.7519
     },
     {
       "year": 2025,
@@ -1534,11 +1696,12 @@
       "sourceSchoolName": "广州大学附属中学南沙实验学校",
       "ownership": "公办",
       "scope": "南沙区",
-      "householdCompositeScore": 89.8302,
-      "nonHouseholdCompositeScore": 89.5809,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 89.8302,
+      "nonHouseholdCompositeScore": 89.5809
     },
     {
       "year": 2025,
@@ -1548,11 +1711,12 @@
       "sourceSchoolName": "广州市增城区增城中学",
       "ownership": "公办",
       "scope": "增城区",
-      "householdCompositeScore": 78.7969,
-      "nonHouseholdCompositeScore": 79.0154,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 78.7969,
+      "nonHouseholdCompositeScore": 79.0154
     },
     {
       "year": 2025,
@@ -1562,11 +1726,12 @@
       "sourceSchoolName": "广州市增城区应元学校",
       "ownership": "公办",
       "scope": "增城区",
-      "householdCompositeScore": 75.6786,
-      "nonHouseholdCompositeScore": 78.4942,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 75.6786,
+      "nonHouseholdCompositeScore": 78.4942
     },
     {
       "year": 2025,
@@ -1576,11 +1741,12 @@
       "sourceSchoolName": "广州市从化区从化中学",
       "ownership": "公办",
       "scope": "从化区",
-      "householdCompositeScore": 76.9543,
-      "nonHouseholdCompositeScore": 77.2901,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 76.9543,
+      "nonHouseholdCompositeScore": 77.2901
     },
     {
       "year": 2025,
@@ -1590,25 +1756,2825 @@
       "sourceSchoolName": "广州天省实验学校",
       "ownership": "民办",
       "scope": "全市",
-      "householdCompositeScore": 79.0454,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": null
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 79.0454,
+      "nonHouseholdCompositeScore": null,
+      "unifiedCompositeScore": 79.0454
     },
     {
       "year": 2025,
       "sequence": 2,
-      "schoolId": null,
+      "schoolId": "gz-fa0f6a7cb5a2",
       "schoolName": "广州市黄广中学",
       "sourceSchoolName": "广州市黄广中学",
       "ownership": "民办",
       "scope": "全市",
-      "householdCompositeScore": 83.7014,
-      "nonHouseholdCompositeScore": null,
       "sourceId": "official-2025-first-batch-result",
       "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
-      "matchNote": "官方历史名称或校区口径与2026名单不同，未强行合并"
+      "matchNote": null,
+      "scoreType": "composite",
+      "householdCompositeScore": 83.7014,
+      "nonHouseholdCompositeScore": null,
+      "unifiedCompositeScore": 83.7014
+    },
+    {
+      "year": 2024,
+      "sequence": 1,
+      "schoolId": "gz-198c01489912",
+      "schoolName": "华南师范大学附属中学（石牌校区）",
+      "sourceSchoolName": "华南师范大学附属中学（石牌校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 71,
+        "exam": 735,
+        "tieRank": 170
+      },
+      "nonHousehold": {
+        "assessment": 80,
+        "exam": 754,
+        "tieRank": 23
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 4,
+      "schoolId": "gz-fd2a5311bae4",
+      "schoolName": "华南师范大学附属中学（知识城校区）",
+      "sourceSchoolName": "华南师范大学附属中学（知识城校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 77,
+        "exam": 737,
+        "tieRank": 152
+      },
+      "nonHousehold": {
+        "assessment": 82,
+        "exam": 724,
+        "tieRank": 101
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 2,
+      "schoolId": "gz-5424230557c2",
+      "schoolName": "广东实验中学（荔湾校区）",
+      "sourceSchoolName": "广东实验中学（荔湾校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 86,
+        "exam": 754,
+        "tieRank": 13
+      },
+      "nonHousehold": {
+        "assessment": 83.3,
+        "exam": 777,
+        "tieRank": 4
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 3,
+      "schoolId": "gz-503814527dc3",
+      "schoolName": "广东实验中学（白云校区）",
+      "sourceSchoolName": "广东实验中学（白云校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 84.3,
+        "exam": 740,
+        "tieRank": 155
+      },
+      "nonHousehold": {
+        "assessment": 85.7,
+        "exam": 737,
+        "tieRank": 132
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 5,
+      "schoolId": "gz-6b8cf4e3bb80",
+      "schoolName": "广东广雅中学（荔湾校区）",
+      "sourceSchoolName": "广东广雅中学（荔湾校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 74.8,
+        "exam": 744,
+        "tieRank": 24
+      },
+      "nonHousehold": {
+        "assessment": 95.1,
+        "exam": 709,
+        "tieRank": 23
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 15,
+      "schoolId": "gz-d88fc5845fdc",
+      "schoolName": "广东广雅中学（花都校区）",
+      "sourceSchoolName": "广东广雅中学（花都校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 80.6,
+        "exam": 722,
+        "tieRank": 216
+      },
+      "nonHousehold": {
+        "assessment": 88,
+        "exam": 717,
+        "tieRank": 68
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 6,
+      "schoolId": "gz-a356b84be321",
+      "schoolName": "广州市执信中学（执信路校区）",
+      "sourceSchoolName": "广州市执信中学（执信路校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 90,
+        "exam": 712,
+        "tieRank": 296
+      },
+      "nonHousehold": {
+        "assessment": 91,
+        "exam": 723,
+        "tieRank": 50
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 16,
+      "schoolId": "gz-284b2b772794",
+      "schoolName": "广州市执信中学（天河校区）",
+      "sourceSchoolName": "广州市执信中学（天河校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 81,
+        "exam": 761,
+        "tieRank": 4
+      },
+      "nonHousehold": {
+        "assessment": 86,
+        "exam": 756,
+        "tieRank": 11
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 7,
+      "schoolId": "gz-3a2e51774f57",
+      "schoolName": "广州市第二中学",
+      "sourceSchoolName": "广州市第二中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 76,
+        "exam": 756,
+        "tieRank": 29
+      },
+      "nonHousehold": {
+        "assessment": 83,
+        "exam": 732,
+        "tieRank": 195
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 8,
+      "schoolId": "gz-b610fbd1676b",
+      "schoolName": "广州市第六中学（海珠校区）",
+      "sourceSchoolName": "广州市第六中学（海珠校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 60,
+        "exam": 749,
+        "tieRank": 50
+      },
+      "nonHousehold": {
+        "assessment": 57,
+        "exam": 760,
+        "tieRank": 27
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 19,
+      "schoolId": "gz-d1dab230f119",
+      "schoolName": "广州市第六中学（从化校区）",
+      "sourceSchoolName": "广州市第六中学（从化校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 50,
+        "exam": 695,
+        "tieRank": 419
+      },
+      "nonHousehold": {
+        "assessment": 50,
+        "exam": 699,
+        "tieRank": 116
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 11,
+      "schoolId": "gz-96a493c0f2d1",
+      "schoolName": "广州大学附属中学",
+      "sourceSchoolName": "广州大学附属中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 60,
+        "exam": 734,
+        "tieRank": 110
+      },
+      "nonHousehold": {
+        "assessment": 67,
+        "exam": 720,
+        "tieRank": 246
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 10,
+      "schoolId": "gz-a9afa174ddb3",
+      "schoolName": "广州协和学校",
+      "sourceSchoolName": "广州协和学校",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 72,
+        "exam": 698,
+        "tieRank": 305
+      },
+      "nonHousehold": {
+        "assessment": 79,
+        "exam": 674,
+        "tieRank": 373
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 9,
+      "schoolId": "gz-2d5bcaab3eb7",
+      "schoolName": "广东华侨中学",
+      "sourceSchoolName": "广东华侨中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 83.4,
+        "exam": 662,
+        "tieRank": 419
+      },
+      "nonHousehold": {
+        "assessment": 81,
+        "exam": 692,
+        "tieRank": 382
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 12,
+      "schoolId": "gz-0a2cc03d55ef",
+      "schoolName": "广州市铁一中学（越秀校区）",
+      "sourceSchoolName": "广州市铁一中学（越秀校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 52,
+        "exam": 738,
+        "tieRank": 8
+      },
+      "nonHousehold": {
+        "assessment": 50.6,
+        "exam": 748,
+        "tieRank": 43
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 14,
+      "schoolId": "gz-727b6d8ff167",
+      "schoolName": "广州市铁一中学（番禺校区）",
+      "sourceSchoolName": "广州市铁一中学（番禺校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 53.8,
+        "exam": 732,
+        "tieRank": 3
+      },
+      "nonHousehold": {
+        "assessment": 62.4,
+        "exam": 750,
+        "tieRank": 31
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 17,
+      "schoolId": "gz-9a6f1f35a825",
+      "schoolName": "广州市铁一中学（白云校区）",
+      "sourceSchoolName": "广州市铁一中学（白云校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 45,
+        "exam": 729,
+        "tieRank": 127
+      },
+      "nonHousehold": {
+        "assessment": 41.8,
+        "exam": 742,
+        "tieRank": 102
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 13,
+      "schoolId": "gz-39546db6ee78",
+      "schoolName": "广州外国语学校",
+      "sourceSchoolName": "广州外国语学校",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 72.5,
+        "exam": 728,
+        "tieRank": 225
+      },
+      "nonHousehold": {
+        "assessment": 81.2,
+        "exam": 742,
+        "tieRank": 109
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 18,
+      "schoolId": "gz-0c0a8676ec8c",
+      "schoolName": "清华附中湾区学校",
+      "sourceSchoolName": "清华附中湾区学校",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 64.5,
+        "exam": 720,
+        "tieRank": 335
+      },
+      "nonHousehold": {
+        "assessment": 68,
+        "exam": 711,
+        "tieRank": 237
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 20,
+      "schoolId": "gz-6030e3e82113",
+      "schoolName": "广州市第一中学",
+      "sourceSchoolName": "广州市第一中学",
+      "ownership": "公办",
+      "scope": "荔湾区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 90.3,
+        "exam": 674,
+        "tieRank": 178
+      },
+      "nonHousehold": {
+        "assessment": 90.4,
+        "exam": 676,
+        "tieRank": 299
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 21,
+      "schoolId": "gz-d93473f23283",
+      "schoolName": "广州市真光中学",
+      "sourceSchoolName": "广州市真光中学",
+      "ownership": "公办",
+      "scope": "荔湾区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 73.7,
+        "exam": 709,
+        "tieRank": 77
+      },
+      "nonHousehold": {
+        "assessment": 71.2,
+        "exam": 720,
+        "tieRank": 200
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 22,
+      "schoolId": "gz-b24c8ca363ab",
+      "schoolName": "广州市真光中学（汾水校区）",
+      "sourceSchoolName": "广州市真光中学（汾水校区）",
+      "ownership": "公办",
+      "scope": "荔湾区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 30,
+        "exam": 667,
+        "tieRank": 79
+      },
+      "nonHousehold": {
+        "assessment": 42,
+        "exam": 624,
+        "tieRank": 271
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 23,
+      "schoolId": "gz-8310deb2ea5a",
+      "schoolName": "广州市第七中学",
+      "sourceSchoolName": "广州市第七中学",
+      "ownership": "公办",
+      "scope": "越秀区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 84,
+        "exam": 731,
+        "tieRank": 111
+      },
+      "nonHousehold": {
+        "assessment": 90,
+        "exam": 719,
+        "tieRank": 2
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 24,
+      "schoolId": "gz-ec1a75c75160",
+      "schoolName": "广州市第十六中学",
+      "sourceSchoolName": "广州市第十六中学",
+      "ownership": "公办",
+      "scope": "越秀区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 85,
+        "exam": 714,
+        "tieRank": 11
+      },
+      "nonHousehold": {
+        "assessment": 85.6,
+        "exam": 712,
+        "tieRank": 120
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 26,
+      "schoolId": "gz-7e4ccac84bc9",
+      "schoolName": "广州市第十六中学（水荫校区）",
+      "sourceSchoolName": "广州市第十六中学（水荫校区）",
+      "ownership": "公办",
+      "scope": "越秀区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 81.7,
+        "exam": 649,
+        "tieRank": 288
+      },
+      "nonHousehold": {
+        "assessment": 84,
+        "exam": 667,
+        "tieRank": 18
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 25,
+      "schoolId": "gz-81902b3f8aec",
+      "schoolName": "广州市育才中学",
+      "sourceSchoolName": "广州市育才中学",
+      "ownership": "公办",
+      "scope": "越秀区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 87.4,
+        "exam": 673,
+        "tieRank": 140
+      },
+      "nonHousehold": null
+    },
+    {
+      "year": 2024,
+      "sequence": 27,
+      "schoolId": "gz-3ffdae4a2e72",
+      "schoolName": "广州市第五中学",
+      "sourceSchoolName": "广州市第五中学",
+      "ownership": "公办",
+      "scope": "海珠区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 80,
+        "exam": 711,
+        "tieRank": 391
+      },
+      "nonHousehold": {
+        "assessment": 72,
+        "exam": 735,
+        "tieRank": 112
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 29,
+      "schoolId": "gz-0ef96b413381",
+      "schoolName": "广州市第五中学（金碧校区）",
+      "sourceSchoolName": "广州市第五中学（金碧校区）",
+      "ownership": "公办",
+      "scope": "海珠区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 88,
+        "exam": 653,
+        "tieRank": 155
+      },
+      "nonHousehold": {
+        "assessment": 92,
+        "exam": 687,
+        "tieRank": 158
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 28,
+      "schoolId": "gz-e46ea8053870",
+      "schoolName": "广州市南武中学",
+      "sourceSchoolName": "广州市南武中学",
+      "ownership": "公办",
+      "scope": "海珠区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 84,
+        "exam": 708,
+        "tieRank": 190
+      },
+      "nonHousehold": {
+        "assessment": 85,
+        "exam": 706,
+        "tieRank": 5
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 30,
+      "schoolId": "gz-7d41f8668918",
+      "schoolName": "广州市海珠外国语实验中学",
+      "sourceSchoolName": "广州市海珠外国语实验中学",
+      "ownership": "公办",
+      "scope": "海珠区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 78,
+        "exam": 722,
+        "tieRank": 298
+      },
+      "nonHousehold": {
+        "assessment": 98,
+        "exam": 681,
+        "tieRank": 109
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 31,
+      "schoolId": "gz-53982052dcc7",
+      "schoolName": "广州中学",
+      "sourceSchoolName": "广州中学",
+      "ownership": "公办",
+      "scope": "天河区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 81,
+        "exam": 704,
+        "tieRank": 168
+      },
+      "nonHousehold": null
+    },
+    {
+      "year": 2024,
+      "sequence": 33,
+      "schoolId": "gz-bebacfbd3819",
+      "schoolName": "广州市天河外国语学校",
+      "sourceSchoolName": "广州市天河外国语学校",
+      "ownership": "公办",
+      "scope": "天河区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 85,
+        "exam": 702,
+        "tieRank": 62
+      },
+      "nonHousehold": null
+    },
+    {
+      "year": 2024,
+      "sequence": 34,
+      "schoolId": "gz-36a40bf707ec",
+      "schoolName": "广州市培英中学（白云新城校区）",
+      "sourceSchoolName": "广州市培英中学（白云新城校区）",
+      "ownership": "公办",
+      "scope": "白云区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 89.5,
+        "exam": 704,
+        "tieRank": 249
+      },
+      "nonHousehold": {
+        "assessment": 89,
+        "exam": 706,
+        "tieRank": 202
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 36,
+      "schoolId": "gz-d0679fc04427",
+      "schoolName": "广州市培英中学（鹤洞校区）",
+      "sourceSchoolName": "广州市培英中学（鹤洞校区）",
+      "ownership": "公办",
+      "scope": "白云区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 82,
+        "exam": 672,
+        "tieRank": 181
+      },
+      "nonHousehold": {
+        "assessment": 92.5,
+        "exam": 674,
+        "tieRank": 303
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 35,
+      "schoolId": "gz-8ee20499f631",
+      "schoolName": "广州市第六十五中学（江高校区）",
+      "sourceSchoolName": "广州市第六十五中学（江高校区）",
+      "ownership": "公办",
+      "scope": "白云区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 90,
+        "exam": 681,
+        "tieRank": 332
+      },
+      "nonHousehold": {
+        "assessment": 89.2,
+        "exam": 687,
+        "tieRank": 333
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 37,
+      "schoolId": "gz-209157ce7865",
+      "schoolName": "广州市第六十五中学（同德校区）",
+      "sourceSchoolName": "广州市第六十五中学（同德校区）",
+      "ownership": "公办",
+      "scope": "白云区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 89.9,
+        "exam": 656,
+        "tieRank": 194
+      },
+      "nonHousehold": {
+        "assessment": 91.4,
+        "exam": 659,
+        "tieRank": 110
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 38,
+      "schoolId": "gz-69ec77e6c53d",
+      "schoolName": "广州市第八十六中学",
+      "sourceSchoolName": "广州市第八十六中学",
+      "ownership": "公办",
+      "scope": "黄埔区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 79.7,
+        "exam": 713,
+        "tieRank": 33
+      },
+      "nonHousehold": {
+        "assessment": 83.3,
+        "exam": 702,
+        "tieRank": 63
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 47,
+      "schoolId": "gz-0eebefaa93e8",
+      "schoolName": "广州市玉岩中学",
+      "sourceSchoolName": "广州市玉岩中学",
+      "ownership": "公办",
+      "scope": "黄埔区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 87,
+        "exam": 717,
+        "tieRank": 298
+      },
+      "nonHousehold": {
+        "assessment": 88.3,
+        "exam": 714,
+        "tieRank": 154
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 39,
+      "schoolId": "gz-067c359b28a3",
+      "schoolName": "广州实验中学",
+      "sourceSchoolName": "广州实验中学",
+      "ownership": "公办",
+      "scope": "黄埔区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 84.6,
+        "exam": 690,
+        "tieRank": 139
+      },
+      "nonHousehold": {
+        "assessment": 83.3,
+        "exam": 712,
+        "tieRank": 166
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 40,
+      "schoolId": "gz-601ef3343da5",
+      "schoolName": "广东仲元中学",
+      "sourceSchoolName": "广东仲元中学",
+      "ownership": "公办",
+      "scope": "番禺区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 87.4,
+        "exam": 717,
+        "tieRank": 290
+      },
+      "nonHousehold": {
+        "assessment": 87.3,
+        "exam": 718,
+        "tieRank": 130
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 41,
+      "schoolId": "gz-37d974269f94",
+      "schoolName": "广东番禺中学",
+      "sourceSchoolName": "广东番禺中学",
+      "ownership": "公办",
+      "scope": "番禺区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 65,
+        "exam": 687,
+        "tieRank": 408
+      },
+      "nonHousehold": {
+        "assessment": 64.9,
+        "exam": 693,
+        "tieRank": 76
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 42,
+      "schoolId": "gz-537a0a7b946c",
+      "schoolName": "广州市番禺区象贤中学",
+      "sourceSchoolName": "广州市番禺区象贤中学",
+      "ownership": "公办",
+      "scope": "番禺区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 74.4,
+        "exam": 673,
+        "tieRank": 424
+      },
+      "nonHousehold": {
+        "assessment": 76.9,
+        "exam": 678,
+        "tieRank": 196
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 43,
+      "schoolId": "gz-0b36f446a971",
+      "schoolName": "广州市花都区秀全中学",
+      "sourceSchoolName": "广州市花都区秀全中学",
+      "ownership": "公办",
+      "scope": "花都区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 88.7,
+        "exam": 700,
+        "tieRank": 410
+      },
+      "nonHousehold": {
+        "assessment": 92.5,
+        "exam": 694,
+        "tieRank": 156
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 45,
+      "schoolId": "gz-5cc46321ec5e",
+      "schoolName": "广州市第二中学南沙天元学校",
+      "sourceSchoolName": "广州市第二中学南沙天元学校",
+      "ownership": "公办",
+      "scope": "南沙区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 90,
+        "exam": 666,
+        "tieRank": 382
+      },
+      "nonHousehold": {
+        "assessment": 89.7,
+        "exam": 681,
+        "tieRank": 273
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 46,
+      "schoolId": "gz-c5297257f160",
+      "schoolName": "广州大学附属中学南沙实验学校",
+      "sourceSchoolName": "广州大学附属中学南沙实验学校",
+      "ownership": "公办",
+      "scope": "南沙区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 90,
+        "exam": 723,
+        "tieRank": 85
+      },
+      "nonHousehold": {
+        "assessment": 100,
+        "exam": 717,
+        "tieRank": 2
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 48,
+      "schoolId": "gz-985849148729",
+      "schoolName": "广州市增城区增城中学",
+      "sourceSchoolName": "广州市增城区增城中学",
+      "ownership": "公办",
+      "scope": "增城区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 62,
+        "exam": 684,
+        "tieRank": 463
+      },
+      "nonHousehold": {
+        "assessment": 62,
+        "exam": 687,
+        "tieRank": 236
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 49,
+      "schoolId": "gz-e63afeddbce1",
+      "schoolName": "广州市增城区应元学校",
+      "sourceSchoolName": "广州市增城区应元学校",
+      "ownership": "公办",
+      "scope": "增城区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 64.1,
+        "exam": 667,
+        "tieRank": 509
+      },
+      "nonHousehold": {
+        "assessment": 68.1,
+        "exam": 683,
+        "tieRank": 357
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 50,
+      "schoolId": "gz-bbabf25e82e7",
+      "schoolName": "广州市从化区从化中学",
+      "sourceSchoolName": "广州市从化区从化中学",
+      "ownership": "公办",
+      "scope": "从化区",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 82,
+        "exam": 638,
+        "tieRank": 481
+      },
+      "nonHousehold": {
+        "assessment": 78,
+        "exam": 657,
+        "tieRank": 338
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 1,
+      "schoolId": "gz-b372e6724412",
+      "schoolName": "广州天省实验学校",
+      "sourceSchoolName": "广州天省实验学校",
+      "ownership": "民办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "unified": {
+        "assessment": 76.6,
+        "exam": 691,
+        "tieRank": 33
+      }
+    },
+    {
+      "year": 2024,
+      "sequence": 2,
+      "schoolId": "gz-fa0f6a7cb5a2",
+      "schoolName": "广州市黄广中学",
+      "sourceSchoolName": "广州市黄广中学",
+      "ownership": "民办",
+      "scope": "全市",
+      "sourceId": "official-2024-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "unified": {
+        "assessment": 64.5,
+        "exam": 730,
+        "tieRank": 97
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 1,
+      "schoolId": "gz-056ad7c9a7d2",
+      "schoolName": "华南师范大学附属中学",
+      "sourceSchoolName": "华南师范大学附属中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 79,
+        "exam": 736,
+        "tieRank": 170
+      },
+      "nonHousehold": {
+        "assessment": 76,
+        "exam": 761,
+        "tieRank": 4
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 2,
+      "schoolId": "gz-cdf564031741",
+      "schoolName": "广东实验中学",
+      "sourceSchoolName": "广东实验中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 86.4,
+        "exam": 750,
+        "tieRank": 59
+      },
+      "nonHousehold": {
+        "assessment": 86.1,
+        "exam": 753,
+        "tieRank": 69
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 3,
+      "schoolId": "gz-db0000595127",
+      "schoolName": "广东广雅中学（本部校区）",
+      "sourceSchoolName": "广东广雅中学（本部校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 68.5,
+        "exam": 757,
+        "tieRank": 63
+      },
+      "nonHousehold": {
+        "assessment": 75.3,
+        "exam": 734,
+        "tieRank": 120
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 4,
+      "schoolId": "gz-d88fc5845fdc",
+      "schoolName": "广东广雅中学（花都校区）",
+      "sourceSchoolName": "广东广雅中学（花都校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 84.7,
+        "exam": 736,
+        "tieRank": 207
+      },
+      "nonHousehold": {
+        "assessment": 82.3,
+        "exam": 746,
+        "tieRank": 72
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 5,
+      "schoolId": "gz-a356b84be321",
+      "schoolName": "广州市执信中学（执信路校区）",
+      "sourceSchoolName": "广州市执信中学（执信路校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 81,
+        "exam": 751,
+        "tieRank": 3
+      },
+      "nonHousehold": {
+        "assessment": 92,
+        "exam": 721,
+        "tieRank": 351
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 6,
+      "schoolId": "gz-284b2b772794",
+      "schoolName": "广州市执信中学（天河校区）",
+      "sourceSchoolName": "广州市执信中学（天河校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 80,
+        "exam": 767,
+        "tieRank": 20
+      },
+      "nonHousehold": {
+        "assessment": 92,
+        "exam": 743,
+        "tieRank": 15
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 7,
+      "schoolId": "gz-3a2e51774f57",
+      "schoolName": "广州市第二中学",
+      "sourceSchoolName": "广州市第二中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 71,
+        "exam": 767,
+        "tieRank": 24
+      },
+      "nonHousehold": {
+        "assessment": 84,
+        "exam": 748,
+        "tieRank": 45
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 8,
+      "schoolId": "gz-ea31eea80034",
+      "schoolName": "广州市第六中学",
+      "sourceSchoolName": "广州市第六中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 74,
+        "exam": 723,
+        "tieRank": 201
+      },
+      "nonHousehold": {
+        "assessment": 75,
+        "exam": 723,
+        "tieRank": 94
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 9,
+      "schoolId": "gz-2d5bcaab3eb7",
+      "schoolName": "广东华侨中学",
+      "sourceSchoolName": "广东华侨中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 76.7,
+        "exam": 689,
+        "tieRank": 141
+      },
+      "nonHousehold": {
+        "assessment": 77.7,
+        "exam": 686,
+        "tieRank": 330
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 10,
+      "schoolId": "gz-a9afa174ddb3",
+      "schoolName": "广州协和学校",
+      "sourceSchoolName": "广州协和学校",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 76,
+        "exam": 676,
+        "tieRank": 444
+      },
+      "nonHousehold": {
+        "assessment": 89,
+        "exam": 677,
+        "tieRank": 283
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 11,
+      "schoolId": "gz-96a493c0f2d1",
+      "schoolName": "广州大学附属中学",
+      "sourceSchoolName": "广州大学附属中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 49,
+        "exam": 746,
+        "tieRank": 17
+      },
+      "nonHousehold": {
+        "assessment": 45,
+        "exam": 760,
+        "tieRank": 56
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 12,
+      "schoolId": "gz-0a2cc03d55ef",
+      "schoolName": "广州市铁一中学（越秀校区）",
+      "sourceSchoolName": "广州市铁一中学（越秀校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 65.3,
+        "exam": 738,
+        "tieRank": 8
+      },
+      "nonHousehold": null
+    },
+    {
+      "year": 2023,
+      "sequence": 13,
+      "schoolId": "gz-727b6d8ff167",
+      "schoolName": "广州市铁一中学（番禺校区）",
+      "sourceSchoolName": "广州市铁一中学（番禺校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 66.3,
+        "exam": 729,
+        "tieRank": 56
+      },
+      "nonHousehold": {
+        "assessment": 66.8,
+        "exam": 737,
+        "tieRank": 259
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 14,
+      "schoolId": "gz-9a6f1f35a825",
+      "schoolName": "广州市铁一中学（白云校区）",
+      "sourceSchoolName": "广州市铁一中学（白云校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 59,
+        "exam": 738,
+        "tieRank": 126
+      },
+      "nonHousehold": {
+        "assessment": 64.7,
+        "exam": 718,
+        "tieRank": 75
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 15,
+      "schoolId": "gz-39546db6ee78",
+      "schoolName": "广州外国语学校",
+      "sourceSchoolName": "广州外国语学校",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 67.9,
+        "exam": 756,
+        "tieRank": 77
+      },
+      "nonHousehold": {
+        "assessment": 94.6,
+        "exam": 733,
+        "tieRank": 185
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 16,
+      "schoolId": "gz-0c0a8676ec8c",
+      "schoolName": "清华附中湾区学校",
+      "sourceSchoolName": "清华附中湾区学校",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 65,
+        "exam": 702,
+        "tieRank": 371
+      },
+      "nonHousehold": {
+        "assessment": 79,
+        "exam": 690,
+        "tieRank": 303
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 17,
+      "schoolId": "gz-6030e3e82113",
+      "schoolName": "广州市第一中学",
+      "sourceSchoolName": "广州市第一中学",
+      "ownership": "公办",
+      "scope": "荔湾区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 85.5,
+        "exam": 702,
+        "tieRank": 224
+      },
+      "nonHousehold": {
+        "assessment": 91.7,
+        "exam": 696,
+        "tieRank": 109
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 18,
+      "schoolId": "gz-d93473f23283",
+      "schoolName": "广州市真光中学",
+      "sourceSchoolName": "广州市真光中学",
+      "ownership": "公办",
+      "scope": "荔湾区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 59.3,
+        "exam": 748,
+        "tieRank": 139
+      },
+      "nonHousehold": {
+        "assessment": 60.3,
+        "exam": 744,
+        "tieRank": 63
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 19,
+      "schoolId": "gz-b24c8ca363ab",
+      "schoolName": "广州市真光中学（汾水校区）",
+      "sourceSchoolName": "广州市真光中学（汾水校区）",
+      "ownership": "公办",
+      "scope": "荔湾区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 56.2,
+        "exam": 635,
+        "tieRank": 144
+      },
+      "nonHousehold": {
+        "assessment": 56,
+        "exam": 662,
+        "tieRank": 168
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 20,
+      "schoolId": "gz-8310deb2ea5a",
+      "schoolName": "广州市第七中学",
+      "sourceSchoolName": "广州市第七中学",
+      "ownership": "公办",
+      "scope": "越秀区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 89.7,
+        "exam": 720,
+        "tieRank": 3
+      },
+      "nonHousehold": {
+        "assessment": 89.7,
+        "exam": 723,
+        "tieRank": 65
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 21,
+      "schoolId": "gz-ec1a75c75160",
+      "schoolName": "广州市第十六中学",
+      "sourceSchoolName": "广州市第十六中学",
+      "ownership": "公办",
+      "scope": "越秀区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 85.4,
+        "exam": 720,
+        "tieRank": 36
+      },
+      "nonHousehold": {
+        "assessment": 84.6,
+        "exam": 725,
+        "tieRank": 113
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 22,
+      "schoolId": "gz-7e4ccac84bc9",
+      "schoolName": "广州市第十六中学（水荫校区）",
+      "sourceSchoolName": "广州市第十六中学（水荫校区）",
+      "ownership": "公办",
+      "scope": "越秀区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 82,
+        "exam": 666,
+        "tieRank": 77
+      },
+      "nonHousehold": {
+        "assessment": 84.3,
+        "exam": 667,
+        "tieRank": 50
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 23,
+      "schoolId": "gz-3ffdae4a2e72",
+      "schoolName": "广州市第五中学",
+      "sourceSchoolName": "广州市第五中学",
+      "ownership": "公办",
+      "scope": "海珠区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 92.5,
+        "exam": 699,
+        "tieRank": 240
+      },
+      "nonHousehold": {
+        "assessment": 80,
+        "exam": 744,
+        "tieRank": 180
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 24,
+      "schoolId": "gz-0ef96b413381",
+      "schoolName": "广州市第五中学（金碧校区）",
+      "sourceSchoolName": "广州市第五中学（金碧校区）",
+      "ownership": "公办",
+      "scope": "海珠区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 79,
+        "exam": 667,
+        "tieRank": 302
+      },
+      "nonHousehold": {
+        "assessment": 71,
+        "exam": 704,
+        "tieRank": 400
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 25,
+      "schoolId": "gz-e46ea8053870",
+      "schoolName": "广州市南武中学",
+      "sourceSchoolName": "广州市南武中学",
+      "ownership": "公办",
+      "scope": "海珠区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 79.2,
+        "exam": 735,
+        "tieRank": 124
+      },
+      "nonHousehold": {
+        "assessment": 88,
+        "exam": 707,
+        "tieRank": 76
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 26,
+      "schoolId": "gz-53982052dcc7",
+      "schoolName": "广州中学",
+      "sourceSchoolName": "广州中学",
+      "ownership": "公办",
+      "scope": "天河区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 75,
+        "exam": 719,
+        "tieRank": 228
+      },
+      "nonHousehold": {
+        "assessment": 80,
+        "exam": 728,
+        "tieRank": 215
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 27,
+      "schoolId": "gz-bebacfbd3819",
+      "schoolName": "广州市天河外国语学校",
+      "sourceSchoolName": "广州市天河外国语学校",
+      "ownership": "公办",
+      "scope": "天河区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 71,
+        "exam": 749,
+        "tieRank": 122
+      },
+      "nonHousehold": null
+    },
+    {
+      "year": 2023,
+      "sequence": 28,
+      "schoolId": "gz-36a40bf707ec",
+      "schoolName": "广州市培英中学（白云新城校区）",
+      "sourceSchoolName": "广州市培英中学（白云新城校区）",
+      "ownership": "公办",
+      "scope": "白云区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 92,
+        "exam": 698,
+        "tieRank": 225
+      },
+      "nonHousehold": {
+        "assessment": 86.7,
+        "exam": 727,
+        "tieRank": 207
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 29,
+      "schoolId": "gz-d0679fc04427",
+      "schoolName": "广州市培英中学（鹤洞校区）",
+      "sourceSchoolName": "广州市培英中学（鹤洞校区）",
+      "ownership": "公办",
+      "scope": "白云区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 74.7,
+        "exam": 676,
+        "tieRank": 389
+      },
+      "nonHousehold": {
+        "assessment": 89.6,
+        "exam": 697,
+        "tieRank": 144
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 30,
+      "schoolId": "gz-69ec77e6c53d",
+      "schoolName": "广州市第八十六中学",
+      "sourceSchoolName": "广州市第八十六中学",
+      "ownership": "公办",
+      "scope": "黄埔区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 85,
+        "exam": 687,
+        "tieRank": 219
+      },
+      "nonHousehold": {
+        "assessment": 82.3,
+        "exam": 696,
+        "tieRank": 241
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 31,
+      "schoolId": "gz-601ef3343da5",
+      "schoolName": "广东仲元中学",
+      "sourceSchoolName": "广东仲元中学",
+      "ownership": "公办",
+      "scope": "番禺区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 86.3,
+        "exam": 729,
+        "tieRank": 24
+      },
+      "nonHousehold": {
+        "assessment": 86.6,
+        "exam": 728,
+        "tieRank": 376
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 32,
+      "schoolId": "gz-37d974269f94",
+      "schoolName": "广东番禺中学",
+      "sourceSchoolName": "广东番禺中学",
+      "ownership": "公办",
+      "scope": "番禺区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 67.8,
+        "exam": 693,
+        "tieRank": 318
+      },
+      "nonHousehold": {
+        "assessment": 65.2,
+        "exam": 703,
+        "tieRank": 230
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 33,
+      "schoolId": "gz-0b36f446a971",
+      "schoolName": "广州市花都区秀全中学",
+      "sourceSchoolName": "广州市花都区秀全中学",
+      "ownership": "公办",
+      "scope": "花都区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 84,
+        "exam": 689,
+        "tieRank": 485
+      },
+      "nonHousehold": {
+        "assessment": 88,
+        "exam": 711,
+        "tieRank": 97
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 34,
+      "schoolId": "gz-5cc46321ec5e",
+      "schoolName": "广州市第二中学南沙天元学校",
+      "sourceSchoolName": "广州市第二中学南沙天元学校",
+      "ownership": "公办",
+      "scope": "南沙区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 87.7,
+        "exam": 689,
+        "tieRank": 421
+      },
+      "nonHousehold": {
+        "assessment": 91,
+        "exam": 702,
+        "tieRank": 361
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 35,
+      "schoolId": "gz-0eebefaa93e8",
+      "schoolName": "广州市玉岩中学",
+      "sourceSchoolName": "广州市玉岩中学",
+      "ownership": "公办",
+      "scope": "黄埔区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 82.3,
+        "exam": 734,
+        "tieRank": 293
+      },
+      "nonHousehold": {
+        "assessment": 82.8,
+        "exam": 736,
+        "tieRank": 292
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 36,
+      "schoolId": "gz-985849148729",
+      "schoolName": "广州市增城区增城中学",
+      "sourceSchoolName": "广州市增城区增城中学",
+      "ownership": "公办",
+      "scope": "增城区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 73,
+        "exam": 679,
+        "tieRank": 407
+      },
+      "nonHousehold": {
+        "assessment": 73.6,
+        "exam": 681,
+        "tieRank": 135
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 37,
+      "schoolId": "gz-bbabf25e82e7",
+      "schoolName": "广州市从化区从化中学",
+      "sourceSchoolName": "广州市从化区从化中学",
+      "ownership": "公办",
+      "scope": "从化区",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 83,
+        "exam": 634,
+        "tieRank": 291
+      },
+      "nonHousehold": {
+        "assessment": 85,
+        "exam": 648,
+        "tieRank": 271
+      }
+    },
+    {
+      "year": 2023,
+      "sequence": 1,
+      "schoolId": "gz-fa0f6a7cb5a2",
+      "schoolName": "广州市黄广中学",
+      "sourceSchoolName": "广州市黄广中学",
+      "ownership": "民办",
+      "scope": "全市",
+      "sourceId": "official-2023-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "unified": {
+        "assessment": 70,
+        "exam": 733,
+        "tieRank": 141
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 1,
+      "schoolId": "gz-056ad7c9a7d2",
+      "schoolName": "华南师范大学附属中学",
+      "sourceSchoolName": "华南师范大学附属中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 59,
+        "exam": 764,
+        "tieRank": 23
+      },
+      "nonHousehold": null
+    },
+    {
+      "year": 2022,
+      "sequence": 2,
+      "schoolId": "gz-cdf564031741",
+      "schoolName": "广东实验中学",
+      "sourceSchoolName": "广东实验中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 81,
+        "exam": 766,
+        "tieRank": 32
+      },
+      "nonHousehold": {
+        "assessment": 80.4,
+        "exam": 769,
+        "tieRank": 10
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 3,
+      "schoolId": "gz-db0000595127",
+      "schoolName": "广东广雅中学（本部校区）",
+      "sourceSchoolName": "广东广雅中学（本部校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 82,
+        "exam": 757,
+        "tieRank": 9
+      },
+      "nonHousehold": {
+        "assessment": 89,
+        "exam": 737,
+        "tieRank": 62
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 4,
+      "schoolId": "gz-d88fc5845fdc",
+      "schoolName": "广东广雅中学（花都校区）",
+      "sourceSchoolName": "广东广雅中学（花都校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 82,
+        "exam": 721,
+        "tieRank": 76
+      },
+      "nonHousehold": {
+        "assessment": 83,
+        "exam": 717,
+        "tieRank": 14
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 5,
+      "schoolId": "gz-a356b84be321",
+      "schoolName": "广州市执信中学（执信路校区）",
+      "sourceSchoolName": "广州市执信中学（执信路校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 84.6,
+        "exam": 727,
+        "tieRank": 227
+      },
+      "nonHousehold": {
+        "assessment": 92.4,
+        "exam": 745,
+        "tieRank": 75
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 6,
+      "schoolId": "gz-284b2b772794",
+      "schoolName": "广州市执信中学（天河校区）",
+      "sourceSchoolName": "广州市执信中学（天河校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 91.3,
+        "exam": 714,
+        "tieRank": 360
+      },
+      "nonHousehold": {
+        "assessment": 92.4,
+        "exam": 739,
+        "tieRank": 186
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 7,
+      "schoolId": "gz-3a2e51774f57",
+      "schoolName": "广州市第二中学",
+      "sourceSchoolName": "广州市第二中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 64,
+        "exam": 756,
+        "tieRank": 55
+      },
+      "nonHousehold": {
+        "assessment": 74,
+        "exam": 723,
+        "tieRank": 74
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 8,
+      "schoolId": "gz-ea31eea80034",
+      "schoolName": "广州市第六中学",
+      "sourceSchoolName": "广州市第六中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 80,
+        "exam": 737,
+        "tieRank": 40
+      },
+      "nonHousehold": {
+        "assessment": 84,
+        "exam": 727,
+        "tieRank": 209
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 9,
+      "schoolId": "gz-96a493c0f2d1",
+      "schoolName": "广州大学附属中学",
+      "sourceSchoolName": "广州大学附属中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 63.4,
+        "exam": 759,
+        "tieRank": 82
+      },
+      "nonHousehold": {
+        "assessment": 98.6,
+        "exam": 701,
+        "tieRank": 30
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 10,
+      "schoolId": "gz-2d5bcaab3eb7",
+      "schoolName": "广东华侨中学",
+      "sourceSchoolName": "广东华侨中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 80,
+        "exam": 696,
+        "tieRank": 491
+      },
+      "nonHousehold": {
+        "assessment": 87,
+        "exam": 687,
+        "tieRank": 127
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 11,
+      "schoolId": "gz-d2467963002a",
+      "schoolName": "广州市协和中学",
+      "sourceSchoolName": "广州市协和中学",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 67,
+        "exam": 659,
+        "tieRank": 219
+      },
+      "nonHousehold": {
+        "assessment": 77,
+        "exam": 645,
+        "tieRank": 169
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 12,
+      "schoolId": "gz-0a2cc03d55ef",
+      "schoolName": "广州市铁一中学（越秀校区）",
+      "sourceSchoolName": "广州市铁一中学（越秀校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 59.7,
+        "exam": 744,
+        "tieRank": 110
+      },
+      "nonHousehold": {
+        "assessment": 63.3,
+        "exam": 739,
+        "tieRank": 195
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 13,
+      "schoolId": "gz-727b6d8ff167",
+      "schoolName": "广州市铁一中学（番禺校区）",
+      "sourceSchoolName": "广州市铁一中学（番禺校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 63.2,
+        "exam": 733,
+        "tieRank": 226
+      },
+      "nonHousehold": {
+        "assessment": 70.7,
+        "exam": 759,
+        "tieRank": 85
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 14,
+      "schoolId": "gz-9a6f1f35a825",
+      "schoolName": "广州市铁一中学（白云校区）",
+      "sourceSchoolName": "广州市铁一中学（白云校区）",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 58,
+        "exam": 737,
+        "tieRank": 242
+      },
+      "nonHousehold": {
+        "assessment": 57.3,
+        "exam": 743,
+        "tieRank": 125
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 15,
+      "schoolId": "gz-39546db6ee78",
+      "schoolName": "广州外国语学校",
+      "sourceSchoolName": "广州外国语学校",
+      "ownership": "公办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 75.5,
+        "exam": 740,
+        "tieRank": 65
+      },
+      "nonHousehold": {
+        "assessment": 94.4,
+        "exam": 741,
+        "tieRank": 209
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 16,
+      "schoolId": "gz-6030e3e82113",
+      "schoolName": "广州市第一中学",
+      "sourceSchoolName": "广州市第一中学",
+      "ownership": "公办",
+      "scope": "荔湾区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 96.3,
+        "exam": 634,
+        "tieRank": 235
+      },
+      "nonHousehold": {
+        "assessment": 87.5,
+        "exam": 667,
+        "tieRank": 259
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 17,
+      "schoolId": "gz-d93473f23283",
+      "schoolName": "广州市真光中学",
+      "sourceSchoolName": "广州市真光中学",
+      "ownership": "公办",
+      "scope": "荔湾区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 61.7,
+        "exam": 723,
+        "tieRank": 188
+      },
+      "nonHousehold": {
+        "assessment": 64.2,
+        "exam": 717,
+        "tieRank": 114
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 18,
+      "schoolId": "gz-b24c8ca363ab",
+      "schoolName": "广州市真光中学（汾水校区）",
+      "sourceSchoolName": "广州市真光中学（汾水校区）",
+      "ownership": "公办",
+      "scope": "荔湾区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 22.6,
+        "exam": 639,
+        "tieRank": 91
+      },
+      "nonHousehold": {
+        "assessment": 31.4,
+        "exam": 668,
+        "tieRank": 386
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 19,
+      "schoolId": "gz-8310deb2ea5a",
+      "schoolName": "广州市第七中学",
+      "sourceSchoolName": "广州市第七中学",
+      "ownership": "公办",
+      "scope": "越秀区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 83.7,
+        "exam": 726,
+        "tieRank": 88
+      },
+      "nonHousehold": {
+        "assessment": 88.3,
+        "exam": 730,
+        "tieRank": 228
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 20,
+      "schoolId": "gz-ec1a75c75160",
+      "schoolName": "广州市第十六中学",
+      "sourceSchoolName": "广州市第十六中学",
+      "ownership": "公办",
+      "scope": "越秀区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 85.6,
+        "exam": 718,
+        "tieRank": 180
+      },
+      "nonHousehold": {
+        "assessment": 83,
+        "exam": 735,
+        "tieRank": 158
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 21,
+      "schoolId": "gz-7e4ccac84bc9",
+      "schoolName": "广州市第十六中学（水荫校区）",
+      "sourceSchoolName": "广州市第十六中学（水荫校区）",
+      "ownership": "公办",
+      "scope": "越秀区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 82.8,
+        "exam": 635,
+        "tieRank": 28
+      },
+      "nonHousehold": {
+        "assessment": 86,
+        "exam": 656,
+        "tieRank": 156
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 22,
+      "schoolId": "gz-3ffdae4a2e72",
+      "schoolName": "广州市第五中学",
+      "sourceSchoolName": "广州市第五中学",
+      "ownership": "公办",
+      "scope": "海珠区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 91,
+        "exam": 695,
+        "tieRank": 412
+      },
+      "nonHousehold": {
+        "assessment": 82,
+        "exam": 731,
+        "tieRank": 71
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 23,
+      "schoolId": "gz-0ef96b413381",
+      "schoolName": "广州市第五中学（金碧校区）",
+      "sourceSchoolName": "广州市第五中学（金碧校区）",
+      "ownership": "公办",
+      "scope": "海珠区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": null,
+      "nonHousehold": null
+    },
+    {
+      "year": 2022,
+      "sequence": 24,
+      "schoolId": "gz-e46ea8053870",
+      "schoolName": "广州市南武中学",
+      "sourceSchoolName": "广州市南武中学",
+      "ownership": "公办",
+      "scope": "海珠区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 93,
+        "exam": 693,
+        "tieRank": 276
+      },
+      "nonHousehold": {
+        "assessment": 88.2,
+        "exam": 714,
+        "tieRank": 356
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 25,
+      "schoolId": "gz-53982052dcc7",
+      "schoolName": "广州中学",
+      "sourceSchoolName": "广州中学",
+      "ownership": "公办",
+      "scope": "天河区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 79.4,
+        "exam": 695,
+        "tieRank": 362
+      },
+      "nonHousehold": {
+        "assessment": 67.1,
+        "exam": 742,
+        "tieRank": 75
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 26,
+      "schoolId": "gz-bebacfbd3819",
+      "schoolName": "广州市天河外国语学校",
+      "sourceSchoolName": "广州市天河外国语学校",
+      "ownership": "公办",
+      "scope": "天河区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 71,
+        "exam": 732,
+        "tieRank": 144
+      },
+      "nonHousehold": null
+    },
+    {
+      "year": 2022,
+      "sequence": 27,
+      "schoolId": "gz-fc15993bef13",
+      "schoolName": "广州市培英中学",
+      "sourceSchoolName": "广州市培英中学",
+      "ownership": "公办",
+      "scope": "白云区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 82.8,
+        "exam": 695,
+        "tieRank": 277
+      },
+      "nonHousehold": {
+        "assessment": 80.7,
+        "exam": 704,
+        "tieRank": 283
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 28,
+      "schoolId": "gz-69ec77e6c53d",
+      "schoolName": "广州市第八十六中学",
+      "sourceSchoolName": "广州市第八十六中学",
+      "ownership": "公办",
+      "scope": "黄埔区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 82,
+        "exam": 691,
+        "tieRank": 63
+      },
+      "nonHousehold": {
+        "assessment": 79,
+        "exam": 709,
+        "tieRank": 62
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 29,
+      "schoolId": "gz-0eebefaa93e8",
+      "schoolName": "广州市玉岩中学",
+      "sourceSchoolName": "广州市玉岩中学",
+      "ownership": "公办",
+      "scope": "黄埔区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 91,
+        "exam": 716,
+        "tieRank": 310
+      },
+      "nonHousehold": {
+        "assessment": 97,
+        "exam": 696,
+        "tieRank": 299
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 30,
+      "schoolId": "gz-601ef3343da5",
+      "schoolName": "广东仲元中学",
+      "sourceSchoolName": "广东仲元中学",
+      "ownership": "公办",
+      "scope": "番禺区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 93.3,
+        "exam": 675,
+        "tieRank": 272
+      },
+      "nonHousehold": {
+        "assessment": 80.7,
+        "exam": 719,
+        "tieRank": 191
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 31,
+      "schoolId": "gz-37d974269f94",
+      "schoolName": "广东番禺中学",
+      "sourceSchoolName": "广东番禺中学",
+      "ownership": "公办",
+      "scope": "番禺区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 42.5,
+        "exam": 706,
+        "tieRank": 353
+      },
+      "nonHousehold": {
+        "assessment": 52.5,
+        "exam": 681,
+        "tieRank": 458
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 32,
+      "schoolId": "gz-0b36f446a971",
+      "schoolName": "广州市花都区秀全中学",
+      "sourceSchoolName": "广州市花都区秀全中学",
+      "ownership": "公办",
+      "scope": "花都区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 85,
+        "exam": 700,
+        "tieRank": 50
+      },
+      "nonHousehold": {
+        "assessment": 85,
+        "exam": 720,
+        "tieRank": 353
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 33,
+      "schoolId": "gz-5cc46321ec5e",
+      "schoolName": "广州市第二中学南沙天元学校",
+      "sourceSchoolName": "广州市第二中学南沙天元学校",
+      "ownership": "公办",
+      "scope": "南沙区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 87.8,
+        "exam": 689,
+        "tieRank": 138
+      },
+      "nonHousehold": {
+        "assessment": 86.3,
+        "exam": 697,
+        "tieRank": 163
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 34,
+      "schoolId": "gz-bbabf25e82e7",
+      "schoolName": "广州市从化区从化中学",
+      "sourceSchoolName": "广州市从化区从化中学",
+      "ownership": "公办",
+      "scope": "从化区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 73,
+        "exam": 648,
+        "tieRank": 83
+      },
+      "nonHousehold": {
+        "assessment": 70,
+        "exam": 679,
+        "tieRank": 109
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 35,
+      "schoolId": "gz-985849148729",
+      "schoolName": "广州市增城区增城中学",
+      "sourceSchoolName": "广州市增城区增城中学",
+      "ownership": "公办",
+      "scope": "增城区",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "household": {
+        "assessment": 53.8,
+        "exam": 703,
+        "tieRank": 301
+      },
+      "nonHousehold": {
+        "assessment": 65,
+        "exam": 701,
+        "tieRank": 290
+      }
+    },
+    {
+      "year": 2022,
+      "sequence": 1,
+      "schoolId": "gz-dbe048ed5f29",
+      "schoolName": "广州市黄广中学（原黄冈中学广州学校）",
+      "sourceSchoolName": "广州市黄广中学（原黄冈中学广州学校）",
+      "ownership": "民办",
+      "scope": "全市",
+      "sourceId": "official-2022-first-batch-result",
+      "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "matchNote": null,
+      "scoreType": "components",
+      "unified": {
+        "assessment": 83.4,
+        "exam": 759,
+        "tieRank": 43
+      }
     }
   ]
 }

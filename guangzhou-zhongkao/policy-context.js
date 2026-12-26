@@ -1,8 +1,8 @@
 // Policy publication, annual admissions rules and observed score data have separate years.
-export const POLICY_REVIEW_VERSION = '20261018-policy';
-export const MODEL_VERSION = '2.3';
+export const POLICY_REVIEW_VERSION = '20261226-policy';
+export const MODEL_VERSION = '2.10';
 export const POLICY_SOURCES = {
-  reform: 'https://gzzk.gz.gov.cn/zwgk/tzwj/content/post_10298205.html',
+  reform: 'https://jyj.gz.gov.cn/gkmlpt/content/10/10296/post_10296980.html',
   explanation: 'https://jyj.gz.gov.cn/yw/jyyw/content/post_10298181.html',
   guide2026: 'https://gzzk.gz.gov.cn/attachment/8/8027/8027351/10816553.pdf'
 };
@@ -13,7 +13,7 @@ export const REFORM_2027 = Object.freeze({
   sharedAdmissionDistricts: ['越秀区', '海珠区', '荔湾区'],
   referenceGrades: { demonstration: 'C', other: 'D', appliesTo: ['自主招生', '名额分配'] },
   talentWithinAutonomous: true, sourceURL: POLICY_SOURCES.reform,
-  reviewedAt: '2026-10-18', annualDetailsStatus: 'not_reviewed'
+  reviewedAt: '2026-12-26', annualDetailsStatus: 'not_reviewed'
 });
 const validYear = value => Number.isInteger(Number(value)) && Number(value) >= 2000 ? Number(value) : null;
 export function latestAdmissionYear(manifest = {}) {
@@ -58,7 +58,7 @@ export function applyPolicyContext(analysis, profile, dataset) {
     ...analysis, modelVersion: MODEL_VERSION,
     policyContext: { ...context, scoreDistributionYear: latestScoreDistributionYear(dataset), uncertaintyNote: context.structuralChange ? note : null },
     slotResults: (analysis.slotResults || []).map(row => context.structuralChange && row.state === 'forecast'
-      ? { ...row, confidence: '低', policyUncertainty: true }
+      ? { ...row, confidence: '低', policyUncertainty: true, interval: row.interval ? [Math.max(5,row.interval[0]-5), Math.min(95,row.interval[1]+5)] : row.interval }
       : row)
   };
 }

@@ -13,6 +13,7 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="../styles.css?v=20260726k" />
+    <link rel="stylesheet" href="./other.css" />
     <link rel="stylesheet" href="./special.css?v=20260801a" />
     <link rel="stylesheet" href="../typography.css?v=20261012" />
   </head>
@@ -52,6 +53,22 @@
         <button id="talentTab" class="active" type="button" role="tab" aria-selected="true" aria-controls="talentPanel"><span>找特长学校</span><small id="talentCount">加载学校项目…</small></button>
         <button id="autonomousTab" type="button" role="tab" aria-selected="false" aria-controls="autonomousPanel"><span>查自主招生</span><small id="autonomousCount">加载学校名单…</small></button>
       </section>
+      <details class="extra-special" id="otherPrograms">
+        <summary>查外语类、艺术类和港澳子弟班</summary>
+        <div class="extra-options">
+          <label>招生类别<select id="otherCategory"><option>外语类</option><option>艺术类</option><option>港澳子弟班</option></select></label>
+          <label>招生年份<select id="otherYear"><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label>
+        </div>
+        <p role="status" id="otherCount"></p>
+        <div class="extra-history" id="otherRows"></div>
+        <p class="note">2026 年外语、艺术类合计可填 1 个志愿，港澳子弟班可填 2 个。控制线是入门要求，计划数不是录取人数。第一批录取后不再参加后续批次。这里只供查询，不计入普通班模拟。<a href="https://gzzk.gz.gov.cn/gkmlpt/content/10/10811/mpost_10811628.html" target="_blank" rel="noreferrer">核对当年问答</a></p>
+      </details>
+      <details class="workflow-disclosure">
+        <summary>2027 年报考有什么变化？</summary>
+        <p>2027—2029 年改革规定，体育、艺术特长生计划在自主招生范围内安排，具体办法另定。本页展示 2026 年及以前信息，不能直接当作新一年的报名安排。</p>
+        <p>自主招生和名额分配看四科等级：地理、生物学、信息科技、艺术。示范性普高要求每科 C 或以上，非示范性普高每科 D 或以上。特长项目需另核当年办法。</p>
+        <a href="https://jyj.gz.gov.cn/gkmlpt/content/10/10296/post_10296980.html" target="_blank" rel="noreferrer">改革政策</a> · <a href="https://gzzk.gz.gov.cn/gkmlpt/content/11/11127/post_11127285.html" target="_blank" rel="noreferrer">等级要求</a>
+      </details>
 
       <nav class="special-flow" aria-label="第一批专项资料查询流程">
         <a href="#qualificationTitle" data-scroll-target="#qualificationTitle"><b>1</b><span><strong>按项目找学校</strong><small>不知道报哪所，先选足球、田径、民乐等项目</small></span></a>
@@ -76,22 +93,32 @@
           <small class="talent-project-help">报名资格与专业测试，请按当年官方要求核对。</small>
           <div id="talentProjectInsight" class="talent-project-insight"><strong>不知道学校也没关系</strong><span>先选择项目，系统会自动筛出所有相关学校。</span></div>
         </div>
+        <details id="projectArchive" class="project-archive" hidden>
+          <summary>查往年项目与文化分要求 · 2021—2026</summary>
+          <p>历史查询独立于下方资格筛选。文化门槛不是录取分。2021—2023 年不按现行合成分录取，早年未分男女的项目按原名查询。</p>
+          <div class="archive-filters">
+            <label>往年校名<input type="search" id="archiveSchool" placeholder="培正、16中、广雅"></label>
+            <label>项目<select id="archiveProject"><option value="">所有项目</option></select></label>
+            <label>年份<select id="archiveYear"><option value="">全部年份</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label>
+            <button id="archiveReset" type="button" class="ghost-button">清空历史筛选</button>
+          </div>
+          <p class="note" id="archiveSummary" role="status"></p><div id="archiveRows"></div>
+          <button type="button" id="archiveNext" class="ghost-button" hidden>再看 12 条</button>
+        </details>
         <p id="optionalCheckNote" class="optional-check-note">只想了解学校有哪些项目，可以直接往下查看；下面的通用条件自检是可选参考，不会替代专业测试、学校审核或官方资格名单。</p>
         <form id="qualificationForm" class="qualification-form">
-          <label>是否为2026届初中应届毕业生
-            <select id="currentGraduate"><option value="yes">是</option><option value="no">否</option><option value="unknown">不确定</option></select>
+          <label><span id="graduatePrompt">是否为应届初中毕业生或返穗生</span>
+            <select id="currentGraduate"><option value="yes">是</option><option value="no">否</option><option value="unknown" selected>不确定</option></select>
           </label>
           <label>是否具有广州户籍或广州学籍
-            <select id="guangzhouConnection"><option value="yes">是</option><option value="no">否</option><option value="unknown">不确定</option></select>
+            <select id="guangzhouConnection"><option value="yes">是</option><option value="no">否</option><option value="unknown" selected>不确定</option></select>
           </label>
-          <label>考生类别
-            <select id="candidateType"><option value="household">广州市户籍生</option><option value="policy">政策性照顾学生</option><option value="migrant">符合条件的随迁子女</option><option value="other">其他／不确定</option></select>
-          </label>
+
           <label>是否符合公办普通高中报考条件
-            <select id="publicEligible"><option value="yes">是</option><option value="unknown">不确定</option><option value="no">否</option></select>
+            <select id="publicEligible"><option value="yes">是</option><option value="unknown" selected>不确定</option><option value="no">否</option></select>
           </label>
           <label id="talentStatusField">对应项目专业测试状态
-            <select id="talentStatus"><option value="passed">已通过对应学校、对应项目测试</option><option value="pending">准备报名／等待测试</option><option value="none">未参加或未通过</option><option value="unknown">不确定</option></select>
+            <select id="talentStatus"><option value="passed">已通过对应学校、对应项目测试</option><option value="pending">准备报名／等待测试</option><option value="none">未参加或未通过</option><option value="unknown" selected>不确定</option></select>
           </label>
           <button class="primary-button" type="submit">核对通用条件（仅作参考）</button>
         </form>
@@ -108,6 +135,13 @@
           <div><span id="schoolStepLabel" class="step-label">第二步 · 特长项目学校查询</span><h2 id="schoolTitle">目标学校开放日与往年自招成绩</h2><p id="schoolSummary">支持按学校、区域和招生范围筛选，卡片内查看公开活动、往年100分制合成成绩和官方简章。</p></div>
           <button class="ghost-button compact-back" type="button" data-scroll-target="#qualificationTitle">← 返回资格条件</button>
         </div>
+        <div class="special-range">
+          <label>考生类别
+            <select id="candidateType"><option value="household">广州市户籍生</option><option value="policy">政策性照顾学生</option><option value="migrant">符合条件的随迁子女</option><option value="other" selected>全部类别／不确定</option></select>
+          </label>
+          <label><span id="areaFilterLabel">考生升学区</span><select id="areaFilter"><option value="">暂不限制</option></select></label>
+          <p id="areaHint" class="note"></p>
+        </div>
         <div class="filter-bar">
           <label class="search-field">学校或项目关键字<input id="schoolSearch" type="search" placeholder="例如：培正、足球、民乐" /></label>
           <label>校址所在区<select id="districtFilter"><option value="">全部区域</option></select></label>
@@ -122,7 +156,7 @@
           </div>
           <div id="autonomousCheckerForm" class="autonomous-checker-form" hidden>
             <label>这所学校当前资格状态
-              <select id="autonomousStatus"><option value="unknown">暂不确定</option><option value="not-registered">尚未报名</option><option value="pending">已报名，等待资格审核</option><option value="assessment">已取得该校综合能力考核资格</option><option value="qualified">已完成该校考核，可填报该校志愿</option><option value="failed">未取得该校资格或未通过考核</option></select>
+              <select id="autonomousStatus"><option value="unknown">暂不确定</option><option value="not-registered">尚未报名</option><option value="pending">已报名，等待资格审核</option><option value="assessment">已取得该校综合能力考核资格</option><option value="qualified">已填报该校，且已参加考核</option><option value="failed">未进入该校考核名单</option></select>
             </label>
             <button id="checkAutonomousStatus" class="primary-button" type="button">判断这所学校下一步</button>
           </div>

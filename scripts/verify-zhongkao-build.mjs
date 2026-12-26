@@ -1,4 +1,15 @@
+import {verifySupplement} from './zhongkao/supplement-history.mjs';
+import {verifyFirstOther} from './zhongkao/first-other.mjs';
+import {verifyAutoHistory} from './zhongkao/autonomous-plans.mjs';
+import {assertEarlierPlans} from './zhongkao/earlier-projects.mjs';
+import {verifyLineSources} from './zhongkao/line-evidence.mjs';
+import {validateRoomFees} from './zhongkao/room-fees.mjs';
+import {verifyFirstPlans} from './zhongkao/first-projects.mjs';
 import fs from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {feederIndex} from './zhongkao/feeder-index.mjs';
+import {applyHistory,validateControls,annualDigest,reviewedAnnualDigest} from './zhongkao/annual-plan-history.mjs';
+import {quotaEvidenceGuard,quotaDigest,reviewedQuotaDigest} from './zhongkao/historic-quotas.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -31,13 +42,27 @@ expect(unlockApp.includes('/api/access/serial/redeem') && !unlockApp.includes('t
 expect(specialIndex.includes('本系统仅供参考'), '资格查询页缺少完整免责声明');
 expect(specialIndex.includes('./app.js') && specialApp.includes('first-batch-2026.json'), '资格查询应用入口或数据契约缺失');
 expect(specialIndex.includes('id="talentProject"') && specialApp.includes("'足球'"), '特长生页面缺少按项目归类的学校筛选入口');
-expect(specialApp.includes('talentResults'), '特长生学校卡片缺少官方结果展示');
+expect(specialApp.includes('projectDetails') && (await read('talent-projects.js')).includes('talentHistory'), '特长生学校卡片缺少逐项目官方结果展示');
 expect(robots.includes('Sitemap: https://zhongkao.pinmooconsulting.com/sitemap.xml'), 'robots sitemap 不正确');
 expect(sitemap.includes('<loc>https://zhongkao.pinmooconsulting.com/</loc>'), 'sitemap URL 不正确');
 expect(sitemap.includes('<loc>https://zhongkao.pinmooconsulting.com/special/</loc>'), 'sitemap 缺少资格查询页');
 
 try {
   const firstBatch = JSON.parse(firstBatchText);
+  verifyFirstPlans(firstBatch);
+  assertEarlierPlans(JSON.parse(await read('data/talent-plan-history.json')),JSON.parse(await read('data/sources.json')),JSON.parse(await read('data/control-lines.json')),firstBatch);
+  const results=JSON.parse(await read('data/autonomous-results.json'));
+  verifySupplement(JSON.parse(await read('data/supplement-history.json')),JSON.parse(schoolsText));
+  for(const path of ['index.html','lookup.js','history.js','history.css'])expect((await read('schools/supplement/'+path)).length>120,'补录查询文件缺失：'+path);
+  verifyFirstOther(JSON.parse(await read('data/first-other-history.json')),JSON.parse(schoolsText),JSON.parse(await read('data/sources.json')),JSON.parse(await read('data/control-lines.json')));
+  verifyAutoHistory(JSON.parse(await read('data/autonomous-plan-history.json')),JSON.parse(await read('data/sources.json')),JSON.parse(await read('data/control-lines.json')),JSON.parse(schoolsText),results,firstBatch);
+  const schoolIds=new Set(JSON.parse(schoolsText).map(s=>s.id));
+  for(const [year,n] of Object.entries({2022:36,2023:38,2024:50,2025:56,2026:56})){
+    const rows=results.records.filter(r=>r.year===Number(year));
+    expect(rows.length===n&&new Set(rows.map(r=>r.schoolId)).size===n&&rows.every(r=>schoolIds.has(r.schoolId)),year+'自主招生历史校区对应有误');
+    expect(rows.every(r=>r.scoreType===(r.year<2025?'components':'composite')&&results.sources.some(s=>s.id===r.sourceId&&s.year===r.year&&s.url===r.sourceUrl&&s.sha256?.length===64)),year+'自主招生成绩口径或来源异常');
+  }
+  expect(results.records.length===236 && results.records.some(r=>r.householdCompositeScore===90.6148&&r.householdTieRank===14),'自主招生行数或同分说明有误');
   expect(firstBatch.year === 2026, '第一批次数据年度不是2026');
   expect(firstBatch.counts.generalHighSchoolTalentEntries >= 110, '普通高中特长生学校／项目记录不足');
   expect(firstBatch.counts.talentResultEntries >= 375, '2026第一批特长生录取结果记录不足');
@@ -48,13 +73,21 @@ try {
   expect(firstBatch.specialTalent.every((row) => row.scoreReference?.display), '特长生学校缺少文化分参考');
   expect(firstBatch.autonomous.every((row) => row.prospectusUrl?.startsWith('https://gzzk.gz.gov.cn/attachment/')), '存在缺少官方简章的自主招生学校');
   expect(new Set(firstBatch.specialTalent.map((row) => row.id)).size === firstBatch.specialTalent.length, '特长生记录主键不唯一');
-} catch {
-  failures.push('first-batch-2026.json 不是有效JSON');
+} catch(error) {
+  failures.push('第一批数据异常：'+error.message);
 }
 
+const roomFees=JSON.parse(await read('data/room-fees-2026.json'));
+validateRoomFees(JSON.parse(await read('data/plan-guide-2026.json')),roomFees);
+expect(createHash('sha256').update(JSON.stringify(roomFees,null,2)).digest('hex')==='0b21f183ec40b49803e9cb2a130719337e463c26a5f56483e9c63b7ffb10eb16','住宿费用项目有变，请核对学年、学期及是否已包含住宿');
+const capacity=await read('data/campus-capacity.json');
+expect(createHash('sha256').update(capacity.trim()).digest('hex')==='840fcf9b0aab297896e47f67548fcd5ce804f60216d75fa0ceb9827bcbe0d604','住宿及学校座机资料有变化，请核实官方原表');
+const buildPaths=await fs.readdir(appDir,{recursive:true});
+expect(!buildPaths.some(p=>/(?:^|[\\/])(?:research|server|scripts|本地核验|member-resources\.json|rooms-preview\.json|\.workbuddy)(?:[\\/]|$)/i.test(p)),'发现非公开资料或开发目录');
 let manifest = null;
 try { manifest = JSON.parse(manifestText); } catch { failures.push('manifest.json 不是有效JSON'); }
 if (manifest) {
+  await feederIndex(path.join(appDir,'data'));
   expect(manifest.years.join(',') === '2021,2022,2023,2024,2025,2026', '历史年度覆盖不完整');
   expect(manifest.counts.allocations > 20000, '第二批名额分配记录不足');
   expect(manifest.counts.admissions > 1500, '第三、第四批录取记录不足');
@@ -65,6 +98,60 @@ try {
   const schools = JSON.parse(schoolsText);
   const admissions = JSON.parse(admissionsText);
   const schoolById = new Map(schools.map((school) => [school.id, school]));
+  const guide=JSON.parse(await read('data/plan-guide-2026.json'));
+  const evidenceSources=JSON.parse(await read('data/sources.json'));
+  const guideSource=evidenceSources.find(s=>s.id==='official-2026-school-directory-pdf');
+  const juniors=JSON.parse(await read('data/source-schools.json'));
+  const quotaPairs=[],annualPairs=[];
+  const lines=JSON.parse(await read('data/control-lines.json'));
+  const noticeDigest=verifyLineSources(lines,evidenceSources);
+  const sourceSummary=JSON.parse(await read('data/evidence-summary.json'));
+  expect(manifest.controlLineSha256===noticeDigest&&sourceSummary.controlLineSha256===noticeDigest,'梯度线来源与复核记录不一致');
+  expect(evidenceSources.length===manifest.counts.sources&&evidenceSources.every(s=>s.sha256&&sourceSummary.officialSourceIds.includes(s.id)),'来源清单缺项或不完整');
+  const unmodified=JSON.stringify(admissions);
+  let modelCount=0;
+  for(const year of manifest.years){
+    const matrix=JSON.parse(await read('data/quota-plans-'+year+'.json'));
+    const outcome=JSON.parse(await read('data/allocation-outcomes-'+year+'.json'));
+    const model=JSON.parse(await read('data/allocations-'+year+'.json'));
+    const guide=evidenceSources.find(s=>s.id===matrix.sourceId);
+    const source=evidenceSources.find(s=>s.id===outcome.sourceId);
+    const scored=quotaEvidenceGuard(matrix,outcome,source,model,schools);
+    expect(guide?.sha256===matrix.sha256&&guide?.url.startsWith('https://gzzk.gz.gov.cn/'),year+' 年名额计划来源不符');
+    const expected=new Map(scored.map(r=>[r.schoolId+'|'+r.sourceSchoolId,r]));
+    expect(model.length===expected.size&&model.every(r=>{
+      const key=r.schoolId+'|'+r.sourceSchoolId,ref=expected.get(key);
+      return ref&&r.year===year&&r.quota===ref.quota&&r.admittedCount===null&&r.cutoffScore!=null&&
+        r.sourceId===ref.sourceId&&r.planSourceId===ref.planSourceId&&expected.delete(key);
+    }),year+' 年第二批数据重复、缺失或混入无分记录');
+    expect(model.length===manifest.coverage[year].batch2&&outcome.counts.seats===manifest.counts['quotaSeats'+year],year+' 年名额统计不符');
+    const mapped=new Map(juniors.filter(j=>j.quotaHistory?.[year]).map(j=>[j.id,j.quotaHistory[year]]));
+    expect(mapped.size===matrix.schools.length&&matrix.schools.every(j=>{
+      const ref=mapped.get(j.sourceSchoolId);
+      return ref?.code===j.sourceCode&&ref.total===j.provincialAndCity+j.districtSeats&&ref.pdfPage===j.pdfPage;
+    }),year+' 年初中计划信息不一致');
+    modelCount+=model.length;
+    quotaPairs.push({matrix,outcome});
+    const control=JSON.parse(await read('data/quota-controls-'+year+'.json'));
+    validateControls(control,outcome,lines);
+    if(year<2026){
+      const annual=JSON.parse(await read('data/plan-guide-'+year+'.json'));
+      applyHistory(annual,control,outcome,admissions,schools,lines,evidenceSources);
+      annualPairs.push([annual,control]);
+    }
+  }
+  expect(unmodified===JSON.stringify(admissions),'历史招生计划未同步到录取记录');
+  expect(annualDigest(annualPairs)===reviewedAnnualDigest&&manifest.annualPlanSha256===reviewedAnnualDigest,'历年计划与名额控制线证据不完整');
+  expect(modelCount===manifest.counts.allocations,'第二批总计不符');
+  expect(quotaDigest(quotaPairs)===reviewedQuotaDigest&&manifest.quotaHistorySha256===reviewedQuotaDigest,'第二批证据指纹不符');
+  expect(guide.sha256===guideSource?.sha256 && guide.records.length===257,'2026报考指南文件或记录数变化，请复核');
+  expect(schoolById.size===schools.length && admissions.length===manifest.counts.admissions,'学校主键或录取计数异常');
+  for(const year of manifest.years)for(const batch of [3,4])
+    expect(admissions.some(row=>row.year===year && row.batch===batch && Number.isFinite(row.cutoffScore)),year+'年第'+batch+'批无分数');
+  for(const item of guide.records){
+    const s=schoolById.get(item.schoolId);
+    expect(s?.planGuide?.guideRow===item.guideRow && s.annualFee===item.annualFee && s.boarding===(item.beds>0),'学校计划核验失败：'+item.programName);
+  }
   const currentSchoolIds = new Set(admissions.filter((row) => row.year === 2026).map((row) => row.schoolId));
   const missingLocations = [...currentSchoolIds].filter((schoolId) => !schoolById.get(schoolId)?.campusDistrict);
   expect(missingLocations.length === 0, `2026 current schools missing verified campus districts: ${missingLocations.length}`);
@@ -81,6 +168,9 @@ for (const file of ['experience.css','experience.js','site-shell.js','school-ser
   expect(Boolean(stat?.isFile()),`改版缺少 ${file}`);
 }
 const shell=await read('site-shell.js');
+for(const file of ['target-order.js','quota/transfer.js','special/filters.js','wish-plan.js','wish.css','decision-experience.js','policy-context.js','score-distribution.js'])
+  expect(Boolean(await fs.stat(path.join(appDir,file)).catch(()=>null)),'缺少心愿分析依赖：'+file);
+expect(!await fs.stat(path.join(appDir,'research')).catch(()=>null),'研究资料不得进入公开构建');
 expect(shell.includes('查学校')&&shell.includes('我的方案')&&shell.includes('我的')&&!shell.includes("['/admissions/','招生信息']"),'批次改版导航缺少主要入口');
 expect(index.includes('batch-entry-grid')&&index.includes('./quota/')&&mainApp.includes('generateUnifiedPlan'),'批次入口或统一志愿流程缺失');
 for(const file of ['workflow-ui.js','batch-layout.css','quota/index.html','quota/quota.js'])expect(Boolean(await fs.stat(path.join(appDir,file)).catch(()=>null)),`批次改版缺少 ${file}`);
@@ -89,6 +179,24 @@ for(const privatePath of ['docs','research','qa','miniprogram','.workbuddy','han
   expect(!await fs.stat(path.join(appDir,privatePath)).catch(()=>null),`发布包泄漏内部资料：${privatePath}`);
 }
 
+const assets=(await fs.readdir(appDir,{recursive:true})).map(f=>f.split(path.sep).join('/'));
+const available=new Set(assets);
+const revisions=new Set();
+let dependencyCount=0;
+for(const file of assets.filter(f=>/\.(html|css|js)$/.test(f))){
+  const source=await read(file);
+  // Same-origin literal module imports, stylesheets, scripts and @imports.
+  const imports=/(?:\b(?:src|href)\s*=\s*|\bfrom\s+|\bimport\s*\(?\s*|@import\s+)(["'`])((?!\/\/)[-\w./]+\.(?:js|css))(\?[^"'`\s]*)?\1/g;
+  for(const [, ,url,query] of source.matchAll(imports)){
+    const ref=path.posix.resolve('/',path.posix.dirname(file),url).slice(1);
+    expect(available.has(ref),'静态资源不存在：'+file+' → '+ref);
+    expect(/^\?v=[0-9a-f]{16}$/.test(query||''),'资源未带统一版本：'+file+' → '+url);
+    if(query)revisions.add(query);
+    dependencyCount++;
+  }
+}
+expect(revisions.size===1 && dependencyCount>20,'网页引用了不同的脚本或样式版本');
+console.log('Checked '+dependencyCount+' script/style references, '+revisions.size+' revision');
 if (failures.length) {
   console.error(`中考助手构建检查失败，共${failures.length}项：`);
   failures.forEach((failure) => console.error(`- ${failure}`));

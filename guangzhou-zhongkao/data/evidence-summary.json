@@ -1,28 +1,66 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-10-05T11:32:19.181Z",
+  "generatedAt": "2026-12-26T02:53:55.404Z",
   "officialSourceIds": [
+    "official-2021-score-bands",
+    "official-2021-batch-3",
+    "official-2021-batch-4",
+    "official-2022-score-bands",
+    "official-2022-batch-3",
+    "official-2022-batch-4",
+    "official-2023-score-bands",
+    "official-2023-batch-3",
+    "official-2023-batch-4",
+    "official-2024-score-bands",
     "official-2024-batch-3",
     "official-2024-batch-4",
-    "official-2024-score-bands",
+    "official-2025-score-bands",
     "official-2025-batch-3",
     "official-2025-batch-4",
-    "official-2025-score-bands",
+    "official-2026-score-bands",
     "official-2026-batch-3",
     "official-2026-batch-4",
-    "official-2026-score-bands",
+    "official-2021-batch-2-pdf",
+    "official-2022-batch-2-pdf",
+    "official-2023-batch-2-pdf",
+    "official-2024-batch-2-pdf",
+    "official-2025-batch-2-pdf",
     "official-2026-batch-2-pdf",
-    "official-2026-quota-minimum-controls"
+    "official-2026-school-directory-pdf",
+    "official-index",
+    "official-2026-qa",
+    "official-2026-quota-minimum-controls",
+    "official-2021-school-directory-pdf",
+    "official-2022-school-directory-pdf",
+    "official-2023-school-directory-pdf",
+    "official-2024-school-directory-pdf",
+    "official-2025-school-directory-pdf",
+    "official-2021-quota-minimum-controls",
+    "official-2022-quota-minimum-controls",
+    "official-2023-quota-minimum-controls",
+    "official-2024-quota-minimum-controls",
+    "official-2025-quota-minimum-controls",
+    "official-2021-control-lines",
+    "official-2022-control-lines",
+    "official-2023-control-lines",
+    "official-2024-control-lines",
+    "official-2025-control-lines",
+    "official-2026-control-lines"
   ],
   "quota": {
     "records": 7280,
     "admitted": 6531,
-    "noAdmittedCandidate": 749
+    "noAdmittedCandidate": 749,
+    "schools": 109,
+    "seats": 31858,
+    "juniors": 503
   },
   "admissionRefresh": {
-    "records": 1318,
-    "changed": 0,
+    "records": 2265,
     "years": [
+      2021,
+      2022,
+      2023,
       2024,
       2025,
       2026
@@ -3421,5 +3459,50 @@
       "sourceId": "official-2026-quota-minimum-controls",
       "publicFloorSourceId": "official-2026-control-lines"
     }
-  ]
+  ],
+  "quotaHistory": {
+    "2021": {
+      "schools": 81,
+      "seats": 21845,
+      "juniors": 489,
+      "records": 4467,
+      "admitted": 3440
+    },
+    "2022": {
+      "schools": 85,
+      "seats": 23513,
+      "juniors": 487,
+      "records": 4940,
+      "admitted": 4105
+    },
+    "2023": {
+      "schools": 87,
+      "seats": 24215,
+      "juniors": 491,
+      "records": 5153,
+      "admitted": 4716
+    },
+    "2024": {
+      "schools": 93,
+      "seats": 26031,
+      "juniors": 497,
+      "records": 5866,
+      "admitted": 5132
+    },
+    "2025": {
+      "schools": 100,
+      "seats": 27794,
+      "juniors": 500,
+      "records": 6379,
+      "admitted": 5496
+    },
+    "2026": {
+      "schools": 109,
+      "seats": 31858,
+      "juniors": 503,
+      "records": 7280,
+      "admitted": 6531
+    }
+  },
+  "controlLineSha256": "78a13598467d4a14f2bbd7929d8cbfb88a39b526ad8204eb3999f2fcf8aa8272"
 }

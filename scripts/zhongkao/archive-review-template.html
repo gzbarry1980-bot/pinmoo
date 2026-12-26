@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>广州中考资料 · 本机核对台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4f1;color:#152d3a;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}main,header>div{max-width:1120px;margin:auto;padding:24px}header{background:#0b2f36;color:white}h1,h2,h3,p{margin:0}h1{font-size:26px}header p{color:#d0e4e0;font-size:14px}h2{font-size:19px}h3{font-size:16px}nav,.tools,.links,.pages,section>div:first-child{display:flex;gap:10px;align-items:center;flex-wrap:wrap}nav{margin-bottom:18px}button,input,select,a{border:1px solid #cdd9dc;border-radius:9px;padding:10px 14px;font:inherit;color:#12323a;background:white;text-decoration:none;min-height:44px}button,a{cursor:pointer}button.active,a:first-child{background:#0c665c;color:white;border-color:#0c665c}button[disabled]{opacity:.45;cursor:default}button:hover:not([disabled]),a:hover{box-shadow:0 0 0 1px #16796b}:focus-visible{outline:3px solid #b75a00;outline-offset:3px}input{flex:2 1 320px;min-width:150px}select{max-width:100%}#help{padding:12px 16px;background:#e6ede8;border-radius:10px;margin-bottom:14px;font-size:15px}.pages{justify-content:space-between;margin-top:16px}#cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}article{display:flex;flex-direction:column;gap:10px;min-width:0;overflow-wrap:anywhere;background:white;padding:19px;border-radius:14px;border:1px solid #dae2df}article span{width:fit-content;background:#e6f2ec;padding:3px 8px;border-radius:6px;color:#165849;font-size:14px}article p,small{font-size:14px;color:#435b68}article>div:last-child{margin-top:auto}small{display:block;overflow-wrap:anywhere}details{min-width:0;font-size:14px}summary{cursor:pointer;color:#0e655a}details>.links{margin-top:12px;max-height:235px;overflow:auto;padding:4px}a{display:inline-flex;align-items:center;font-size:15px;max-width:100%;overflow-wrap:anywhere}footer{font-size:14px;margin-top:22px;color:#485862}#overview{color:#9ee4d5;margin:6px 0}.pages span{margin-right:auto}.empty{grid-column:1/-1;padding:22px} @media(max-width:720px){#cards{grid-template-columns:minmax(0,1fr)}main,header>div{padding:16px}button{padding:9px 11px}.pages{gap:8px}input{width:100%}h1{font-size:23px}.pages span{width:100%}}
+</style>
+</head>
+<body>
+<header><div><h1>广州中考资料核对台</h1><p id="overview"></p><p>本机使用 · 未确认会员库最新版本 · 未生成最终新增包</p></div></header>
+<main>
+<nav aria-label="资料分类"></nav>
+<p id="help"></p>
+<search class="tools"><input aria-label="搜索当前分类" type="search" id="search" placeholder="输入学校、区名、学科或文件名"><select aria-label="筛选分组" id="group"></select><button id="reset">清空</button></search>
+<div class="pages"><span aria-live="polite" id="count"></span><button id="prev">上一页</button><button id="next">下一页</button></div>
+<section aria-label="文件与核对项" id="cards"></section>
+<footer>本页不联网读取资料。仅点击会员或官方原页时打开外部网站；原站可能需要登录。未核授权及个人信息的资料请勿上传或转发。链接依赖本机原件位置，请勿单独移动本页。</footer>
+</main>
+<script type="application/json" id="catalog">__CATALOG__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('catalog').textContent);
+const help={
+  图片复核:'每种文件内容只列一次。提醒可能误报，未检出不代表没有隐私或已取得转发许可。自动检查不读取二维码内容。动图帧级结果见表 70。',
+  宿舍与麓湖:'按文件名核对历史资源数。相同图片可能在原文中多次出现，不据此推算学校数、图序和最新版完整性。',
+  分类补件:'这是本地复核副本，不是上传清单。已排除与旧目录和上次压缩包完全相同的文件。相似版本、来源不明及答题卡均单列。',
+  待回访:'包含更新检查、旧档错题和短文对照，不等于缺件数。先查分组 1、2。对照原站最后更新时间、首尾、附件和原图次序。',
+  热点与选拔:'按旧清单的 10 个热点和 2 个选拔主题对照。仅列线索，同题不代表同一版本。更多线索见表 57。',
+  省市属逐期:'按10月目录的23期，关联12月台账图位与本地正文。图数对应不代表新版、顺序、授权及隐私已核。查看校区时不要把集团共用信息当成校区结论。',
+  直播索引:'旧索引中 22 条可见标题，2 条疑似重复，另有 21 个标题没有展开。均为索引，非视频本体。原平台可能需登录。',
+  旧标题:'按历史目录可读标题查找本地候选。分组里可单独选出错卷、未定位或正文待补的项目。旧目录未展开标题详见表 63。',
+  栏目:'期数和标题来自历史目录。打开原栏目，确认增加、下架和改版情况。',
+  学校:'每条对应一份学校主题记录。不同校区、旧称和未完材料需核对，主题仅用作咨询线索。',
+  官方原件:'按学年和附件号区分。官方文件优先于旧归档或会员转述；请核实文件适用年度。',
+  另找回原件:'既往下载中另找到的带会员标记的原件，已查重。仅留本机备查，不能据此认定课程最近更新。',
+  学校数据对照:'仅在本机核对历史图表和官方原表。用全称中的关键词查学校，先按项目看具体年份。读数近似的请点开原图确认，图中没有列出不代表学校没有招生。',
+  核验表:'可按表号检索。表 37 看错科；41 看回访；46 看旧标题；54 看分类副本；55 看地区、学校和年份；60—63 查回访和旧标题。'
+};
+const $=s=>document.querySelector(s);
+function el(tag,t,c){const n=document.createElement(tag);if(t!=null)n.textContent=t;if(c)n.className=c;return n;}
+let active=Object.keys(data)[0],page=0;
+const perPage=12;
+const norm=t=>t.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+function link(pair){const a=el('a',pair[0]);a.href=pair[1];a.target='_blank';a.rel='noopener noreferrer';return a;}
+function render(){
+ const terms=$('#search').value.trim().split(/\s+/).map(norm), group=$('#group').value;
+ const entries=data[active].filter(r=>(!group||r[0]===group)&&terms.every(t=>norm(r.slice(0,5).join(' ')).includes(t)));
+ const max=Math.max(1,Math.ceil(entries.length/perPage));
+ page=Math.min(max-1,Math.max(0,page));
+ $('#count').textContent='共 '+entries.length+' 项 · 第 '+(page+1)+' / '+max+' 页';
+ $('#prev').disabled=page===0;$('#next').disabled=page+1>=max;
+ const c=$('#cards');c.replaceChildren();
+ if(!entries.length)c.append(el('p','没有匹配项。可以换个校名、学科或清空筛选。','empty'));
+ for(const [group,title,status,body,tags,links] of entries.slice(page*perPage,(page+1)*perPage)){
+  const item=el('article');
+  item.append(el('span',group+' · '+status),el('h2',title),el('p',body));
+  if(tags){const d=el('details');d.append(el('summary','核对依据'),el('small',tags));item.append(d);}
+  const wrap=el('div',null,'links');
+  if(links.length<=4) wrap.append(...links.map(link));
+  else{
+    wrap.append(link(links[0]));
+    const d=el('details'),sub=el('div',null,'links');sub.append(...links.slice(1).map(link));d.append(el('summary','本地对照（'+(links.length-1)+'）'),sub);wrap.append(d);
+  }
+  item.append(wrap);c.append(item);
+ }
+}
+function activate(name){
+ active=name;page=0;$('#search').value='';$('#help').textContent=help[name];
+ const sel=$('#group');sel.replaceChildren(new Option('所有分组',''));
+ const counts=new Map();for(const [k]of data[name])counts.set(k,(counts.get(k)||0)+1);
+ for(const [k,n]of counts)sel.add(new Option(k+'（'+n+'）',k));
+ for(const b of document.querySelectorAll('nav button')){b.classList.toggle('active',b.dataset.name===name);b.setAttribute('aria-pressed',b.dataset.name===name?'true':'false');}
+ render();
+}
+for(const key of Object.keys(data)){const b=el('button',key+' '+data[key].length);b.dataset.name=key;b.onclick=()=>activate(key);$('nav').append(b);}
+$('#overview').textContent=data.分类补件.length+' 份分类补件 · '+data.学校.length+' 条学校线索 · '+data.官方原件.length+' 份官方原件';
+$('#prev').onclick=()=>{page--;render()};$('#next').onclick=()=>{page++;render()};$('#reset').onclick=()=>activate(active);
+$('#search').oninput=$('#group').onchange=()=>{page=0;render()};
+activate(active);
+</script>
+</body>
+</html>

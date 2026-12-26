@@ -1,3 +1,4 @@
+import {reconcileFirstPlans} from './first-projects.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -344,6 +345,8 @@ const payload = {
   ]
 };
 
+// Fail closed if reviewed table boundaries/evidence are not available.
+await reconcileFirstPlans(payload);
 await fs.mkdir(path.dirname(outputFile), { recursive: true });
 await fs.writeFile(outputFile, JSON.stringify(payload, null, 2) + '\n', 'utf8');
 process.stdout.write(`Generated ${path.relative(root, outputFile)}: ${JSON.stringify(payload.counts)}\n`);

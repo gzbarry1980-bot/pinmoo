@@ -1,0 +1,29 @@
+#quotaArrange .quota-review{margin:16px 0;padding:16px 18px;background:#fff6ee;border:1px solid #f0bf9d;border-radius:12px;color:#713319}
+#quotaArrange .quota-review[hidden],#quotaSlots[hidden]{display:none!important}
+#quotaArrange .quota-review.is-accepted{background:#eff9f4;border-color:#abd6bc;color:#115b3b}
+#quotaArrange .quota-review p{margin:5px 0 12px}
+#quotaArrange .quota-review .toolbar{margin:0}
+#quotaArrange .quota-confirm{display:flex;gap:12px;align-items:center;cursor:pointer;padding:14px 12px;border:1px solid #d5dedc;border-radius:12px}
+#quotaArrange .quota-confirm:has(:disabled){cursor:not-allowed;background:#f6f7f7}
+#quotaArrange #quotaConfirmed{width:24px;height:24px;flex:none;cursor:inherit}
+#quotaDraftStatus:not(:empty){color:#1b4861;margin:14px 0}
+#quotaDraftStatus:empty{display:none}
+#quotaArrange #quotaSaveStatus{margin:12px 0}
+#quotaSourceSearch{scroll-margin-top:128px}
+@media(max-width:650px){#quotaArrange .toolbar{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}#quotaArrange .toolbar>*{width:100%;text-align:center;min-height:44px;white-space:normal}}
+#pairLookup{margin:20px 0;padding:18px;background:var(--surface,#fff);border:1px solid var(--line,#dde5e5);border-radius:14px}
+#pairLookup h2{margin:0 0 12px;font-size:1.125rem}
+#pairLookup small{color:var(--muted);font-weight:400}
+.pair-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:14px}
+.pair-fields label{display:grid;gap:5px;min-width:0}
+.pair-fields :is(select,input){width:100%;min-width:0;max-width:100%}
+#pairNotice:not(:empty){margin:14px 0 0;overflow-wrap:anywhere}
+#pairNotice p{margin:4px 0}
+#pairNotice details{margin:8px 0}
+#pairHistory:not(:empty){margin-top:12px}
+.pair-list{padding:0;list-style:none;margin:0}
+.pair-list li{display:grid;align-items:center;grid-template-columns:4rem minmax(0,1.2fr) minmax(0,1.4fr) auto;gap:8px;border-top:1px solid var(--line,#dde5e5);padding:10px 6px}
+.pair-list li[aria-current]{background:#f0f7f5;color:#112f34}
+.pair-list a{display:inline-block;padding:6px 4px}
+#pairNotice summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:720px){#pairLookup{padding:13px}.pair-fields{grid-template-columns:minmax(0,1fr)}.pair-list li{grid-template-columns:4rem minmax(0,1fr);gap:4px}.pair-list li span:last-child{grid-column:2}.pair-list strong{grid-row:1/3}.pair-list b{grid-column:2}}

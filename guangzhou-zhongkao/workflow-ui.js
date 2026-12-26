@@ -20,7 +20,7 @@ export async function prepareUnifiedWorkspace(){
  const undo=document.getElementById('undoPlan');undo.className='compact-link';actions.append(undo);
  const savebar=document.querySelector('#verifyWorkspace>.savebar'),saveOptions=document.createElement('details');saveOptions.className='workflow-disclosure workspace-save-options';saveOptions.innerHTML='<summary>方案管理：保存、另存与命名</summary>';document.getElementById('volunteerForm').after(saveOptions);saveOptions.append(savebar);
  const explorer=document.getElementById('schoolExplorer'),search=document.createElement('details');search.className='workflow-disclosure school-search-disclosure';search.innerHTML='<summary>想自己挑学校？展开筛选与添加</summary>';explorer.before(search);search.append(explorer);
- const form=document.getElementById('volunteerForm');form.removeAttribute('data-gate');document.getElementById('batchForms').dataset.gate='volunteer';form.querySelector('h2').textContent='2 · 排列志愿';form.querySelector('.step-label').textContent='第三、第四批各6个志愿';form.querySelector('.text-link-back').textContent='查找学校';form.querySelector('.text-link-back').addEventListener('click',()=>{search.open=true;});
+ const form=document.getElementById('volunteerForm'); form.querySelector('h2').textContent='2 · 排列志愿';form.querySelector('.step-label').textContent='第三、第四批各6个志愿';form.querySelector('.text-link-back').textContent='查找学校';form.querySelector('.text-link-back').addEventListener('click',()=>{search.open=true;});
  document.querySelector('#analysis h2').textContent='评分与去向';document.querySelector('#analysis .step-label').textContent='调整后可重新评估';
  const improvement=document.getElementById('improvementSection'),improveDetails=document.createElement('details');improveDetails.className='workflow-disclosure';improveDetails.innerHTML='<summary>查看评分明细与一键调整</summary>';improvement.before(improveDetails);improveDetails.append(document.getElementById('dimensionGrid'),improvement);
  const chance=document.getElementById('chanceList').parentElement,chances=document.createElement('details');chances.className='workflow-disclosure';chances.innerHTML='<summary>查看每个志愿的机会与历史依据</summary>';chance.before(chances);chances.append(chance);
@@ -31,7 +31,7 @@ export async function prepareUnifiedWorkspace(){
   const doc=new DOMParser().parseFromString(await response.text(),'text/html'),target=doc.getElementById('targetWorkspace');if(!target)throw new Error('目标校组件缺失');
   const detail=document.createElement('details');detail.id='targetPlanning';detail.className='workflow-disclosure';detail.innerHTML='<summary>我有心仪学校，看看需要冲到多少分</summary>';detail.append(target);form.before(detail);
   target.querySelector('.direction-hero').hidden=true;target.querySelectorAll('#targetForm > label').forEach(label=>{if(!label.classList.contains('target-school-field'))label.hidden=true;});target.querySelector('#targetForm .direction-submit p').hidden=true;
-  target.querySelector('#adoptTarget').textContent='生成包含目标校的方案';target.querySelector('#targetForm').insertAdjacentHTML('beforeend','<p class="note">沿用上方考生条件与估分。先看目标分值；生成方案时仍按当前估分评估。</p>');
+  target.querySelector('#adoptTarget').textContent='生成包含目标校的方案';target.querySelector('#targetForm').insertAdjacentHTML('beforeend','<p class="note">不确定估分？可以先选校看参考分。生成个人志愿前再填估分。</p>');
  }catch(error){const note=document.createElement('p');note.className='note';note.textContent=`${error.message}，可刷新重试。`;actions.append(note);}
 }
 export function foldSpecialInformation(){
@@ -39,8 +39,8 @@ export function foldSpecialInformation(){
  for(const [selector,title] of [['.rules-card','其他招生类别与批次说明'],['.source-card','查看官方资料来源']]){
   const block=document.querySelector(selector);if(!block)continue;const details=document.createElement('details');details.className='workflow-disclosure';details.innerHTML=`<summary>${title}</summary>`;block.before(details);details.append(block);
  }
- const generic=document.querySelector('#qualificationForm');if(generic){const detail=document.createElement('details');detail.className='workflow-disclosure';detail.innerHTML='<summary>通用资格条件自检（选填）</summary>';generic.before(detail);detail.append(generic);}
- document.querySelector('.rules-card')?.insertAdjacentHTML('beforeend','<p class="note">第一批还包括外语艺术类、港澳子弟班、中本贯通及部分中职类别。本系统提供普通高中特长与自主招生资料查询；其他类别请查看<a href="https://gzzk.gz.gov.cn/zkzz/" target="_blank" rel="noreferrer">官方报考指南与报名渠道</a>。</p>');
+ const generic=document.querySelector('#qualificationForm');if(generic){const detail=document.createElement('details');detail.className='workflow-disclosure';detail.innerHTML='<summary>通用资格条件自检（选填）</summary>';generic.before(detail);detail.append(generic,document.querySelector('#eligibilityResult'));}
+ document.querySelector('.rules-card')?.insertAdjacentHTML('beforeend','<p class="note"><a href="#otherPrograms">查外语、艺术类与港澳子弟班</a>。中本贯通及其他中职类别请查看<a href="https://gzzk.gz.gov.cn/zkzz/" target="_blank" rel="noreferrer">官方报考指南与报名渠道</a>。</p>');
 }
 
 // One mobile action area. It hosts the existing button (and its event handler),
@@ -72,7 +72,7 @@ export function installStepActions(){
   document.body.dataset.keyboardOpen=String(Boolean(keyboard));
   const ready=document.body.dataset.uiReady==='true';
   if(!mobile.matches||!ready){restore();if(!bar.hidden)bar.hidden=true;document.body.dataset.mobileActions='false';return;}
-  const active=step(),selectedMode=mode();
+  const active=step(),selectedMode=document.getElementById('mode').value==='replay'&&mode()!=='manual'?'score':mode();
   const lockedResult=active==='analysis'&&!window.ZhongkaoAccess?.isEntitled();unlockAction.hidden=!lockedResult;
   const id=active==='plan'?'analyzePlan':active==='analysis'?(lockedResult?'workflowUnlock':'saveNamedPlan'):selectedMode==='intent'?'generateIntent':selectedMode==='target'?(document.getElementById('targetResult')?.hidden===false?'adoptTarget':'analyzeTarget'):selectedMode==='manual'?'manualUnified':'generateUnified';
   const button=document.getElementById(id);if(!button)return;

@@ -12,6 +12,14 @@ test('区域偏好：新档默认同区，旧档显式区域不丢失，不限�
  assert.deepEqual(preferredRegions({...household,regionPreference:'none',preferredDistricts:['越秀区']}),[]);
  assert.equal(regionSummary({...household,regionPreference:'none'}),'不限区域');
 });
+test('随迁及仅民办默认同学籍区、不使用旧户籍区',()=>{
+ for(const candidateType of ['随迁子女','仅民办']){
+   const p={...household,candidateType,schoolDistrict:'越秀区',admissionDistrict:'天河区'};
+   assert.deepEqual(preferredRegions(p),['越秀区']);
+   assert.ok(matchesRegion({campusDistrict:'越秀区'},p));
+   assert.match(regionSummary(p),/学籍/);
+ }
+});
 test('多区选择去重、忽略未知值、空选择给出提示；以校址而非招生范围匹配',()=>{
  const custom={regionPreference:'custom',preferredDistricts:['天河区','越秀区','越秀区','未知']};
  assert.deepEqual(preferredRegions(custom),['天河区','越秀区']);

@@ -2,18 +2,21 @@ export const INDEX_URL = 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/index.html';
 
 export const SOURCE_PAGES = {
   2021: {
+    controlLines: 'https://gzzk.gz.gov.cn/zkzz/zkxx/zkzx/content/post_7404892.html',
     scoreBands: 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_7405010.html',
     batch2: 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_7409860.html',
     batch3: 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_7411656.html',
     batch4: 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_7415208.html'
   },
   2022: {
+    controlLines: 'https://gzzk.gz.gov.cn/zkzz/zkxx/wjtz/content/post_8400937.html',
     scoreBands: 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8400943.html',
     batch2: 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8419233.html',
     batch3: 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8424121.html',
     batch4: 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8426494.html'
   },
   2023: {
+    controlLines: 'https://gzzk.gz.gov.cn/zwgk/zwdt/content/post_9099528.html',
     scoreBands: 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9099499.html',
     batch2: 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9106619.html',
     batch3: 'https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9108738.html',

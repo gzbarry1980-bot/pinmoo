@@ -14,7 +14,7 @@ export function installMinimalWorkspace(workspace){
  document.getElementById('score').closest('label').childNodes[0].textContent='正常发挥估分（默认取中值）';
  advanced.append(document.getElementById('notAdmittedFirstBatch').closest('label'));
  const confirmations=document.querySelector('.profile-confirmations');if(!confirmations.children.length)confirmations.hidden=true;
- const advancedSummary=document.querySelector('#advancedProfile summary');advancedSummary.innerHTML='<strong>更多条件</strong><small>学费、住宿、资格、模拟设置</small>';
+ const advancedSummary=document.querySelector('#advancedProfile summary');advancedSummary.innerHTML='<strong>更多条件</strong><small>学费、住宿、资格、历史复盘</small>';
  const region=document.getElementById('regionPreference');
  const regionFold=fold(region?.closest('label'),'region','区域喜好');
  if(regionFold){const picker=document.querySelector('#profileForm .region-picker');if(picker)regionFold.append(picker);document.getElementById('advancedProfile').before(regionFold);}

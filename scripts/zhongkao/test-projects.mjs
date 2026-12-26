@@ -1,0 +1,42 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {verifyFirstPlans} from './first-projects.mjs';
+import {currentProjects,projectDetails} from '../../guangzhou-zhongkao/talent-projects.js';
+const data=JSON.parse(fs.readFileSync(new URL('../../guangzhou-zhongkao/data/first-batch-2026.json',import.meta.url)));
+const rows=data.specialTalent.filter(t=>t.pathway==='普通高中特长生');
+test('普通特长、足球试点各自逐项目可加总，不能把后备资格另计',()=>{
+  verifyFirstPlans(data);
+  const changed=structuredClone(data);
+  changed.specialTalent[0].projects[1].plan++;
+  assert.throws(()=>verifyFirstPlans(changed));
+  assert.equal(data.autonomous.at(-1).migrantPlanCap,null);
+  assert.equal(data.talentHistory.length,1102);
+  assert.equal(rows.filter(t=>t.scope!==t.migrantScope&&!t.footballPilot).length,66);
+});
+test('培正男足18含后备7，女子足球另列，专业成绩不能混算合成分',()=>{
+  const p=rows.find(r=>r.schoolName==='广州市培正中学');
+  const pilot=rows.find(x=>x.footballPilot&&x.campusId===p.schoolId);
+  assert.ok(pilot);
+  assert.equal(p.totalPlan,62);
+  assert.equal(currentProjects(p,'舞蹈')[0].plan,14);
+  const male=currentProjects(p,'男子足球');
+  assert.equal(male.length,1);
+  const [item]=male;
+  assert.deepEqual([item.plan,item.reserveLimit,item.control,item.reserveControl],[18,7,492,394]);
+  assert.deepEqual(currentProjects(p,'女子足球'),[]);
+  const shown=projectDetails(p,data,male);
+  for(const value of ['73.4768','78.3654','81.5852'])assert.ok(shown.includes(value));
+  const female=projectDetails(pilot,data,currentProjects(pilot,'女子足球'));
+  assert.match(female,/专业 89.00/);
+  assert.ok(!female.includes('73.4768'));
+  assert.equal(pilot.totalPlan,22);
+  assert.equal(rows.filter(t=>currentProjects(t,'女子足球').length).length,13);
+});
+test('两类非普高试点不出现在普高筛选；历史项目不冒充今年计划',()=>{
+  assert.ok(rows.every(r=>!r.schoolName.includes('中本贯通')));
+  assert.equal(rows.filter(t=>currentProjects(t,'足球').length).length,39);
+  const school=rows.find(t=>t.schoolName==='广州市华美英语实验学校');
+  assert.equal(currentProjects(school,'高尔夫球').length,0);
+  assert.ok(data.talentHistory.some(t=>t.schoolName===school.schoolName&&t.fullProjectName.includes('高尔夫球')));
+});

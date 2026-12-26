@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {latestAdmissionYear,defaultForecastYear,latestScoreDistributionYear,policyContext,REFORM_2027,analysisIsCurrent} from '../../guangzhou-zhongkao/policy-context.js';
+import {latestAdmissionYear,defaultForecastYear,latestScoreDistributionYear,policyContext,REFORM_2027,analysisIsCurrent,MODEL_VERSION} from '../../guangzhou-zhongkao/policy-context.js';
 import {simulateOutcomes,replayPlan,evaluateRecord} from '../../guangzhou-zhongkao/engine.js';
 import {simulateOutcomesRealistic} from '../../guangzhou-zhongkao/realistic-sim.js';
 import {filterSchools} from '../../guangzhou-zhongkao/school-service.js';
@@ -15,7 +15,7 @@ for(const [name,simulate] of [['standard',(p,d)=>simulateOutcomes(p,plan,d,8,600
  test(`${name}: 2027 framework uses observed 2026 distribution, fixed seed and limited confidence`,()=>{const first=simulate(profile,data),second=simulate(profile,data);assert.deepEqual(first,second);assert.equal(first.policyContext.scoreDistributionYear,2026);assert.equal(first.slotResults[0].confidence,'低');assert.equal(first.slotResults[0].policyUncertainty,true);assert.match(first.policyContext.uncertaintyNote,/科目分值调整/);const legacy=simulate(profile,{...data,manifest:{...manifest,latestPolicyYear:2026}});assert.equal(first.slotResults[0].chance,legacy.slotResults[0].chance);assert.deepEqual(first.outcomes,legacy.outcomes);});
 }
 test('Historical replay and school filters retain actual year records',()=>{const result=replayPlan({...profile,mode:'replay',targetYear:2026,score:710},plan,data);assert.equal(result.admitted.schoolId,'a');const schools=[{id:'a',name:'测试学校',ownership:'公办'}];assert.equal(filterSchools({...data,schools},{sort:'cutoff'}).length,1);});
-test('Saved summaries must match both model and data before comparison',()=>{const m={version:'v1'};assert.equal(analysisIsCurrent({dataVersion:'v1',modelVersion:'2.2'},m),false);assert.equal(analysisIsCurrent({dataVersion:'v1',modelVersion:'2.3'},m),true);assert.equal(analysisIsCurrent({dataVersion:'v0',modelVersion:'2.3'},m),false);assert.equal(analysisIsCurrent({dataVersion:'v1',modelVersion:'replay'},m),true);});
+test('Saved summaries must match both model and data before comparison',()=>{const m={version:'v1'};assert.equal(analysisIsCurrent({dataVersion:'v1',modelVersion:'2.4'},m),false);assert.equal(analysisIsCurrent({dataVersion:'v1',modelVersion:MODEL_VERSION},m),true);assert.equal(analysisIsCurrent({dataVersion:'v0',modelVersion:MODEL_VERSION},m),false);assert.equal(analysisIsCurrent({dataVersion:'v1',modelVersion:'replay'},m),true);});
 test('Using a policy year with no observed bands cannot silently skip rank conversion',()=>{
  const shifted={...data,bands:data.bands.map(r=>({...r,score:r.year===2025?r.score+10:r.score})),admissions:data.admissions.map(r=>({...r,cutoffScore:r.year===2025?712:702,lastCandidateScore:r.year===2025?712:702,gradientIndex:r.year===2025?1:2}))};
  const r=simulateOutcomes({...profile,scoreLow:705,scoreHigh:705},plan,shifted,8,1000);

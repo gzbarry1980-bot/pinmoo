@@ -1,0 +1,2531 @@
+{
+  "year": 2023,
+  "sourceId": "official-2023-quota-minimum-controls",
+  "sourceUrl": "https://gzzk.gz.gov.cn/zkzz/zkxx/zkzx/content/post_8974532.html",
+  "sha256": "331530614caf63bc4a3216abcd11f8d02ce4c12e0aac835bda527ca7f452ec19",
+  "records": [
+    {
+      "year": 2023,
+      "schoolId": "gz-056ad7c9a7d2",
+      "schoolName": "华南师范大学附属中学",
+      "district": "省属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 728
+        },
+        {
+          "year": 2021,
+          "score": 702
+        },
+        {
+          "year": 2022,
+          "score": 740
+        }
+      ],
+      "threeYearAverage": 723,
+      "publishedMinimum": 683,
+      "effectiveMinimum": 683,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 167,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-cdf564031741",
+      "schoolName": "广东实验中学",
+      "district": "省属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 723
+        },
+        {
+          "year": 2021,
+          "score": 705
+        },
+        {
+          "year": 2022,
+          "score": 739
+        }
+      ],
+      "threeYearAverage": 722,
+      "publishedMinimum": 682,
+      "effectiveMinimum": 682,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 335,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-db0000595127",
+      "schoolName": "广东广雅中学（本部校区）",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 712
+        },
+        {
+          "year": 2021,
+          "score": 713
+        },
+        {
+          "year": 2022,
+          "score": 728
+        }
+      ],
+      "threeYearAverage": 717,
+      "publishedMinimum": 677,
+      "effectiveMinimum": 677,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 288,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-d88fc5845fdc",
+      "schoolName": "广东广雅中学（花都校区）",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 712
+        },
+        {
+          "year": 2021,
+          "score": 696
+        },
+        {
+          "year": 2022,
+          "score": 727
+        }
+      ],
+      "threeYearAverage": 711,
+      "publishedMinimum": 671,
+      "effectiveMinimum": 671,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 225,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-a356b84be321",
+      "schoolName": "广州市执信中学（执信路校区）",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 719
+        },
+        {
+          "year": 2021,
+          "score": 709
+        },
+        {
+          "year": 2022,
+          "score": 726
+        }
+      ],
+      "threeYearAverage": 718,
+      "publishedMinimum": 678,
+      "effectiveMinimum": 678,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 200,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-284b2b772794",
+      "schoolName": "广州市执信中学（天河校区）",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 719
+        },
+        {
+          "year": 2021,
+          "score": 709
+        },
+        {
+          "year": 2022,
+          "score": 731
+        }
+      ],
+      "threeYearAverage": 719,
+      "publishedMinimum": 679,
+      "effectiveMinimum": 679,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 350,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-3a2e51774f57",
+      "schoolName": "广州市第二中学",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 723
+        },
+        {
+          "year": 2021,
+          "score": 714
+        },
+        {
+          "year": 2022,
+          "score": 737
+        }
+      ],
+      "threeYearAverage": 724,
+      "publishedMinimum": 684,
+      "effectiveMinimum": 684,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 436,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-ea31eea80034",
+      "schoolName": "广州市第六中学",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 707
+        },
+        {
+          "year": 2021,
+          "score": 707
+        },
+        {
+          "year": 2022,
+          "score": 730
+        }
+      ],
+      "threeYearAverage": 714,
+      "publishedMinimum": 674,
+      "effectiveMinimum": 674,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 375,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-2d5bcaab3eb7",
+      "schoolName": "广东华侨中学",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 631
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 643,
+      "publishedMinimum": 603,
+      "effectiveMinimum": 603,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 180,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-a9afa174ddb3",
+      "schoolName": "广州协和学校",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 629
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 643,
+      "publishedMinimum": 603,
+      "effectiveMinimum": 603,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 260,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-96a493c0f2d1",
+      "schoolName": "广州大学附属中学",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 717
+        },
+        {
+          "year": 2021,
+          "score": 720
+        },
+        {
+          "year": 2022,
+          "score": 739
+        }
+      ],
+      "threeYearAverage": 725,
+      "publishedMinimum": 685,
+      "effectiveMinimum": 685,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 303,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-0a2cc03d55ef",
+      "schoolName": "广州市铁一中学（越秀校区）",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 698
+        },
+        {
+          "year": 2021,
+          "score": 690
+        },
+        {
+          "year": 2022,
+          "score": 725
+        }
+      ],
+      "threeYearAverage": 704,
+      "publishedMinimum": 664,
+      "effectiveMinimum": 664,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 150,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-727b6d8ff167",
+      "schoolName": "广州市铁一中学（番禺校区）",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 698
+        },
+        {
+          "year": 2021,
+          "score": 694
+        },
+        {
+          "year": 2022,
+          "score": 725
+        }
+      ],
+      "threeYearAverage": 705,
+      "publishedMinimum": 665,
+      "effectiveMinimum": 665,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 165,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-9a6f1f35a825",
+      "schoolName": "广州市铁一中学（白云校区）",
+      "district": "市属",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 698
+        },
+        {
+          "year": 2021,
+          "score": 692
+        },
+        {
+          "year": 2022,
+          "score": 710
+        }
+      ],
+      "threeYearAverage": 700,
+      "publishedMinimum": 660,
+      "effectiveMinimum": 660,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 200,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-6030e3e82113",
+      "schoolName": "广州市第一中学",
+      "district": "荔湾区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 624
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 641,
+      "publishedMinimum": 601,
+      "effectiveMinimum": 601,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 408,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-f13c506ad0ce",
+      "schoolName": "广州市第四中学",
+      "district": "荔湾区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 669
+        }
+      ],
+      "threeYearAverage": 636,
+      "publishedMinimum": 596,
+      "effectiveMinimum": 596,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 312,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-d93473f23283",
+      "schoolName": "广州市真光中学",
+      "district": "荔湾区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 680
+        },
+        {
+          "year": 2021,
+          "score": 673
+        },
+        {
+          "year": 2022,
+          "score": 710
+        }
+      ],
+      "threeYearAverage": 687,
+      "publishedMinimum": 647,
+      "effectiveMinimum": 647,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 408,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-b24c8ca363ab",
+      "schoolName": "广州市真光中学（汾水校区）",
+      "district": "荔湾区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 632
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 624,
+      "publishedMinimum": 584,
+      "effectiveMinimum": 584,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 110,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-5c6ec516124f",
+      "schoolName": "广州市南海中学",
+      "district": "荔湾区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 570
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 610,
+      "publishedMinimum": 570,
+      "effectiveMinimum": 570,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 212,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-37ecf29eda89",
+      "schoolName": "广州市西关外国语学校",
+      "district": "荔湾区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 631
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 637,
+      "publishedMinimum": 597,
+      "effectiveMinimum": 597,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 265,
+      "pdfPage": 33
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-044aabdc6232",
+      "schoolName": "广州市第三中学",
+      "district": "越秀区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 647
+        },
+        {
+          "year": 2022,
+          "score": 674
+        }
+      ],
+      "threeYearAverage": 650,
+      "publishedMinimum": 610,
+      "effectiveMinimum": 610,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 324,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-8310deb2ea5a",
+      "schoolName": "广州市第七中学",
+      "district": "越秀区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 698
+        },
+        {
+          "year": 2021,
+          "score": 650
+        },
+        {
+          "year": 2022,
+          "score": 710
+        }
+      ],
+      "threeYearAverage": 686,
+      "publishedMinimum": 646,
+      "effectiveMinimum": 646,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 315,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-ec1a75c75160",
+      "schoolName": "广州市第十六中学",
+      "district": "越秀区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 698
+        },
+        {
+          "year": 2021,
+          "score": 689
+        },
+        {
+          "year": 2022,
+          "score": 710
+        }
+      ],
+      "threeYearAverage": 699,
+      "publishedMinimum": 659,
+      "effectiveMinimum": 659,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 270,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-7e4ccac84bc9",
+      "schoolName": "广州市第十六中学（水荫校区）",
+      "district": "越秀区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 632
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 651
+        }
+      ],
+      "threeYearAverage": 631,
+      "publishedMinimum": 591,
+      "effectiveMinimum": 591,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 168,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-79a8dd8dc065",
+      "schoolName": "广州市培正中学",
+      "district": "越秀区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 666
+        },
+        {
+          "year": 2021,
+          "score": 662
+        },
+        {
+          "year": 2022,
+          "score": 689
+        }
+      ],
+      "threeYearAverage": 672,
+      "publishedMinimum": 632,
+      "effectiveMinimum": 632,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 324,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-81902b3f8aec",
+      "schoolName": "广州市育才中学",
+      "district": "越秀区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 642
+        },
+        {
+          "year": 2021,
+          "score": 639
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 650,
+      "publishedMinimum": 610,
+      "effectiveMinimum": 610,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 324,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-b258dd7d2e26",
+      "schoolName": "广州市第十七中学",
+      "district": "越秀区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 631
+        }
+      ],
+      "threeYearAverage": 623,
+      "publishedMinimum": 583,
+      "effectiveMinimum": 583,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 168,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-bc933f7f407e",
+      "schoolName": "广东实验中学越秀学校",
+      "district": "越秀区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 632
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 637,
+      "publishedMinimum": 597,
+      "effectiveMinimum": 597,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 314,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-3e42c44a3219",
+      "schoolName": "广州市第十三中学",
+      "district": "越秀区",
+      "schoolCategory": "省一级",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 594
+        },
+        {
+          "year": 2021,
+          "score": 602
+        },
+        {
+          "year": 2022,
+          "score": 660
+        }
+      ],
+      "threeYearAverage": 618,
+      "publishedMinimum": 578,
+      "effectiveMinimum": 578,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 168,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-3ffdae4a2e72",
+      "schoolName": "广州市第五中学",
+      "district": "海珠区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 697
+        },
+        {
+          "year": 2021,
+          "score": 667
+        },
+        {
+          "year": 2022,
+          "score": 713
+        }
+      ],
+      "threeYearAverage": 692,
+      "publishedMinimum": 652,
+      "effectiveMinimum": 652,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 282,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-0ef96b413381",
+      "schoolName": "广州市第五中学（金碧校区）",
+      "district": "海珠区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 639
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 639,
+      "publishedMinimum": 599,
+      "effectiveMinimum": 599,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 193,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-e46ea8053870",
+      "schoolName": "广州市南武中学",
+      "district": "海珠区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 667
+        },
+        {
+          "year": 2021,
+          "score": 665
+        },
+        {
+          "year": 2022,
+          "score": 696
+        }
+      ],
+      "threeYearAverage": 676,
+      "publishedMinimum": 636,
+      "effectiveMinimum": 636,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 260,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-c12b967bf504",
+      "schoolName": "广州市南武中学（岭南画派纪念校区）",
+      "district": "海珠区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 611
+        },
+        {
+          "year": 2021,
+          "score": 591
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 610,
+      "publishedMinimum": 570,
+      "effectiveMinimum": 570,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 166,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-0f05b24c70f2",
+      "schoolName": "广州市第九十七中学",
+      "district": "海珠区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 652
+        }
+      ],
+      "threeYearAverage": 630,
+      "publishedMinimum": 590,
+      "effectiveMinimum": 590,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 188,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-697d83e2a6c6",
+      "schoolName": "广州市第四十一中学",
+      "district": "海珠区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 623,
+      "publishedMinimum": 583,
+      "effectiveMinimum": 583,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 200,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-7d41f8668918",
+      "schoolName": "广州市海珠外国语实验中学",
+      "district": "海珠区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 632
+        },
+        {
+          "year": 2021,
+          "score": 643
+        },
+        {
+          "year": 2022,
+          "score": 671
+        }
+      ],
+      "threeYearAverage": 648,
+      "publishedMinimum": 608,
+      "effectiveMinimum": 608,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 246,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-53982052dcc7",
+      "schoolName": "广州中学",
+      "district": "天河区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 698
+        },
+        {
+          "year": 2021,
+          "score": 683
+        },
+        {
+          "year": 2022,
+          "score": 710
+        }
+      ],
+      "threeYearAverage": 697,
+      "publishedMinimum": 657,
+      "effectiveMinimum": 657,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 368,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-ad42ba26282e",
+      "schoolName": "广州市第八十九中学",
+      "district": "天河区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 636,
+      "publishedMinimum": 596,
+      "effectiveMinimum": 596,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 360,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-bcfe78433eae",
+      "schoolName": "广州市天河中学",
+      "district": "天河区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 664
+        },
+        {
+          "year": 2021,
+          "score": 663
+        },
+        {
+          "year": 2022,
+          "score": 707
+        }
+      ],
+      "threeYearAverage": 678,
+      "publishedMinimum": 638,
+      "effectiveMinimum": 638,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 345,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-89976c80ab47",
+      "schoolName": "广州市第七十五中学",
+      "district": "天河区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 593
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 617,
+      "publishedMinimum": 577,
+      "effectiveMinimum": 577,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 250,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-61981727b151",
+      "schoolName": "广州市第一一三中学",
+      "district": "天河区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 633
+        },
+        {
+          "year": 2021,
+          "score": 643
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 648,
+      "publishedMinimum": 608,
+      "effectiveMinimum": 608,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 225,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-eff8e0690790",
+      "schoolName": "广州奥林匹克中学",
+      "district": "天河区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 636,
+      "publishedMinimum": 596,
+      "effectiveMinimum": 596,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 225,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-bebacfbd3819",
+      "schoolName": "广州市天河外国语学校",
+      "district": "天河区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 712
+        },
+        {
+          "year": 2021,
+          "score": 691
+        },
+        {
+          "year": 2022,
+          "score": 722
+        }
+      ],
+      "threeYearAverage": 708,
+      "publishedMinimum": 668,
+      "effectiveMinimum": 668,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 129,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-36a40bf707ec",
+      "schoolName": "广州市培英中学（白云新城校区）",
+      "district": "白云区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 650
+        },
+        {
+          "year": 2021,
+          "score": 670
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 663,
+      "publishedMinimum": 623,
+      "effectiveMinimum": 623,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 200,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-d0679fc04427",
+      "schoolName": "广州市培英中学（鹤洞校区）",
+      "district": "白云区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 650
+        },
+        {
+          "year": 2021,
+          "score": 670
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 663,
+      "publishedMinimum": 623,
+      "effectiveMinimum": 623,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 175,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-8ee20499f631",
+      "schoolName": "广州市第六十五中学（江高校区）",
+      "district": "白云区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 623,
+      "publishedMinimum": 583,
+      "effectiveMinimum": 583,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 269,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-209157ce7865",
+      "schoolName": "广州市第六十五中学（同德校区）",
+      "district": "白云区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 623,
+      "publishedMinimum": 583,
+      "effectiveMinimum": 583,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 126,
+      "pdfPage": 34
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-6304fc4cbefc",
+      "schoolName": "广州大同中学",
+      "district": "白云区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 611
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 623,
+      "publishedMinimum": 583,
+      "effectiveMinimum": 583,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 270,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-915081bfe18f",
+      "schoolName": "广州市白云中学",
+      "district": "白云区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 634
+        },
+        {
+          "year": 2021,
+          "score": 570
+        },
+        {
+          "year": 2022,
+          "score": 611
+        }
+      ],
+      "threeYearAverage": 605,
+      "publishedMinimum": 565,
+      "effectiveMinimum": 565,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 270,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-b38404ec3cef",
+      "schoolName": "广州彭加木纪念中学",
+      "district": "白云区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 642
+        },
+        {
+          "year": 2021,
+          "score": 555
+        },
+        {
+          "year": 2022,
+          "score": 590
+        }
+      ],
+      "threeYearAverage": 595,
+      "publishedMinimum": 555,
+      "effectiveMinimum": 555,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 225,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-7631e9594f26",
+      "schoolName": "广东外语外贸大学实验中学",
+      "district": "白云区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 631
+        },
+        {
+          "year": 2021,
+          "score": 578
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 613,
+      "publishedMinimum": 573,
+      "effectiveMinimum": 573,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 325,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-304e78fe5897",
+      "schoolName": "广州市白云区广州空港实验中学",
+      "district": "白云区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 562
+        },
+        {
+          "year": 2022,
+          "score": 590
+        }
+      ],
+      "threeYearAverage": 594,
+      "publishedMinimum": 554,
+      "effectiveMinimum": 554,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 250,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-69ec77e6c53d",
+      "schoolName": "广州市第八十六中学",
+      "district": "黄埔区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 650
+        },
+        {
+          "year": 2022,
+          "score": 698
+        }
+      ],
+      "threeYearAverage": 659,
+      "publishedMinimum": 619,
+      "effectiveMinimum": 619,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 288,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-0eebefaa93e8",
+      "schoolName": "广州市玉岩中学",
+      "district": "黄埔区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 677
+        },
+        {
+          "year": 2021,
+          "score": 677
+        },
+        {
+          "year": 2022,
+          "score": 710
+        }
+      ],
+      "threeYearAverage": 688,
+      "publishedMinimum": 648,
+      "effectiveMinimum": 648,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 360,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-05cb9dd5648e",
+      "schoolName": "广州科学城中学",
+      "district": "黄埔区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 636,
+      "publishedMinimum": 596,
+      "effectiveMinimum": 596,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 252,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-edd407b925cc",
+      "schoolName": "广州石化中学",
+      "district": "黄埔区",
+      "schoolCategory": "省一级",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 540
+        },
+        {
+          "year": 2021,
+          "score": 530
+        },
+        {
+          "year": 2022,
+          "score": 590
+        }
+      ],
+      "threeYearAverage": 553,
+      "publishedMinimum": 513,
+      "effectiveMinimum": 545,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 182,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-601ef3343da5",
+      "schoolName": "广东仲元中学",
+      "district": "番禺区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 695
+        },
+        {
+          "year": 2021,
+          "score": 685
+        },
+        {
+          "year": 2022,
+          "score": 710
+        }
+      ],
+      "threeYearAverage": 696,
+      "publishedMinimum": 656,
+      "effectiveMinimum": 656,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 480,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-37d974269f94",
+      "schoolName": "广东番禺中学",
+      "district": "番禺区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 655
+        },
+        {
+          "year": 2021,
+          "score": 659
+        },
+        {
+          "year": 2022,
+          "score": 681
+        }
+      ],
+      "threeYearAverage": 665,
+      "publishedMinimum": 625,
+      "effectiveMinimum": 625,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 480,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-537a0a7b946c",
+      "schoolName": "广州市番禺区象贤中学",
+      "district": "番禺区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 642
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 647,
+      "publishedMinimum": 607,
+      "effectiveMinimum": 607,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 480,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-a46d46a5295f",
+      "schoolName": "广州市禺山高级中学",
+      "district": "番禺区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 623,
+      "publishedMinimum": 583,
+      "effectiveMinimum": 583,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 480,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-0b4e52c00d90",
+      "schoolName": "广东第二师范学院番禺附属中学",
+      "district": "番禺区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 570
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 610,
+      "publishedMinimum": 570,
+      "effectiveMinimum": 570,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 480,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-34e28db6dd52",
+      "schoolName": "广州市番禺区实验中学",
+      "district": "番禺区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 612
+        },
+        {
+          "year": 2022,
+          "score": 658
+        }
+      ],
+      "threeYearAverage": 633,
+      "publishedMinimum": 593,
+      "effectiveMinimum": 593,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 288,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-deb7e9c9ac29",
+      "schoolName": "广州市番禺区洛溪新城中学",
+      "district": "番禺区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 536
+        },
+        {
+          "year": 2022,
+          "score": 590
+        }
+      ],
+      "threeYearAverage": 585,
+      "publishedMinimum": 545,
+      "effectiveMinimum": 545,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 288,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-5a61f83d1160",
+      "schoolName": "广州市番禺区大龙中学",
+      "district": "番禺区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 636
+        },
+        {
+          "year": 2021,
+          "score": 555
+        },
+        {
+          "year": 2022,
+          "score": 624
+        }
+      ],
+      "threeYearAverage": 605,
+      "publishedMinimum": 565,
+      "effectiveMinimum": 565,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 240,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-1f0447042a82",
+      "schoolName": "广州市番禺区石碁中学",
+      "district": "番禺区",
+      "schoolCategory": "省一级",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 525
+        },
+        {
+          "year": 2021,
+          "score": 528
+        },
+        {
+          "year": 2022,
+          "score": 583
+        }
+      ],
+      "threeYearAverage": 545,
+      "publishedMinimum": 505,
+      "effectiveMinimum": 545,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 192,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-b9a4407871a5",
+      "schoolName": "广州市番禺区石北中学",
+      "district": "番禺区",
+      "schoolCategory": "省一级",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 525
+        },
+        {
+          "year": 2021,
+          "score": 515
+        },
+        {
+          "year": 2022,
+          "score": 550
+        }
+      ],
+      "threeYearAverage": 530,
+      "publishedMinimum": 490,
+      "effectiveMinimum": 545,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 336,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-2124ed968cfa",
+      "schoolName": "广州市番禺区石楼中学",
+      "district": "番禺区",
+      "schoolCategory": "省一级",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 525
+        },
+        {
+          "year": 2021,
+          "score": 515
+        },
+        {
+          "year": 2022,
+          "score": 545
+        }
+      ],
+      "threeYearAverage": 528,
+      "publishedMinimum": 488,
+      "effectiveMinimum": 545,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 192,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-ae239104e547",
+      "schoolName": "广州市番禺区南村中学",
+      "district": "番禺区",
+      "schoolCategory": "省一级",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 525
+        },
+        {
+          "year": 2021,
+          "score": 515
+        },
+        {
+          "year": 2022,
+          "score": 551
+        }
+      ],
+      "threeYearAverage": 530,
+      "publishedMinimum": 490,
+      "effectiveMinimum": 545,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 192,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-0b36f446a971",
+      "schoolName": "广州市花都区秀全中学",
+      "district": "花都区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 654
+        },
+        {
+          "year": 2021,
+          "score": 659
+        },
+        {
+          "year": 2022,
+          "score": 688
+        }
+      ],
+      "threeYearAverage": 667,
+      "publishedMinimum": 627,
+      "effectiveMinimum": 627,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 400,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-b9a746e81797",
+      "schoolName": "广州市花都区邝维煜纪念中学",
+      "district": "花都区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 611
+        },
+        {
+          "year": 2022,
+          "score": 644
+        }
+      ],
+      "threeYearAverage": 628,
+      "publishedMinimum": 588,
+      "effectiveMinimum": 588,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 392,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-d3a78288b0fe",
+      "schoolName": "广州市花都区邝维煜纪念中学（雅正校区）",
+      "district": "花都区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 611
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 623,
+      "publishedMinimum": 583,
+      "effectiveMinimum": 583,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 135,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-abeb3792c714",
+      "schoolName": "广州市花都区新华中学",
+      "district": "花都区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 590
+        }
+      ],
+      "threeYearAverage": 610,
+      "publishedMinimum": 570,
+      "effectiveMinimum": 570,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 390,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-26538a2e0b47",
+      "schoolName": "广州市花都区圆玄中学",
+      "district": "花都区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 570
+        },
+        {
+          "year": 2022,
+          "score": 590
+        }
+      ],
+      "threeYearAverage": 596,
+      "publishedMinimum": 556,
+      "effectiveMinimum": 556,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 324,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-3bc46d147e2a",
+      "schoolName": "广州市花都区第一中学",
+      "district": "花都区",
+      "schoolCategory": "省一级",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 530
+        },
+        {
+          "year": 2021,
+          "score": 567
+        },
+        {
+          "year": 2022,
+          "score": 567
+        }
+      ],
+      "threeYearAverage": 554,
+      "publishedMinimum": 514,
+      "effectiveMinimum": 545,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 324,
+      "pdfPage": 35
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-92de2e2ddc8a",
+      "schoolName": "广州市南沙第一中学",
+      "district": "南沙区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 610
+        },
+        {
+          "year": 2022,
+          "score": 590
+        }
+      ],
+      "threeYearAverage": 610,
+      "publishedMinimum": 570,
+      "effectiveMinimum": 570,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 240,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-91a1244c0567",
+      "schoolName": "广州市南沙东涌中学",
+      "district": "南沙区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 631
+        },
+        {
+          "year": 2021,
+          "score": 570
+        },
+        {
+          "year": 2022,
+          "score": 584
+        }
+      ],
+      "threeYearAverage": 595,
+      "publishedMinimum": 555,
+      "effectiveMinimum": 555,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 225,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-1269ff73ebf6",
+      "schoolName": "广州市南沙大岗中学",
+      "district": "南沙区",
+      "schoolCategory": "省一级",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 530
+        },
+        {
+          "year": 2021,
+          "score": 515
+        },
+        {
+          "year": 2022,
+          "score": 545
+        }
+      ],
+      "threeYearAverage": 530,
+      "publishedMinimum": 490,
+      "effectiveMinimum": 545,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 160,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-bbabf25e82e7",
+      "schoolName": "广州市从化区从化中学",
+      "district": "从化区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 611
+        },
+        {
+          "year": 2022,
+          "score": 618
+        }
+      ],
+      "threeYearAverage": 619,
+      "publishedMinimum": 579,
+      "effectiveMinimum": 579,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 405,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-1de59867ff70",
+      "schoolName": "广州市从化区流溪中学",
+      "district": "从化区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 570
+        },
+        {
+          "year": 2022,
+          "score": 590
+        }
+      ],
+      "threeYearAverage": 596,
+      "publishedMinimum": 556,
+      "effectiveMinimum": 556,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 300,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-b8335e527df9",
+      "schoolName": "广州市从化区第五中学",
+      "district": "从化区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 525
+        },
+        {
+          "year": 2021,
+          "score": 530
+        },
+        {
+          "year": 2022,
+          "score": 550
+        }
+      ],
+      "threeYearAverage": 535,
+      "publishedMinimum": 495,
+      "effectiveMinimum": 545,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 250,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-802d6bb4ee0f",
+      "schoolName": "广州市从化区第二中学",
+      "district": "从化区",
+      "schoolCategory": "省一级",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 525
+        },
+        {
+          "year": 2021,
+          "score": 520
+        },
+        {
+          "year": 2022,
+          "score": 545
+        }
+      ],
+      "threeYearAverage": 530,
+      "publishedMinimum": 490,
+      "effectiveMinimum": 545,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 250,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-985849148729",
+      "schoolName": "广州市增城区增城中学",
+      "district": "增城区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 635
+        },
+        {
+          "year": 2021,
+          "score": 646
+        },
+        {
+          "year": 2022,
+          "score": 670
+        }
+      ],
+      "threeYearAverage": 650,
+      "publishedMinimum": 610,
+      "effectiveMinimum": 610,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 389,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-e06abc629a4f",
+      "schoolName": "广州市增城区第一中学",
+      "district": "增城区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 570
+        },
+        {
+          "year": 2022,
+          "score": 630
+        }
+      ],
+      "threeYearAverage": 610,
+      "publishedMinimum": 570,
+      "effectiveMinimum": 570,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 350,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-7b23af080db1",
+      "schoolName": "广州市增城区新塘中学",
+      "district": "增城区",
+      "schoolCategory": "国家级示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 631
+        },
+        {
+          "year": 2021,
+          "score": 570
+        },
+        {
+          "year": 2022,
+          "score": 590
+        }
+      ],
+      "threeYearAverage": 597,
+      "publishedMinimum": 557,
+      "effectiveMinimum": 557,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 350,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-a8d49e4a3303",
+      "schoolName": "广州市增城区高级中学",
+      "district": "增城区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 538
+        },
+        {
+          "year": 2022,
+          "score": 590
+        }
+      ],
+      "threeYearAverage": 586,
+      "publishedMinimum": 546,
+      "effectiveMinimum": 546,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 300,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-490f3ee0a366",
+      "schoolName": "广州市增城区郑中钧中学",
+      "district": "增城区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 596
+        },
+        {
+          "year": 2022,
+          "score": 637
+        }
+      ],
+      "threeYearAverage": 621,
+      "publishedMinimum": 581,
+      "effectiveMinimum": 581,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 250,
+      "pdfPage": 36
+    },
+    {
+      "year": 2023,
+      "schoolId": "gz-b96406c75756",
+      "schoolName": "广州市增城区荔城中学",
+      "district": "增城区",
+      "schoolCategory": "市示范性",
+      "previousHouseholdCutoffs": [
+        {
+          "year": 2020,
+          "score": 630
+        },
+        {
+          "year": 2021,
+          "score": 530
+        },
+        {
+          "year": 2022,
+          "score": 550
+        }
+      ],
+      "threeYearAverage": 570,
+      "publishedMinimum": 530,
+      "effectiveMinimum": 545,
+      "sourceId": "official-2023-quota-minimum-controls",
+      "publicFloorSourceId": "official-2023-score-bands",
+      "planSourceId": "official-2023-school-directory-pdf",
+      "quota": 300,
+      "pdfPage": 36
+    }
+  ]
+}

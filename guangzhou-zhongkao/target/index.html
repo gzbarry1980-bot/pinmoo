@@ -58,7 +58,7 @@
             <input name="targetCurrentScore" id="targetCurrentScore" type="number" min="0" max="810" placeholder="用于计算距目标还差多少分" />
           </label>
           <label>考生类别
-            <select name="targetCandidateType" id="targetCandidateType"><option value="户籍生">户籍生</option><option value="随迁子女">符合公办高中条件的随迁子女</option></select>
+            <select name="targetCandidateType" id="targetCandidateType"><option value="户籍生">户籍生（含政策性照顾）</option><option value="随迁子女">符合公办高中条件的随迁子女</option><option value="仅民办">非本市户籍 · 仅能报民办普高</option></select>
           </label>
           <label>升学区域
             <select name="targetAdmissionDistrict" id="targetAdmissionDistrict"></select>
@@ -68,7 +68,7 @@
             <small>区域偏好选择“户籍同区优先”时使用</small>
           </label>
           <div class="direction-submit">
-            <p><strong>你会得到什么？</strong><span>建议冲刺分、匹配目标分、稳妥目标分、目标学校志愿位置，以及可替换的匹配校和保底校。</span></p>
+            <p><strong>你会得到什么？</strong><span>建议冲刺分、匹配目标分、更高一档的参考分、目标学校志愿位置，以及可替换的匹配校和保底校。</span></p>
             <button id="analyzeTarget" class="primary-button" type="submit">分析目标学校</button>
           </div>
         </form>
@@ -82,11 +82,12 @@
             </div>
           </div>
           <div id="targetStats" class="direction-stats"></div>
+          <p id="targetMethod" class="note"></p>
           <div class="target-detail-grid">
             <section class="target-card"><div class="target-card-head"><strong>历年录取依据</strong><small>不同年度总分分布不同，目标分已按位次换算</small></div><div id="targetHistory"></div></section>
             <section class="target-card"><div class="target-card-head"><strong>具体填报建议</strong><small>建议会指明批次、志愿位置和搭配学校</small></div><ol id="targetAdvice" class="target-advice"></ol></section>
           </div>
-          <div class="direction-notice"><strong>分值怎么理解？</strong><span>"冲刺起步"代表可以尝试，并非大概率录取；"匹配目标"和"稳妥目标"仍会受到当年计划、成绩分布、志愿竞争及同分序号影响，不构成录取承诺。</span></div>
+          <div class="direction-notice"><strong>分值怎么理解？</strong><span>"冲刺起步"代表可以尝试，并非大概率录取；更高一档的参考分仍会受到当年计划、成绩分布、志愿竞争及同分序号影响，不构成录取承诺。</span></div>
         </section>
       </section>
 

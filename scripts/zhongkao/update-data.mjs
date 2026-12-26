@@ -1,6 +1,9 @@
+import {attachQuotaPlans} from './quota-plans.mjs';
 import fs from 'node:fs/promises';
 import { enrichSchoolProfiles } from './school-profile-data.mjs';
 import {preserveReviewedBands} from './preserve-reviewed-bands.mjs';
+import {readReviewedTables,annotateAdmissions,archiveNote} from './reviewed-admissions.mjs';
+import {applyPlanEvidence} from './plan-evidence.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -10,7 +13,6 @@ import {
   hashBytes,
   idFromName,
   inferDistrict,
-  parseBatch2Pdf,
   parseGeneralAdmissions,
   parseSchoolDirectoryPdf,
   parseScoreBands
@@ -20,10 +22,15 @@ import { BATCH2_PDFS, CONTROL_LINES, INDEX_URL, OFFICIAL_GUIDE_URL, OFFICIAL_QA_
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const outputDir = path.join(root, 'guangzhou-zhongkao', 'data');
 const fetchedAt = new Date().toISOString();
-const parserVersion = '1.2.0';
+import {checkInformationPage,controlSource,controlFromNotice,verifyLineSources,updateEvidence} from './line-evidence.mjs';
+const parserVersion = '1.3.0';
 const sources = [];
 const admissions = [];
 const allocations = [];
+import {quotaEvidenceGuard,mergeJuniors,updateYearCounts,asAllocation,quotaDigest,reviewedQuotaDigest} from './historic-quotas.mjs';
+import {applyHistory,validateControls,annualDigest,reviewedAnnualDigest} from './annual-plan-history.mjs';
+const quotaPairs=[],annualPairs=[];
+const evidenceFile=async name=>JSON.parse(await fs.readFile(path.join(outputDir,name+'.json'),'utf8'));
 const bands = [];
 const previousBands=await fs.readFile(path.join(outputDir,'score-bands.json'),'utf8').then(JSON.parse).catch(()=>[]);
 const reviewedSources=await fs.readFile(path.join(outputDir,'sources.json'),'utf8').then(JSON.parse).catch(()=>[]);
@@ -41,6 +48,9 @@ async function fetchHtml(year, kind, url) {
 
 for (const [yearText, pages] of Object.entries(SOURCE_PAGES)) {
   const year = Number(yearText);
+  const notice=await fetchBytes(pages.controlLines);
+  controlFromNotice(year,new TextDecoder().decode(notice.bytes));
+  sources.push(controlSource(year,notice.sha256,fetchedAt));
   const scoreHtml = await fetchHtml(year, 'score-bands', pages.scoreBands);
   const reviewed=await preserveReviewedBands({year,parsed:parseScoreBands(scoreHtml,year,sourceId(year,'score-bands')),previousBands,previousSources:reviewedSources,fetchAsset:fetchBytes});
   bands.push(...reviewed.rows);
@@ -48,7 +58,8 @@ for (const [yearText, pages] of Object.entries(SOURCE_PAGES)) {
   for (const batch of [3, 4]) {
     const kind = `batch-${batch}`;
     const html = await fetchHtml(year, kind, pages[`batch${batch}`]);
-    admissions.push(...parseGeneralAdmissions(html, year, batch, sourceId(year, kind)));
+    const tables=await readReviewedTables({year,batch,html,source:sources.at(-1)});
+    admissions.push(...(tables ?? parseGeneralAdmissions(html, year, batch, sourceId(year, kind))));
   }
 }
 
@@ -57,11 +68,26 @@ for (const [yearText, url] of Object.entries(BATCH2_PDFS)) {
   const kind = 'batch-2-pdf';
   const result = await fetchBytes(url);
   sources.push({ id: sourceId(year, kind), year, kind, title: `${year}年第二批次名额分配录取分数`, url, fetchedAt, sha256: result.sha256, parserVersion });
-  const parsed = await parseBatch2Pdf(result.bytes, year, sourceId(year, kind));
+  // Historic tables have watermarks and truncated names. Use the reviewed
+  // physical rows only when the public PDFs still match both pinned hashes.
+  const [matrix,outcome]=await Promise.all([evidenceFile('quota-plans-'+year),evidenceFile('allocation-outcomes-'+year)]);
+  const source=sources.at(-1);
+  source.parserVersion=outcome.parserVersion;
+  const checked=quotaEvidenceGuard(matrix,outcome,source);
+  if(year!==2026){
+    const guide=reviewedSources.find(g=>g.id===matrix.sourceId);
+    if(!guide || !guide.url.startsWith('https://gzzk.gz.gov.cn/attachment/'))throw new Error(year+' 报考指南来源缺失');
+    const latest=await fetchBytes(guide.url);
+    if(latest.sha256!==matrix.sha256)throw new Error(year+' 报考指南更新；请先核实完整分配矩阵');
+    sources.push({...guide,fetchedAt});
+  }
+  quotaPairs.push({matrix,outcome});
+  const parsed=checked.map(row=>asAllocation(row,CONTROL_LINES));
   allocations.push(...parsed);
   process.stdout.write(`${year} batch 2: ${parsed.length} records\n`);
 }
 
+if(quotaDigest(quotaPairs)!==reviewedQuotaDigest)throw new Error('第二批原始核对表有变化，拒绝发布');
 const guideKind = 'school-directory-pdf';
 const guideSourceId = sourceId(2026, guideKind);
 const guideResult = await fetchBytes(OFFICIAL_GUIDE_URL);
@@ -142,11 +168,13 @@ const sourceSchools = [...new Map(allocations.map((row) => [row.sourceSchoolId, 
   district: row.district
 }])).values()].sort((a, b) => a.name.localeCompare(b.name, 'zh-CN'));
 
+for(const {matrix} of quotaPairs)mergeJuniors(sourceSchools,matrix);
+sourceSchools.sort((a,b)=>a.name.localeCompare(b.name,'zh-CN'));
 const metaSources = [
   { id: 'official-index', kind: 'index', title: '广州招考历年分数', url: INDEX_URL },
   { id: 'official-2026-qa', kind: 'policy', title: '2026年广州市中考志愿填报问答', url: OFFICIAL_QA_URL }
 ];
-for (const item of metaSources) sources.push({ ...item, year: 2026, fetchedAt, sha256: null, parserVersion });
+for(const item of metaSources)sources.push(await checkInformationPage(item));
 
 // Supplemental blank-result evidence must remain tied to the exact official
 // PDF. Never publish a stale supplemental table alongside a changed source.
@@ -158,9 +186,29 @@ if(outcomesEvidence){
   for(const row of outcomesEvidence.records)if(!sourceIds.has(row.sourceSchoolId)){sourceSchools.push({id:row.sourceSchoolId,name:row.sourceSchoolName,district:inferDistrict(row.sourceSchoolName,row.sourceSchoolName)});sourceIds.add(row.sourceSchoolId);}
   const previousSources=await fs.readFile(path.join(outputDir,'sources.json'),'utf8').then(JSON.parse);
   const quotaSource=previousSources.find(s=>s.id==='official-2026-quota-minimum-controls');
-  if(quotaSource)sources.push(quotaSource);
+  if(quotaSource&&!sources.some(s=>s.id===quotaSource.id))sources.push(quotaSource);
 }
 
+annotateAdmissions(admissions,schools,lines);
+const planEvidence=JSON.parse(await fs.readFile(path.join(outputDir,'plan-guide-2026.json'),'utf8'));
+applyPlanEvidence(planEvidence,guideResult.sha256,schools,admissions);
+const quotaPlanEvidence=JSON.parse(await fs.readFile(path.join(outputDir,'quota-plans-2026.json'),'utf8'));
+if(!profileControls||!outcomesEvidence)throw new Error('第二批控制线或结果表缺失，禁止发布');
+attachQuotaPlans(quotaPlanEvidence,guideResult.sha256,sourceSchools,outcomesEvidence,allocations,profileControls);
+for(const {matrix,outcome} of quotaPairs){
+  const {year}=matrix;
+  if(year===2026){
+    validateControls(profileControls,outcome,lines);
+    continue;
+  }
+  const [guide,control]=await Promise.all([evidenceFile('plan-guide-'+year),evidenceFile('quota-controls-'+year)]);
+  const ref=reviewedSources.find(s=>s.id===control.sourceId);
+  if(!ref||!ref.url.startsWith('https://gzzk.gz.gov.cn/'))throw new Error('名额控制线来源不完整：'+year);
+  sources.push(ref);
+  applyHistory(guide,control,outcome,admissions,schools,lines,sources);
+  annualPairs.push([guide,control]);
+}
+if(annualDigest(annualPairs)!==reviewedAnnualDigest)throw new Error('历史计划或控制线证据变化，须重新审核');
 assertDataset({ admissions, allocations, bands, schools, lines });
 
 const coverage = Object.fromEntries([2021, 2022, 2023, 2024, 2025, 2026].map((year) => [year, {
@@ -170,7 +218,7 @@ const coverage = Object.fromEntries([2021, 2022, 2023, 2024, 2025, 2026].map((ye
   scoreBands: bands.filter((row) => row.year === year).length
 }]));
 const schoolLocationDigest = hashBytes(new TextEncoder().encode(JSON.stringify(schoolDirectory)));
-const versionSeed = JSON.stringify({ coverage, hashes: sources.map((source) => source.sha256).filter(Boolean), parserVersion, schoolLocationDigest });
+const versionSeed = JSON.stringify({ coverage, hashes: sources.map((source) => source.sha256).filter(Boolean), parserVersion, schoolLocationDigest, quotaPlanEvidence, planEvidence, admissions, reviewedQuotaDigest, reviewedAnnualDigest });
 const version = `${fetchedAt.slice(0, 10).replaceAll('-', '')}-${hashBytes(new TextEncoder().encode(versionSeed)).slice(0, 8)}`;
 const manifest = {
   schemaVersion: '1.0.0',
@@ -187,13 +235,28 @@ const manifest = {
   coverage,
   counts: { schools: schools.length, schoolLocations: schoolDirectory.length, sourceSchools: sourceSchools.length, admissions: admissions.length, allocations: allocations.length, scoreBands: bands.length, sources: sources.length },
   limitations: [
-    '2021年第三、第四批及2022年第三批官方页面以图片发布，当前自动数据包仅保留其来源，未来预测对这些统招记录按缺失处理。',
+    archiveNote,
     '官方录取分数表未统一提供每校实际录取人数；相关字段保持为空，不以招生计划推定。',
-    '学校住宿、学费及高考表现缺少统一可比口径，未进入机会模型。'
+    '2026年计划与总宿位来自报考指南，不是实际录取人数或个人宿位承诺。部分费用为学期价格折算，其他费用另核。高考表现不参与预测。'
   ]
 };
+manifest.quotaHistorySha256=reviewedQuotaDigest;
+manifest.annualPlanSha256=reviewedAnnualDigest;
+manifest.limitations.push('2023年衡美第四批有录取线但原指南未列分项；2025年博萃德有计划但未见同名录取线。2025第三批随迁计划数字合计与表尾相差1，另含非定额条目，不使用该列。');
+for(const [guide,control] of annualPairs){
+  manifest.counts['planGuide'+guide.year]=guide.records.length;
+  manifest.counts['quotaControls'+control.year]=control.records.length;
+}
+for(const {outcome} of quotaPairs)updateYearCounts(manifest,outcome);
+manifest.counts.planGuide2026=planEvidence.records.length;
+manifest.counts.quotaSeats2026=outcomesEvidence.counts.seats;
+manifest.counts.quotaJuniors2026=quotaPlanEvidence.schools.length;
+manifest.quotaReviewSha256=hashBytes(JSON.stringify(quotaPlanEvidence));
 if(outcomesEvidence){manifest.counts.allocationOutcomes2026=outcomesEvidence.records.length;manifest.evidenceSummary='evidence-summary.json';manifest.counts.quotaControls2026=109;}
 
+manifest.controlLineSha256=verifyLineSources(lines,sources);
+const reviewedEvidence=await evidenceFile('evidence-summary');
+updateEvidence(reviewedEvidence,sources,manifest.controlLineSha256);
 const previousManifest = await fs.readFile(path.join(outputDir, 'manifest.json'), 'utf8')
   .then((value) => JSON.parse(value))
   .catch(() => null);
@@ -229,7 +292,12 @@ await Promise.all([
   writeJson('score-bands.json', bands),
   writeJson('control-lines.json', lines),
   writeJson('sources.json', sources),
+  writeJson('evidence-summary.json',reviewedEvidence),
+  writeJson('allocation-outcomes-2026.json',outcomesEvidence),
+  writeJson('quota-controls-2026.json',profileControls),
   ...Object.keys(SOURCE_PAGES).map((year) => writeJson(`allocations-${year}.json`, allocations.filter((row) => row.year === Number(year))))
 ]);
 
+const {feederIndex}=await import('./feeder-index.mjs');
+await feederIndex(outputDir,true);
 process.stdout.write(`Generated ${version}: ${JSON.stringify(manifest.counts)}\n`);

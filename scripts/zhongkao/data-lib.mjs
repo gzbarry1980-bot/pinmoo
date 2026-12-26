@@ -283,6 +283,10 @@ export function gradientIndex(score, line) {
     if (score >= line.gradients[index]) return index + 1;
   }
   if (score >= line.publicMinimum) return line.gradients.length + 1;
+  if (line.privateMinimum < line.publicMinimum) {
+    return line.gradients.length + 1 + Math.ceil((line.publicMinimum - Math.max(score,line.privateMinimum)) / 40)
+      + Number(score < line.privateMinimum);
+  }
   return line.gradients.length + 2;
 }
 
@@ -295,6 +299,7 @@ export function assertDataset({ admissions, allocations, bands, schools, lines }
     if (row.cutoffScore < 300 || row.cutoffScore > 810) failures.push(`录取分数越界：${row.schoolName}`);
   }
   for (const year of Object.keys(lines)) {
+    for(const batch of [3,4]) if(!admissions.some(row=>row.year===Number(year)&&row.batch===batch)) failures.push(year+'年第'+batch+'批录取表缺失');
     const gradients = lines[year].gradients;
     if (gradients.some((value, index) => index > 0 && gradients[index - 1] - value !== 40)) failures.push(`${year}梯度间隔异常`);
   }

@@ -1,3 +1,4 @@
+import {matchesSchool} from './school-service.js';
 // Presentation layer only. Existing controls, data, rule engine and access checks remain authoritative.
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icon=(name,extra='')=>`<img class="campus-icon ${extra}" src="/assets/icons/${name}.svg" width="24" height="24" alt="" aria-hidden="true">`;
@@ -63,10 +64,10 @@ function openPicker(select,trigger){
 }
 function renderPicker(){
  if(!activeSelect)return;
- const term=picker.querySelector('input').value.trim().toLocaleLowerCase(),selected=new Set([...document.querySelectorAll('.school-select')].filter(s=>s!==activeSelect).map(s=>s.value).filter(Boolean));
- const options=[...activeSelect.options].filter(o=>o.value&&o.textContent.toLocaleLowerCase().includes(term));
+ const term=picker.querySelector('input').value.trim().toLocaleLowerCase(),selected=new Set([...document.querySelectorAll('.school-select')].filter(s=>s!==activeSelect && s.dataset.batch===activeSelect.dataset.batch).map(s=>s.value).filter(Boolean));
+ const options=[...activeSelect.options].filter(o=>o.value && (matchesSchool({id:o.value,name:o.dataset.name||o.textContent.split(' · ')[0]},term) || /^\d{3}分?$/.test(term)&&o.textContent.includes(term)));
  setText(picker.querySelector('#campusPickerCount'),`${options.length}所学校可查看${options.length>80?' · 先显示80所，请输入关键字缩小范围':''}`);
- picker.querySelector('#campusPickerOptions').innerHTML=options.slice(0,80).map(o=>`<button type="button" data-picker-school="${esc(o.value)}" ${o.disabled||selected.has(o.value)?'disabled':''} ${o.value===activeSelect.value?'aria-current="true"':''}><span><strong>${esc(o.dataset.name||o.textContent.split(' · ')[0])}</strong><small>${esc(selected.has(o.value)?'已在其他志愿中':o.textContent.split(' · ').slice(1).join(' · ')||'参考资料待核对')}</small></span><span>${o.value===activeSelect.value?'当前选择':selected.has(o.value)?'已选':'选择'}</span></button>`).join('')||'<p class="empty-state">没有匹配的学校，请更换关键字。</p>';
+ picker.querySelector('#campusPickerOptions').innerHTML=options.slice(0,80).map(o=>`<button type="button" data-picker-school="${esc(o.value)}" ${o.disabled||selected.has(o.value)?'disabled':''} ${o.value===activeSelect.value?'aria-current="true"':''}><span><strong>${esc(o.dataset.name||o.textContent.split(' · ')[0])}</strong><small>${esc(selected.has(o.value)?'已在本批其他志愿中':o.textContent.split(' · ').slice(1).join(' · ')||'参考资料待核对')}</small></span><span>${o.value===activeSelect.value?'当前选择':selected.has(o.value)?'已选':'选择'}</span></button>`).join('')||'<p class="empty-state">没有匹配的学校，请更换关键字。</p>';
 }
 
 function enhancePlan(){
@@ -119,8 +120,8 @@ function enhanceResult(){
  const note=document.querySelector('.compact-result-note');setText(note,'评价填法，不是录取概率 · 仅供参考');
  const summary=document.querySelector('#decisionSummary>span.note');if(summary&&window.ZhongkaoAccess?.isEntitled())setText(summary,summary.textContent.replace('简版分析','方案评估'));
  for(const row of document.querySelectorAll('#outcomeList .outcome-row')){
-  const value=Number(row.querySelector('b')?.textContent.replace('%',''));if(!row.querySelector('b')?.textContent.includes('%')||!Number.isFinite(value))continue;
-  let bar=row.querySelector('progress');if(!bar){bar=document.createElement('progress');bar.className='campus-outcome-progress';bar.max=100;row.append(bar);}bar.value=value;bar.setAttribute('aria-label',`该去向占本次模拟情景${value}%`);
+  const value=Number(row.dataset.count), trials=Number(row.dataset.trials);if(!Number.isFinite(value)||!Number.isFinite(trials)||trials<=0)continue;
+  let bar=row.querySelector('progress');if(!bar){bar=document.createElement('progress');bar.className='campus-outcome-progress';row.append(bar);}bar.max=trials;bar.value=value;bar.setAttribute('aria-hidden','true');
  }
 }
 

@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import {fetchBytes,htmlRows,normalizeSchoolName,idFromName} from './data-lib.mjs';
 const root='guangzhou-zhongkao/data';
+if(JSON.parse(await fs.readFile(root+'/manifest.json','utf8')).quotaHistorySha256)throw new Error('已有六年核验版，旧脚本不会单独覆盖 2026 控制线。请按年度重新核对原件。');
 const url='https://gzzk.gz.gov.cn/zwgk/zkyw/content/post_10809554.html';
 const sourceId='official-2026-quota-minimum-controls';
 const result=await fetchBytes(url),html=new TextDecoder().decode(result.bytes);

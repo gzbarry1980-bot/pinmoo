@@ -12,6 +12,7 @@
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="../styles.css?v=20261005-qr-small" />
     <link rel="stylesheet" href="../typography.css?v=20261012" />
+    <link rel="stylesheet" href="../wish.css?v=20261226" />
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -71,6 +72,11 @@
         </div>
         <form id="profileForm">
           <p class="note">正常发挥估分是你最可能考到的分数；下限按发挥不理想估计，上限按发挥较好估计。不需要姓名或准考证号。</p>
+          <div class="replay-notice" id="replayNotice" hidden>
+            <strong id="replayLabel">历史复盘</strong>
+            <span>按当年的成绩和志愿顺序逐个核对。目标分、心仪校排序用于未来预测。</span>
+            <button type="button" class="ghost-button" id="resumeForecast">切回未来预测</button>
+          </div>
           <div class="profile-grid profile-essentials">
           <label>分析模式
             <select name="mode" id="mode">
@@ -82,21 +88,21 @@
             <select name="targetYear" id="targetYear"></select>
           </label>
           <label>中心分值
-            <input name="score" id="score" type="number" min="0" max="810" value="710" required />
+            <input name="score" id="score" type="number" min="0" max="810" placeholder="默认取中间值" />
           </label>
           <label class="forecast-only">估分下限
-            <input name="scoreLow" id="scoreLow" type="number" min="0" max="810" value="700" />
+            <input name="scoreLow" id="scoreLow" type="number" min="0" max="810" placeholder="例如 680" />
           </label>
           <label class="forecast-only">估分上限
-            <input name="scoreHigh" id="scoreHigh" type="number" min="0" max="810" value="720" />
+            <input name="scoreHigh" id="scoreHigh" type="number" min="0" max="810" placeholder="例如 700" />
           </label>
           <label class="replay-only" hidden>同分序号（选填）
             <input name="tieRank" id="tieRank" type="number" min="1" placeholder="例如 120" />
           </label>
           <label>考生类别
             <select name="candidateType" id="candidateType">
-              <option value="户籍生">户籍生</option>
-              <option value="随迁子女">符合公办高中条件的随迁子女</option>
+              <option value="户籍生">户籍生（含政策性照顾）</option>
+              <option value="随迁子女">符合公办高中条件的随迁子女</option><option value="仅民办">非本市户籍 · 仅能报民办普高</option>
             </select>
           </label>
           <label>升学区域
@@ -118,26 +124,29 @@
             <em class="simulation-mode-state"></em>
           </label>
           </div>
+          <p class="note" id="admissionScopeHelp" hidden></p>
           <div class="profile-confirmations">
             <label class="checkbox-field"><input name="notAdmittedFirstBatch" id="notAdmittedFirstBatch" type="checkbox" checked /><span><strong>未被第一批录取</strong><small>第一批录取后不会再参加后续批次投档</small></span></label>
             <label class="checkbox-field"><input name="quotaEligible" id="quotaEligible" type="checkbox" /><span><strong>我确认参加第二批名额分配</strong><small>勾选后再补充所在初中；不确定时可先完成第三、第四批</small></span></label>
           </div>
           <div id="quotaDetails" class="quota-details" hidden>
-            <div><span class="step-label">第二批名额分配</span><strong>请选择考生所在初中</strong><small>系统只会加载该初中对应的名额分配学校；取消勾选会同步清空第二批志愿。</small></div>
+            <div><span class="step-label">第二批名额分配</span><strong>请选择考生所在初中</strong><small>系统只会加载该初中对应的名额分配学校；取消勾选会同步清空第二批志愿。</small><small id="sourceQuotaHint" aria-live="polite"></small></div>
             <label>所在初中<select name="sourceSchoolId" id="sourceSchoolId"><option value="">请选择所在初中</option></select></label>
           </div>
           <details id="advancedProfile" class="advanced-profile">
             <summary><span><strong>补充资格与偏好</strong><small>学籍、参考等级、住宿、学费及排除学校</small></span><b>按需填写</b></summary>
             <div class="profile-grid advanced-profile-grid">
               <label>学籍所在区<select name="schoolDistrict" id="schoolDistrict"></select></label>
-              <label>参考科目等级<select name="referenceGrade" id="referenceGrade"><option value="C">4C及以上</option><option value="D">4D及以上</option><option value="unknown" selected>暂不确定</option></select></label>
-              <label>学校性质偏好<select name="ownershipPreference" id="ownershipPreference"><option value="不限">不限</option><option value="公办">优先公办</option><option value="民办">可接受民办</option></select></label>
+              <label>参考科目等级<select name="referenceGrade" id="referenceGrade"><option value="C">四科均为 C 或以上</option><option value="D">最低一门为 D</option><option value="E">有一门或以上为 E</option><option value="unknown" selected>暂不确定</option></select></label>
+              <label>学校性质偏好<select name="ownershipPreference" id="ownershipPreference"><option value="公办">只推荐公办</option><option value="不限">公办、民办均可</option><option value="民办">可接受民办</option></select></label>
               <label>住宿偏好<select name="boardingPreference" id="boardingPreference"><option value="不限">不限</option><option value="需要住宿">需要住宿</option><option value="不住宿">不需要住宿</option></select></label>
               <label>年学费上限（元）<input name="maxAnnualFee" id="maxAnnualFee" type="number" min="0" step="100" placeholder="不填表示不限" /></label>
               <label>偏好区域（逗号分隔）<input name="preferredDistricts" id="preferredDistricts" type="text" placeholder="例如：天河区、越秀区" /></label>
               <label>排除学校（逗号分隔）<input name="excludedSchools" id="excludedSchools" type="text" placeholder="输入不接受的学校名称" /></label>
-              <label class="checkbox-field"><input name="crossDistrict" id="crossDistrict" type="checkbox" /><span>按跨区升学口径核查</span></label>
+              <label class="checkbox-field"><input name="crossDistrict" id="crossDistrict" type="checkbox" /><span>已办理跨区，按户籍区升学</span></label>
             </div>
+            <p class="note" id="districtRule" aria-live="polite"></p>
+            <details class="workflow-disclosure"><summary>4C 是什么？怎么核对等级？</summary><p>4C 是地理、生物学、信息科技、艺术四科都达到 C 或以上，不是平均等级。按 2027—2029 年规定，自主招生与名额分配中，示范性普高要求四科均达 C，非示范性普高要求均达 D。第三、四批普通统招不套用这项条件。</p><a href="https://gzzk.gz.gov.cn/gkmlpt/content/11/11127/post_11127285.html" target="_blank" rel="noreferrer">查看招考办参考科目说明</a></details>
           </details>
         </form>
         <div id="policyBanner" class="policy-banner">已收录2027—2029改革政策；年度招生细则与计划待核对。录取数据截至2026年。</div>
@@ -175,7 +184,7 @@
         <p class="table-note">当前列表用于按考生口径选校。想查看全部学校、收藏或对比，可进入<a href="/schools/">独立学校库</a>。“录取门槛”不代表学校教学质量排名。</p>
       </section>
 
-      <section class="panel" id="volunteerForm" data-gate="volunteer">
+      <section class="panel" id="volunteerForm">
         <div class="panel-heading">
           <div class="panel-heading-title">
             <span class="icon-badge icon-badge--brand" aria-hidden="true">
@@ -188,12 +197,28 @@
             <div class="legend"><span class="reach">冲刺</span><span class="match">匹配</span><span class="safe">保底</span></div>
           </div>
         </div>
+        <section id="wishEditor" class="wish-panel" hidden aria-labelledby="wishEditorHeading" data-gate="volunteer">
+          <div class="wish-flex">
+            <label for="wishChoice" id="wishEditorHeading">孩子最想去哪所学校？</label>
+            <select id="wishChoice" aria-describedby="wishHint"></select>
+          </div>
+          <div class="wish-flex">
+            <p id="wishHint" role="status"></p>
+            <button class="button-secondary" id="wishFirst" type="button" hidden>移到本批第一</button>
+          </div>
+          <details id="familyPanel" class="family-panel" hidden>
+            <summary id="familySummary">还有哪些学校孩子愿意去？（选填）</summary>
+            <p>勾选愿意去的，没想好就留空。明确不想去，可从当前方案移出，不再推荐这个校区或项目。</p>
+            <div id="familyOptions" class="family-options" role="group" aria-labelledby="familySummary"></div>
+          </details>
+        </section>
+        <details class="family-panel" id="declinedPanel" hidden data-gate="volunteer"><summary></summary><p>仅限这份方案。恢复推荐不会自动填入，想还原刚才的顺序可点“撤销上次调整”。</p><div id="declinedList" class="family-options"></div></details>
         <aside class="plan-coach" aria-live="polite">
           <div class="coach-summary"><span>填写进度</span><strong id="coachProgress">准备填写志愿</strong><small id="coachHint">建议先完成考生信息，再从第三批学校开始筛选。</small></div>
           <div id="coachChecklist" class="coach-checklist"></div>
           <button id="coachAnalyze" class="primary-button" type="button">确认志愿，查看评估</button>
         </aside>
-        <div id="batchForms" class="batch-forms"></div>
+        <div id="batchForms" class="batch-forms" data-gate="volunteer"></div>
         <div class="form-actions">
           <button id="clearPlan" class="danger-button" type="button">清空志愿</button>
           <button id="analyzePlan" class="primary-button" type="button">确认志愿，查看评估</button>
@@ -201,6 +226,7 @@
       </section>
 
       <section class="panel analysis-panel" id="analysis" hidden>
+        <section class="wish-panel" id="wishReport" aria-label="心愿校分析" hidden data-gate="chance"></section>
         <div class="panel-heading">
           <div class="panel-heading-title">
             <span class="icon-badge icon-badge--brand" aria-hidden="true">
@@ -229,7 +255,7 @@
         </div>
         <div class="analysis-grid" data-gate="chance">
           <section><h3>每个志愿的机会</h3><p class="note">看这所学校与分数、报考条件是否匹配。“历史依据”说明数据是否充分，不是录取机会。保底也不代表保证录取。</p><div id="chanceList" class="chance-list"></div></section>
-          <section><h3>最终可能去哪些学校</h3><p class="section-hint">这里按整份志愿的先后顺序计算；后排学校机会低，可能是前面已经录取。点击校名可看学校档案。</p><div id="outcomeList" class="outcome-list"></div></section>
+          <section><h3>按现在的顺序，可能去哪所学校？</h3><p class="section-hint">每次模拟只记第一个录到的学校。占比高低受前面志愿影响，不是实际录取概率。点校名看学校。</p><div id="outcomeList" class="outcome-list"></div><p class="note" id="supplementEntry" hidden>先补足愿意就读的学校。补录不能当保底。<a href="/schools/supplement/" target="_blank" rel="noreferrer">查往年补录 ↗</a></p></section>
         </div>
         <section class="advice-section" data-gate="advice"><h3>可执行调整建议</h3><ol id="adviceList"></ol></section>
         <details class="method-details"><summary>模型口径与数据局限</summary><div id="methodText"></div></details>

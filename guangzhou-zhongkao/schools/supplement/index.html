@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN" data-app-home="/">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>往年普高补录查询｜广州中考志愿模拟助手</title>
+  <link rel="icon" href="/favicon.svg"><link rel="canonical" href="https://zhongkao.pinmooconsulting.com/schools/supplement/">
+  <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/experience.css">
+  <link rel="stylesheet" href="./history.css">
+</head>
+<body data-experience-page="supplement">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<main id="main" class="experience-shell supply-page">
+  <header class="page-hero">
+    <a class="compact-link" href="/schools/">← 查学校</a>
+    <h1>往年普高补录</h1>
+    <p>补录只看当年剩余名额。已被录取不能放弃后再参加补录，请先填好正常志愿。</p>
+  </header>
+  <form id="supplementFilters" class="supply-filters" role="search">
+    <label>校名或项目<input name="q" type="search" placeholder="例如 16中、培正、港澳子弟班" maxlength="80"></label>
+    <label>补录年份<select name="year"><option value="">全部年份</option><option value="2026">2026 年</option><option value="2025">2025 年</option><option value="2024">2024 年</option><option value="2023">2023 年</option><option value="2022">2022 年</option><option value="2021">2021 年</option></select></label>
+    <label>计划性质<select name="kind"><option value="">全部性质</option><option>公办</option><option>民办</option><option>中外合作</option></select></label>
+    <label>对照分数（选填）<input name="score" type="number" min="0" max="810" step="1" inputmode="numeric" placeholder="0—810" aria-describedby="compareRule"></label>
+    <button type="reset" class="button-secondary">清空条件</button>
+  </form>
+  <p id="compareRule">输入分数后，只筛出达到当年补录控制线的项目。达到控制线不代表录取，仍要核对资格、志愿顺序和费用。</p>
+  <details class="method-details"><summary>怎么看这三组数字？谁能报？</summary>
+    <p>计划是当年可补的名额，不等于实际录取人数。控制线是报考门槛；实际最低分是录取结束后的结果。“未补录到考生”不是零分。</p>
+    <p>例如 2026 年，公办面向全市符合条件的考生，户籍生与符合公办报考条件的随迁子女不分开投档。港澳子弟班、艺术、外语及中外合作等项目另有条件。请查当年通知。</p>
+    <p>含综合高中，不含中本贯通或中职专业。不同年份范围可能变化。仅作历史查询，不计入正常志愿评分或录取机会。</p>
+    <a href="https://gzzk.gz.gov.cn/zkzz/zkxx/zkzx/content/post_10915078.html" rel="noreferrer" target="_blank">2026 年官方补录问答 ↗</a>
+  </details>
+  <p id="supplementStatus" role="status" aria-live="polite">正在读取历史记录…</p>
+  <div id="supplementRows" class="supply-list"></div>
+  <button id="supplementMore" type="button" class="button-secondary" hidden>显示更多</button>
+  <section class="disclaimer"><strong>免责声明</strong><p id="disclaimer"></p></section>
+</main>
+<script src="/navigation.js?v=20261025-campus-r1"></script><script type="module" src="./lookup.js"></script>
+</body></html>

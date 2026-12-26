@@ -1,0 +1,41 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {controlFromNotice,verifyLineSources} from './line-evidence.mjs';
+import {assertEarlierPlans} from './earlier-projects.mjs';
+import {archiveCatalog,historyMatches,historyCard} from '../../guangzhou-zhongkao/special/plan-history.js';
+const read=name=>JSON.parse(fs.readFileSync(new URL('../../guangzhou-zhongkao/data/'+name+'.json',import.meta.url)));
+const data=read('first-batch-2026'),earlier=read('talent-plan-history'),lines=read('control-lines'),sources=read('sources');
+const catalog=archiveCatalog(data,earlier);
+test('六年历史：指南按校逐项验和，2024起与公开同项成绩核对，早年不添合成分',()=>{
+  assertEarlierPlans(earlier,sources,lines,data);
+  assert.equal(catalog.length,2488);
+  assert.equal(catalog.filter(r=>!!r.result).length,1102);
+  assert.equal(catalog.filter(r=>r.year<2024&&r.result).length,0);
+  assert.equal(historyMatches(catalog,'2025','','足球').filter(r=>r.name.includes('全国青少年')&&!r.result).length,2);
+  const change=structuredClone(earlier);change.records[0].plan++;
+  assert.throws(()=>assertEarlierPlans(change,sources,lines,data));
+});
+test('培正普通足球与试点区分；早期不假定男女；十六中不混入其他学校',()=>{
+  assert.equal(historyMatches(catalog,'2023','培正','女子足球').length,0);
+  const [r]=historyMatches(catalog,2023,'培正','足球');
+  assert.deepEqual([r.name,r.plan,r.control],['足球',24,545]);
+  assert.match(historyCard(r,earlier.sources[2023]),/当年不采用现行合成分/);
+  const football=historyMatches(catalog,'2026','培正','女子足球');
+  assert.equal(football.length,1);
+  assert.equal(historyMatches(catalog,2026,'培正','足球').length,2);
+  const [male]=historyMatches(catalog,2026,'培正','男子足球');
+  assert.deepEqual([male.plan,male.reserveLimit],[18,7]);
+  assert.equal(historyMatches(catalog,2025,'培正','女子足球')[0].plan,12);
+  assert.ok(football.some(r=>r.plan===22&&r.control==null&&r.result.professionalTestScore===89));
+  const rows=historyMatches(catalog,'','16中','');
+  assert.ok(rows.length>0&&rows.every(r=>r.schoolName.startsWith('广州市第十六中学')));
+});
+test('同一控制线来源必须指向同年原件。漏年度、最低分改动都不能发布',()=>{
+  assert.equal(verifyLineSources(lines,sources),read('manifest').controlLineSha256);
+  assert.throws(()=>verifyLineSources(lines,sources.filter(s=>s.id!==lines[2022].sourceId)));
+  const sample='2026年公办普通高中录取最低控制线为492分；民办普通高中录取最低控制线为412分。712分作为普通高中第一梯度投档控制线；第二梯度投档控制线672分、第三梯度投档控制线632分、第四梯度投档控制线592分、第五梯度投档控制线552分、第六梯度投档控制线512分。';
+  assert.equal(controlFromNotice(2026,sample).gradients.length,6);
+  assert.throws(()=>controlFromNotice(2026,sample.replace('412','492')));
+  assert.throws(()=>controlFromNotice(2026,sample.replace('632','642')));
+});

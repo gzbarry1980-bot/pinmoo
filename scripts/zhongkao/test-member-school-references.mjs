@@ -42,5 +42,16 @@ test('raw membership articles, screenshots and OCR outputs are absent from publi
  assert.ok(!fs.existsSync(new URL('../../dist/zhongkao/research',import.meta.url)));
  assert.ok(fs.existsSync(new URL('../../dist/zhongkao/data/school-references.json',import.meta.url)));
  assert.ok(!JSON.stringify(references).includes('"text":'));
- for(const r of references.records){const official=schools.find(s=>s.id===r.schoolId);assert.equal(official.boarding,null);assert.equal(official.annualFee,null);}
+ const guide=read('plan-guide-2026.json');
+ const source=read('sources.json').find(s=>s.id==='official-2026-school-directory-pdf');
+ assert.equal(guide.sha256,source.sha256);
+ for(const r of references.records){
+  const official=schools.find(s=>s.id===r.schoolId);
+  const item=guide.records.find(g=>g.schoolId===r.schoolId);
+  assert.equal(official.boarding,item ? item.beds>0 : null);
+  assert.equal(official.annualFee,item?.annualFee??null);
+  if(item)assert.equal(official.planGuide.sourceId,source.id);
+  if(official.annualFee!=null)assert.equal(official.annualFeeSourceId,source.id);
+  assert.ok(!official.sourceIds.includes(r.sourceId));
+ }
 });

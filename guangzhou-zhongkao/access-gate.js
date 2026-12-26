@@ -283,7 +283,7 @@
     if (typeof document === 'undefined' || !document.querySelectorAll) return;
     const entitled = isEntitled();
     document.querySelectorAll('[data-gate]').forEach((node) => {
-      const existing = node.querySelector('.gate-veil');
+      const existing = node.querySelector(':scope > .gate-veil');
       if (entitled) {
         if (existing) existing.remove();
         node.classList.remove('gated');

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "20261025-1433155e",
-  "generatedAt": "2026-10-25T06:21:47.189Z",
+  "version": "20261226-758d9a3c",
+  "generatedAt": "2026-12-26T05:49:19.617Z",
   "latestPolicyYear": 2026,
   "latestAnnualRulesYear": 2026,
   "latestPublishedFrameworkYear": 2027,
@@ -20,13 +20,13 @@
   "coverage": {
     "2021": {
       "batch2": 3440,
-      "batch3": 0,
-      "batch4": 0,
+      "batch3": 225,
+      "batch4": 71,
       "scoreBands": 36
     },
     "2022": {
       "batch2": 4105,
-      "batch3": 0,
+      "batch3": 241,
       "batch4": 69,
       "scoreBands": 36
     },
@@ -43,7 +43,7 @@
       "scoreBands": 36
     },
     "2025": {
-      "batch2": 4486,
+      "batch2": 5496,
       "batch3": 328,
       "batch4": 113,
       "scoreBands": 36
@@ -56,20 +56,54 @@
     }
   },
   "counts": {
-    "schools": 311,
+    "schools": 331,
     "schoolLocations": 257,
-    "sourceSchools": 692,
-    "admissions": 1728,
-    "allocations": 28410,
+    "sourceSchools": 726,
+    "admissions": 2265,
+    "allocations": 29420,
     "scoreBands": 216,
-    "sources": 28,
+    "sources": 44,
     "allocationOutcomes2026": 7280,
-    "quotaControls2026": 109
+    "quotaControls2026": 109,
+    "planGuide2026": 257,
+    "quotaSeats2026": 31858,
+    "quotaJuniors2026": 503,
+    "allocationOutcomes2021": 4467,
+    "quotaSeats2021": 21845,
+    "quotaJuniors2021": 489,
+    "allocationOutcomes2022": 4940,
+    "quotaSeats2022": 23513,
+    "quotaJuniors2022": 487,
+    "allocationOutcomes2023": 5153,
+    "quotaSeats2023": 24215,
+    "quotaJuniors2023": 491,
+    "allocationOutcomes2024": 5866,
+    "quotaSeats2024": 26031,
+    "quotaJuniors2024": 497,
+    "allocationOutcomes2025": 6379,
+    "quotaSeats2025": 27794,
+    "quotaJuniors2025": 500,
+    "quotaControls2021": 81,
+    "planGuide2021": 132,
+    "quotaControls2022": 85,
+    "planGuide2022": 139,
+    "quotaControls2023": 87,
+    "planGuide2023": 164,
+    "quotaControls2024": 93,
+    "planGuide2024": 199,
+    "quotaControls2025": 100,
+    "planGuide2025": 230
   },
   "limitations": [
-    "2021年第三、第四批及2022年第三批官方页面以图片发布，当前自动数据包仅保留其来源，未来预测对这些统招记录按缺失处理。",
+    "2021年第三、第四批及2022年第三批按招考办公布的原图逐行核对。校区、招生项目和历史校名分别保留，缺项不按零分处理。",
     "官方录取分数表未统一提供每校实际录取人数；相关字段保持为空，不以招生计划推定。",
-    "学校住宿、学费及高考表现缺少统一可比口径，未进入机会模型。"
+    "2026年计划与总宿位来自报考指南，不是实际录取人数或个人宿位承诺。部分费用为学期价格折算，其他费用另核。高考表现不参与预测。",
+    "2023年衡美第四批有录取线但原指南未列分项；2025年博萃德有计划但未见同名录取线。2025第三批随迁计划数字合计与表尾相差1，另含非定额条目，不使用该列。"
   ],
-  "evidenceSummary": "evidence-summary.json"
+  "evidenceSummary": "evidence-summary.json",
+  "admissionReviewSha256": "6845cfe42295b5ed2cdb4965ebcdaa9f0e03cb6ca0230c0e18e919552f47ed9d",
+  "quotaReviewSha256": "bec31b6a2e1c065815b0a1d01e953d0870a3ca662b1ed96042e8cb449abdad8e",
+  "quotaHistorySha256": "e8da1920816c122ab2093689d5bc5dc89235565bff9ea78f1e2e48920e48ec05",
+  "annualPlanSha256": "ebf2fdc457c55d21e1018dbca6cd6ba56fb5a7408597a96a1fca162f8e381119",
+  "controlLineSha256": "78a13598467d4a14f2bbd7929d8cbfb88a39b526ad8204eb3999f2fcf8aa8272"
 }

@@ -1,3 +1,30 @@
+.sport-block { padding: .875rem; color:#183653; background:#f3f7fa; border-radius:10px; min-width:0; line-height:1.6; }
+.sport-block summary {cursor:pointer; color:#155283; font-weight:650; }
+.sport-block :is(p,small) {display:block; margin:.4rem 0; color:#465e76;}
+.sport-row { padding:.65rem 0; border-top:1px solid #d5dfeb; font-variant-numeric:tabular-nums; }
+.sport-row > div:first-child, .sport-block .sport-links { display:flex; gap:.375rem .75rem; flex-wrap:wrap; justify-content:space-between; }
+.sport-links a { color:#20599c; text-underline-offset:3px; }
+.sport-row dl { margin:.5rem 0 0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); text-align:center; background:white; border-radius:8px; padding:.45rem .125rem; }
+.sport-row dt { color:#466077; }
+.sport-row dd { margin:0; font-weight:650; }
+.sport-block .sport-row dl>div { min-width:0; padding:0; overflow-wrap:anywhere; }
+.sport-block .sport-row dl>div:first-child { color:#006c58; }
+.aut-records {
+  margin-block: 1rem;
+  padding: 1rem;
+  border: 1px solid #d9e4ef;
+  border-radius: 12px;
+  background: #f6f9fc;
+  line-height: 1.65;
+  color: #173652;
+  font-variant-numeric: tabular-nums;
+}
+.aut-records :is(p,small) { display: block; margin: .4rem 0; color: #465e76; }
+.aut-records .aut-year { display:flex; gap:.25rem 1.125rem; flex-wrap:wrap; align-items:baseline; padding-block:.55rem; border-top:1px solid #dbe3ed; }
+.aut-records .aut-year a { text-decoration:underline; text-underline-offset:3px; color:#20599c; }
+.aut-records .aut-year small, .aut-records details .aut-year span { flex-basis:100%; }
+.aut-records summary { cursor:pointer; padding:.65rem 0; color:#155283; font-weight:650; }
+@media(max-width:540px){.aut-records .aut-year a { flex-basis:100%; }}
 :root {
   color-scheme: light;
   /* 既有 token（保留以兼容现有引用） */
@@ -275,6 +302,11 @@ label.field, .field > label { color: var(--c-ink-2); font-size: var(--fs-sm); fo
 .direction-notice { margin-top: 14px; padding: 13px 15px; display: flex; gap: 10px; color: #6c5225; background: var(--amber-soft); border-radius: 11px; font-size: 12px; line-height: 1.55; }
 .direction-notice strong { flex: 0 0 auto; color: #71490d; }
 .target-school-field { grid-column: span 2; }
+.target-matches:not([hidden]) { grid-column: 1 / -1; display:grid; gap:8px; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); }
+.target-matches p { grid-column: 1 / -1; color:var(--muted); margin:0; }
+.target-matches button { display:grid; gap:2px; padding:10px 12px; color:var(--navy); border:1px solid var(--line); background:white; border-radius:10px; text-align:left; }
+.target-matches button:is(:focus-visible,:hover) { border-color:var(--blue); background:#f3f7fd; }
+.target-matches small { color:var(--muted); }
 .target-detail-grid { margin-top: 16px; display: grid; grid-template-columns: .9fr 1.1fr; gap: 14px; }
 .target-card { overflow: hidden; border: 1px solid var(--line); border-radius: 13px; background: white; }
 .target-card-head { padding: 13px 15px; background: #f3f7fd; border-bottom: 1px solid var(--line); }
@@ -286,6 +318,16 @@ label.field, .field > label { color: var(--c-ink-2); font-size: var(--fs-sm); fo
 .target-history-row span { color: var(--muted); }
 .target-history-row strong { color: var(--navy); }
 .target-history-row b { color: var(--blue); }
+.order-summary { margin: 0; padding: 14px 15px 4px; font-weight: 600; line-height: 1.7; }
+.order-evidence { padding: 0 15px 10px; }
+.order-evidence summary { padding-block: 12px; cursor: pointer; color: var(--blue); text-decoration: underline; text-underline-offset: 4px; }
+.order-evidence ul { list-style:none; margin:0; padding:0; }
+.order-evidence li { padding:12px 0; border-top:1px solid var(--line); }
+.order-evidence small { display:block; color:var(--muted); line-height:1.55; }
+.order-grid { display:grid; align-items:center; gap:3px; grid-template-columns:.7fr .85fr 1fr 1fr; margin-bottom:6px; }
+.order-grid > :nth-child(n + 3) { text-align:center; }
+.order-grid .order-pass { color:#076146; }
+.order-grid .order-fail { color:#99380c; }
 .target-advice { margin: 0; padding: 8px 18px 12px 38px; }
 .target-advice li { padding: 8px 4px; color: #425068; line-height: 1.6; border-bottom: 1px solid #edf0f4; }
 .target-advice li:last-child { border-bottom: 0; }

@@ -3,6 +3,7 @@ import {createHash} from 'node:crypto';
 import {assertDataset,gradientIndex} from './data-lib.mjs';
 const dir='guangzhou-zhongkao/data', research='guangzhou-zhongkao/research/wecom-source-20261005';
 const read=async path=>JSON.parse(await fs.readFile(path,'utf8'));
+if((await read(dir+'/manifest.json')).quotaHistorySha256)throw new Error('已核对六年完整名额表，不能用旧版单年资料覆盖。请运行统一更新和构建核验。');
 const write=async(path,value)=>fs.writeFile(path,JSON.stringify(value,null,2)+'\n');
 const report=await read(`${research}/official/comparison.json`);
 if(report.admissions.changed.length||report.admissions.removed.length||report.allocationOutcomes.comparison.changed.length||report.allocationOutcomes.comparison.removed.length||report.allocationOutcomes.parseWarnings.length)throw new Error('Unresolved official-source differences; merge refused');

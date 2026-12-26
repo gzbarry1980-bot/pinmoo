@@ -21,21 +21,59 @@
     "id": "official-2021-batch-3",
     "year": 2021,
     "kind": "batch-3",
-    "title": "2021年batch-3",
+    "title": "2021年广州中考第3批录取分数",
     "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_7411656.html",
     "fetchedAt": "2026-07-22T03:42:52.407Z",
     "sha256": "dd2b05d5b471b0d304e9bbd8cd4d5cfc0949f5a18ed434237edb551b8fcca14a",
-    "parserVersion": "1.1.1"
+    "parserVersion": "reviewed-image-1.0",
+    "transcriptionSha256": "ccfd86fbb7790e4c1d88f2190a453dad0c39597152a432e10a43e10ad8c37183",
+    "assets": [
+      {
+        "table": 0,
+        "url": "https://gzzk.gz.gov.cn/img/0/449/449513/7411656.png",
+        "sha256": "b1c29ba1c27afa8a448a8e9776b4bdd97431335fc99b1865887c24d4a39f31f9",
+        "fetchedAt": "2026-12-26T01:58:50.802Z",
+        "rowCount": 78,
+        "recordCount": 216
+      },
+      {
+        "table": 1,
+        "url": "https://gzzk.gz.gov.cn/img/0/449/449511/7411656.png",
+        "sha256": "95690725100f5ba2c1bcad59db577b88892792c51c4acba81fffb9d037792403",
+        "fetchedAt": "2026-12-26T01:58:50.882Z",
+        "rowCount": 9,
+        "recordCount": 9
+      }
+    ]
   },
   {
     "id": "official-2021-batch-4",
     "year": 2021,
     "kind": "batch-4",
-    "title": "2021年batch-4",
+    "title": "2021年广州中考第4批录取分数",
     "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_7415208.html",
     "fetchedAt": "2026-07-22T03:42:52.407Z",
     "sha256": "48040d71434a5d31448c7c96010e92ef8d209d37da991ea1c938a0b1d846bae6",
-    "parserVersion": "1.1.1"
+    "parserVersion": "reviewed-image-1.0",
+    "transcriptionSha256": "ccfd86fbb7790e4c1d88f2190a453dad0c39597152a432e10a43e10ad8c37183",
+    "assets": [
+      {
+        "table": 0,
+        "url": "https://gzzk.gz.gov.cn/img/0/450/450144/7415208.png",
+        "sha256": "d6bd776e212be330df2bf130cb7f5dcf0e0bef8f7fde1d088865ee41674fd3db",
+        "fetchedAt": "2026-12-26T01:58:51.027Z",
+        "rowCount": 26,
+        "recordCount": 52
+      },
+      {
+        "table": 1,
+        "url": "https://gzzk.gz.gov.cn/img/0/450/450145/7415208.png",
+        "sha256": "82ea624cbffe407c5e7faa20b541855c953344f3a0bb1469384a11040c8a4348",
+        "fetchedAt": "2026-12-26T01:58:51.128Z",
+        "rowCount": 19,
+        "recordCount": 19
+      }
+    ]
   },
   {
     "id": "official-2022-score-bands",
@@ -51,11 +89,30 @@
     "id": "official-2022-batch-3",
     "year": 2022,
     "kind": "batch-3",
-    "title": "2022年batch-3",
+    "title": "2022年广州中考第3批录取分数",
     "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8424121.html",
     "fetchedAt": "2026-07-22T03:42:52.407Z",
     "sha256": "4c0e7bd71c0347e19f4846d83272d29b2ab79d2a6029748bf9181a01cf442312",
-    "parserVersion": "1.1.1"
+    "parserVersion": "reviewed-image-1.0",
+    "transcriptionSha256": "ccfd86fbb7790e4c1d88f2190a453dad0c39597152a432e10a43e10ad8c37183",
+    "assets": [
+      {
+        "table": 0,
+        "url": "https://gzzk.gz.gov.cn/img/0/687/687966/8424121.png",
+        "sha256": "b68ed98b373a33899e7b36be3db211951829964442329ef60a6748b12957a732",
+        "fetchedAt": "2026-12-26T01:58:51.535Z",
+        "rowCount": 83,
+        "recordCount": 230
+      },
+      {
+        "table": 1,
+        "url": "https://gzzk.gz.gov.cn/img/0/687/687888/8424121.png",
+        "sha256": "a469d3b854cadcdda943a685baf3679498ed16427fbe619bb3b0b5261846d92b",
+        "fetchedAt": "2026-12-26T01:58:51.609Z",
+        "rowCount": 11,
+        "recordCount": 11
+      }
+    ]
   },
   {
     "id": "official-2022-batch-4",
@@ -263,9 +320,9 @@
     "title": "广州招考历年分数",
     "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/index.html",
     "year": 2026,
-    "fetchedAt": "2026-07-22T03:42:52.407Z",
-    "sha256": null,
-    "parserVersion": "1.1.1"
+    "fetchedAt": "2026-12-26T05:49:19.381Z",
+    "sha256": "2cdb4d79639a911622bdb4b56ef824d8a25025c9f14e77cb798afe728d3540be",
+    "parserVersion": "reference-check-1"
   },
   {
     "id": "official-2026-qa",
@@ -273,9 +330,9 @@
     "title": "2026年广州市中考志愿填报问答",
     "url": "https://gzzk.gz.gov.cn/gkmlpt/content/10/10811/post_10811628.html?jump=true",
     "year": 2026,
-    "fetchedAt": "2026-07-22T03:42:52.407Z",
-    "sha256": null,
-    "parserVersion": "1.1.1"
+    "fetchedAt": "2026-12-26T05:49:19.616Z",
+    "sha256": "df753c3da77fae7f6a562a15ea7984ec62ad061eeb75b9abe032152e46aaa674",
+    "parserVersion": "reference-check-1"
   },
   {
     "id": "official-2026-quota-minimum-controls",
@@ -286,5 +343,165 @@
     "sha256": "9218ca0e9da17ed759ff8f2efe3500f49a661bace796ec0f037f1bb567112d66",
     "fetchedAt": "2026-10-05T11:36:35.074Z",
     "parserVersion": "1.0.0"
+  },
+  {
+    "year": 2021,
+    "id": "official-2021-school-directory-pdf",
+    "kind": "guide",
+    "title": "2021年广州市高中阶段学校招生报考指南",
+    "url": "https://gzzk.gz.gov.cn/attachment/7/7453/7453022/7306030.pdf",
+    "sha256": "1638dce15d354f9d98b057f619d9bb38e12ac4160b582815637bf9d125a2480d",
+    "fetchedAt": "2026-12-26T02:34:49.135Z",
+    "parserVersion": "historic-guide-1"
+  },
+  {
+    "year": 2022,
+    "id": "official-2022-school-directory-pdf",
+    "kind": "guide",
+    "title": "2022年广州市高中阶段学校招生报考指南",
+    "url": "https://gzzk.gz.gov.cn/attachment/7/7867/7867631/8291629.pdf",
+    "sha256": "7ae1d8bb0e7999fb1e935b09c3864d592c077df580502d4ce115afbb7075a537",
+    "fetchedAt": "2026-12-26T02:34:49.830Z",
+    "parserVersion": "historic-guide-1"
+  },
+  {
+    "year": 2023,
+    "id": "official-2023-school-directory-pdf",
+    "kind": "guide",
+    "title": "2023年广州市高中阶段学校招生报考指南",
+    "url": "https://gzzk.gz.gov.cn/attachment/7/7297/7297107/8985395.pdf",
+    "sha256": "8bf0ddde025bb3bd25601c375013f609b3b42fffce9c0b7aa470fbb0430d4237",
+    "fetchedAt": "2026-12-26T02:34:51.201Z",
+    "parserVersion": "historic-guide-1"
+  },
+  {
+    "year": 2024,
+    "id": "official-2024-school-directory-pdf",
+    "kind": "guide",
+    "title": "2024年广州市高中阶段学校招生报考指南",
+    "url": "https://gzzk.gz.gov.cn/attachment/7/7604/7604643/9655185.pdf",
+    "sha256": "19bf6e38836d31d5e5e07b7db243222b370ec9816acc84a6a405868aaf8e85c8",
+    "fetchedAt": "2026-12-26T02:34:51.763Z",
+    "parserVersion": "historic-guide-1"
+  },
+  {
+    "year": 2025,
+    "id": "official-2025-school-directory-pdf",
+    "kind": "guide",
+    "title": "2025年广州市高中阶段学校招生报考指南",
+    "url": "https://gzzk.gz.gov.cn/attachment/7/7817/7817578/10269376.pdf",
+    "sha256": "f6c58b4d789a4cc83fbc893468272515f8ab01b5abfe5af272463273cf64412f",
+    "fetchedAt": "2026-12-26T02:34:52.334Z",
+    "parserVersion": "historic-guide-1"
+  },
+  {
+    "id": "official-2021-quota-minimum-controls",
+    "kind": "quota-minimum-controls",
+    "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/zkzx/content/post_7283518.html",
+    "year": 2021,
+    "sha256": "3d3bedc3dddc92a943c99e4323c4a7809fa9d18b46769c0e25d3c5a1b565a70f",
+    "title": "2021年广州市普通高中名额分配录取最低控制线",
+    "fetchedAt": "2026-12-26T02:51:53.334Z",
+    "parserVersion": "historical-controls-1"
+  },
+  {
+    "id": "official-2022-quota-minimum-controls",
+    "kind": "quota-minimum-controls",
+    "url": "https://gzzk.gz.gov.cn/zwgk/zwdt/content/post_8276484.html",
+    "year": 2022,
+    "sha256": "6dc3b9b427b80c4ed4ba3e3d4abf2ff3d3b84ac01faa67b4f346a029c53fd4a6",
+    "title": "2022年广州市普通高中名额分配录取最低控制线",
+    "fetchedAt": "2026-12-26T02:51:53.419Z",
+    "parserVersion": "historical-controls-1"
+  },
+  {
+    "id": "official-2023-quota-minimum-controls",
+    "kind": "quota-minimum-controls",
+    "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/zkzx/content/post_8974532.html",
+    "year": 2023,
+    "sha256": "331530614caf63bc4a3216abcd11f8d02ce4c12e0aac835bda527ca7f452ec19",
+    "title": "2023年广州市普通高中名额分配录取最低控制线",
+    "fetchedAt": "2026-12-26T02:51:53.464Z",
+    "parserVersion": "historical-controls-1"
+  },
+  {
+    "id": "official-2024-quota-minimum-controls",
+    "kind": "quota-minimum-controls",
+    "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/zkzx/content/post_9644605.html",
+    "year": 2024,
+    "sha256": "d2243f84e16571102da11058ee94546e1f7caaa5964e47b0fd3244df9fb1862e",
+    "title": "2024年广州市普通高中名额分配录取最低控制线",
+    "fetchedAt": "2026-12-26T02:51:53.539Z",
+    "parserVersion": "historical-controls-1"
+  },
+  {
+    "id": "official-2025-quota-minimum-controls",
+    "kind": "quota-minimum-controls",
+    "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/zkzx/content/post_10261832.html",
+    "year": 2025,
+    "sha256": "e0603a91ac5d89164b971b299ab2fa916dd7aee6ef8d32e1a04fca0a1db1af24",
+    "title": "2025年广州市普通高中名额分配录取最低控制线",
+    "fetchedAt": "2026-12-26T02:51:53.619Z",
+    "parserVersion": "historical-controls-1"
+  },
+  {
+    "id": "official-2021-control-lines",
+    "year": 2021,
+    "kind": "control-lines",
+    "title": "2021年广州市普通高中录取控制线与梯度线",
+    "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/zkzx/content/post_7404892.html",
+    "fetchedAt": "2026-12-26T05:47:47.051Z",
+    "sha256": "17535f6ca3603db56f4882550d0c2d3d6db12ad3ec1c19c10c033e9387988437",
+    "parserVersion": "control-notice-1"
+  },
+  {
+    "id": "official-2022-control-lines",
+    "year": 2022,
+    "kind": "control-lines",
+    "title": "2022年广州市普通高中录取控制线与梯度线",
+    "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/wjtz/content/post_8400937.html",
+    "fetchedAt": "2026-12-26T05:47:47.116Z",
+    "sha256": "d3e29b57858d65860602ab9e95ec28345e0caa58e22244efc3a2840a7fd6aee6",
+    "parserVersion": "control-notice-1"
+  },
+  {
+    "id": "official-2023-control-lines",
+    "year": 2023,
+    "kind": "control-lines",
+    "title": "2023年广州市普通高中录取控制线与梯度线",
+    "url": "https://gzzk.gz.gov.cn/zwgk/zwdt/content/post_9099528.html",
+    "fetchedAt": "2026-12-26T05:47:47.172Z",
+    "sha256": "c0a11b85112aa75a55365e755f1463cbbecaef83ae920a9603ba44b024044871",
+    "parserVersion": "control-notice-1"
+  },
+  {
+    "id": "official-2024-control-lines",
+    "year": 2024,
+    "kind": "control-lines",
+    "title": "2024年广州市普通高中录取控制线与梯度线",
+    "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768856.html",
+    "fetchedAt": "2026-12-26T05:47:47.205Z",
+    "sha256": "a037e8828495992effcc0ee35ffb93abcf65ad17196bd84984e7d7b6db25f515",
+    "parserVersion": "control-notice-1"
+  },
+  {
+    "id": "official-2025-control-lines",
+    "year": 2025,
+    "kind": "control-lines",
+    "title": "2025年广州市普通高中录取控制线与梯度线",
+    "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10364453.html",
+    "fetchedAt": "2026-12-26T05:47:47.260Z",
+    "sha256": "53d89d0086b1d005e77716a3f8d66d7c293611309892ba2a8cad7297341ab49b",
+    "parserVersion": "control-notice-1"
+  },
+  {
+    "id": "official-2026-control-lines",
+    "year": 2026,
+    "kind": "control-lines",
+    "title": "2026年广州市普通高中录取控制线与梯度线",
+    "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908375.html",
+    "fetchedAt": "2026-12-26T05:47:47.288Z",
+    "sha256": "1d219f14dcb1abd6c33d1b5aa7fd26c87d773932aa49ad76b1bffa362f777994",
+    "parserVersion": "control-notice-1"
   }
 ]

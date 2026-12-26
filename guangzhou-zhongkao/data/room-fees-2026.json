@@ -1,0 +1,1341 @@
+{
+  "year": 2026,
+  "sourceId": "official-2026-school-directory-pdf",
+  "sha256": "eae5a876f75d1feb4bdcb2777bf6c3abca7ae920b2147ec8f41e69c0eb8834d5",
+  "parserVersion": "room-fees-v1",
+  "records": {
+    "gz-6ae686d9b19b": {
+      "page": 86,
+      "batch": 3,
+      "row": 105,
+      "type": "actual"
+    },
+    "gz-e573a373658d": {
+      "page": 86,
+      "batch": 3,
+      "row": 106,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2300
+        }
+      ]
+    },
+    "gz-66ffe7390032": {
+      "page": 86,
+      "batch": 3,
+      "row": 107,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 1600
+        }
+      ]
+    },
+    "gz-4759604c589b": {
+      "page": 86,
+      "batch": 3,
+      "row": 108,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 1600
+        }
+      ]
+    },
+    "gz-b3c7b8d1db6f": {
+      "page": 86,
+      "batch": 3,
+      "row": 109,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3500
+        }
+      ]
+    },
+    "gz-d97228e787ea": {
+      "page": 86,
+      "batch": 3,
+      "row": 110,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2300
+        }
+      ]
+    },
+    "gz-0cb8cafe0d0a": {
+      "page": 86,
+      "batch": 3,
+      "row": 111,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4000
+        }
+      ]
+    },
+    "gz-fb386bf0fde1": {
+      "page": 86,
+      "batch": 3,
+      "row": 112,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2200
+        }
+      ]
+    },
+    "gz-b372e6724412": {
+      "page": 86,
+      "batch": 3,
+      "row": 113,
+      "type": "included"
+    },
+    "gz-f2e5fcd92a13": {
+      "page": 86,
+      "batch": 3,
+      "row": 114,
+      "type": "public-unknown"
+    },
+    "gz-d80042199eeb": {
+      "page": 86,
+      "batch": 3,
+      "row": 115,
+      "type": "included"
+    },
+    "gz-17dd1aca3391": {
+      "page": 87,
+      "batch": 3,
+      "row": 116,
+      "type": "included"
+    },
+    "gz-cc5c0129cd54": {
+      "page": 87,
+      "batch": 3,
+      "row": 118,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2000
+        }
+      ]
+    },
+    "gz-5e80fb9bacc7": {
+      "page": 87,
+      "batch": 3,
+      "row": 119,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2000
+        }
+      ]
+    },
+    "gz-274584994184": {
+      "page": 87,
+      "batch": 3,
+      "row": 120,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2000
+        }
+      ]
+    },
+    "gz-5f500a5418c2": {
+      "page": 87,
+      "batch": 3,
+      "row": 121,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4000
+        }
+      ]
+    },
+    "gz-c89ef22066a0": {
+      "page": 87,
+      "batch": 3,
+      "row": 122,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3800
+        }
+      ]
+    },
+    "gz-c8e40830ba51": {
+      "page": 87,
+      "batch": 3,
+      "row": 123,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4500
+        }
+      ]
+    },
+    "gz-41296573f9d1": {
+      "page": 87,
+      "batch": 3,
+      "row": 124,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4400
+        }
+      ]
+    },
+    "gz-83679ddacea6": {
+      "page": 87,
+      "batch": 3,
+      "row": 125,
+      "type": "included"
+    },
+    "gz-096de147cab9": {
+      "page": 87,
+      "batch": 3,
+      "row": 126,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 10000
+        }
+      ]
+    },
+    "gz-ead699a592bc": {
+      "page": 87,
+      "batch": 3,
+      "row": 127,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "6 人间",
+          "value": 4500
+        }
+      ]
+    },
+    "gz-ce21209dd567": {
+      "page": 87,
+      "batch": 3,
+      "row": 128,
+      "type": "public-unknown"
+    },
+    "gz-2c8f5717c5c4": {
+      "page": 87,
+      "batch": 3,
+      "row": 129,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3000
+        }
+      ]
+    },
+    "gz-8a4c4d37a309": {
+      "page": 88,
+      "batch": 3,
+      "row": 130,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3800
+        }
+      ]
+    },
+    "gz-2f094aa91932": {
+      "page": 88,
+      "batch": 3,
+      "row": 131,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3500
+        }
+      ]
+    },
+    "gz-e5b3cacaf53c": {
+      "page": 88,
+      "batch": 3,
+      "row": 132,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 5000
+        }
+      ]
+    },
+    "gz-d20d274083e3": {
+      "page": 88,
+      "batch": 3,
+      "row": 133,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 8000
+        }
+      ]
+    },
+    "gz-98db2d8336fd": {
+      "page": 88,
+      "batch": 3,
+      "row": 134,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3500
+        }
+      ]
+    },
+    "gz-fa0f6a7cb5a2": {
+      "page": 88,
+      "batch": 3,
+      "row": 135,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3000
+        }
+      ]
+    },
+    "gz-5ae95b354a70": {
+      "page": 88,
+      "batch": 3,
+      "row": 136,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3000
+        }
+      ]
+    },
+    "gz-c4aaa19e0bd6": {
+      "page": 88,
+      "batch": 3,
+      "row": 137,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2800
+        }
+      ]
+    },
+    "gz-0ef6320f59dd": {
+      "page": 88,
+      "batch": 3,
+      "row": 138,
+      "type": "actual"
+    },
+    "gz-7fdeaeb10004": {
+      "page": 88,
+      "batch": 3,
+      "row": 139,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3600
+        }
+      ]
+    },
+    "gz-eef0ec3e5a36": {
+      "page": 88,
+      "batch": 3,
+      "row": 140,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2900
+        }
+      ]
+    },
+    "gz-d030ae0e8368": {
+      "page": 88,
+      "batch": 3,
+      "row": 141,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "6 人间",
+          "value": 3000
+        },
+        {
+          "label": "4 人间",
+          "value": 4500
+        }
+      ]
+    },
+    "gz-4d2ea45a8a4a": {
+      "page": 88,
+      "batch": 3,
+      "row": 142,
+      "type": "actual"
+    },
+    "gz-c4ecd95c3ede": {
+      "page": 89,
+      "batch": 3,
+      "row": 143,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4500
+        }
+      ]
+    },
+    "gz-22b88703745d": {
+      "page": 89,
+      "batch": 3,
+      "row": 144,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3900
+        }
+      ]
+    },
+    "gz-8c7de6dcc772": {
+      "page": 89,
+      "batch": 3,
+      "row": 145,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 1000
+        }
+      ]
+    },
+    "gz-7eab7a58e81a": {
+      "page": 89,
+      "batch": 3,
+      "row": 146,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 1900
+        }
+      ]
+    },
+    "gz-76cca237af97": {
+      "page": 89,
+      "batch": 3,
+      "row": 147,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3000
+        }
+      ]
+    },
+    "gz-9dbb9437193a": {
+      "page": 89,
+      "batch": 3,
+      "row": 148,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4100
+        }
+      ]
+    },
+    "gz-c9ed5342c9b6": {
+      "page": 89,
+      "batch": 3,
+      "row": 149,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3000
+        }
+      ]
+    },
+    "gz-40f24dfd5218": {
+      "page": 89,
+      "batch": 3,
+      "row": 150,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4000
+        }
+      ]
+    },
+    "gz-e48f7d07bdb7": {
+      "page": 89,
+      "batch": 3,
+      "row": 151,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4000
+        }
+      ]
+    },
+    "gz-aa9e62d0017a": {
+      "page": 89,
+      "batch": 3,
+      "row": 152,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 650
+        }
+      ]
+    },
+    "gz-cba13a665f6c": {
+      "page": 89,
+      "batch": 3,
+      "row": 153,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 650
+        }
+      ]
+    },
+    "gz-188763d2e720": {
+      "page": 89,
+      "batch": 3,
+      "row": 154,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 650
+        }
+      ]
+    },
+    "gz-cf141cc1032c": {
+      "page": 89,
+      "batch": 3,
+      "row": 155,
+      "type": "separate-unknown"
+    },
+    "gz-e86449237884": {
+      "page": 89,
+      "batch": 3,
+      "row": 156,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 650
+        }
+      ]
+    },
+    "gz-332218cea79d": {
+      "page": 90,
+      "batch": 3,
+      "row": 157,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 650
+        }
+      ]
+    },
+    "gz-c270f6fdbba4": {
+      "page": 90,
+      "batch": 3,
+      "row": 163,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 9000
+        }
+      ]
+    },
+    "gz-4421b7e6687d": {
+      "page": 90,
+      "batch": 3,
+      "row": 164,
+      "type": "included"
+    },
+    "gz-f69c131f38ae": {
+      "page": 90,
+      "batch": 3,
+      "row": 166,
+      "type": "included"
+    },
+    "gz-55b195a5eebd": {
+      "page": 90,
+      "batch": 3,
+      "row": 167,
+      "type": "included"
+    },
+    "gz-310172ff7886": {
+      "page": 90,
+      "batch": 3,
+      "row": 168,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 500
+        }
+      ]
+    },
+    "gz-0942da418ef5": {
+      "page": 90,
+      "batch": 3,
+      "row": 169,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3000
+        }
+      ]
+    },
+    "gz-9b934ab13472": {
+      "page": 91,
+      "batch": 4,
+      "row": 1,
+      "type": "separate",
+      "period": "year",
+      "options": [
+        {
+          "label": "",
+          "value": 950
+        }
+      ]
+    },
+    "gz-32c86361cb17": {
+      "page": 91,
+      "batch": 4,
+      "row": 2,
+      "type": "separate",
+      "period": "year",
+      "options": [
+        {
+          "label": "",
+          "value": 650
+        }
+      ]
+    },
+    "gz-61f75d939ad2": {
+      "page": 91,
+      "batch": 4,
+      "row": 3,
+      "type": "separate",
+      "period": "year",
+      "options": [
+        {
+          "label": "",
+          "value": 650
+        }
+      ]
+    },
+    "gz-4cdc0e4f92d4": {
+      "page": 92,
+      "batch": 4,
+      "row": 26,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 500
+        }
+      ]
+    },
+    "gz-b87465db548f": {
+      "page": 92,
+      "batch": 4,
+      "row": 27,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 500
+        }
+      ]
+    },
+    "gz-a57616d2b894": {
+      "page": 92,
+      "batch": 4,
+      "row": 39,
+      "type": "actual"
+    },
+    "gz-f82e162f7a06": {
+      "page": 92,
+      "batch": 4,
+      "row": 40,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2300
+        }
+      ]
+    },
+    "gz-b3f2712c4116": {
+      "page": 92,
+      "batch": 4,
+      "row": 41,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 1600
+        }
+      ]
+    },
+    "gz-c79869ca9978": {
+      "page": 92,
+      "batch": 4,
+      "row": 42,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 1600
+        }
+      ]
+    },
+    "gz-df0c351e554a": {
+      "page": 93,
+      "batch": 4,
+      "row": 43,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3500
+        }
+      ]
+    },
+    "gz-023bf6a0da30": {
+      "page": 93,
+      "batch": 4,
+      "row": 44,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2300
+        }
+      ]
+    },
+    "gz-71fbd08ef50d": {
+      "page": 93,
+      "batch": 4,
+      "row": 45,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4000
+        }
+      ]
+    },
+    "gz-cfe870007f41": {
+      "page": 93,
+      "batch": 4,
+      "row": 46,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2200
+        }
+      ]
+    },
+    "gz-ae8be5b8f5a6": {
+      "page": 93,
+      "batch": 4,
+      "row": 47,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2000
+        }
+      ]
+    },
+    "gz-f303d2d01fce": {
+      "page": 93,
+      "batch": 4,
+      "row": 48,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4000
+        }
+      ]
+    },
+    "gz-3191052cb57d": {
+      "page": 93,
+      "batch": 4,
+      "row": 49,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3800
+        }
+      ]
+    },
+    "gz-9393ee961d0c": {
+      "page": 93,
+      "batch": 4,
+      "row": 50,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4500
+        }
+      ]
+    },
+    "gz-85e49de4858e": {
+      "page": 93,
+      "batch": 4,
+      "row": 51,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4400
+        }
+      ]
+    },
+    "gz-0babf9d58eac": {
+      "page": 93,
+      "batch": 4,
+      "row": 52,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 10000
+        }
+      ],
+      "note": "费用包含范围请先询校",
+      "noSum": true
+    },
+    "gz-7c58d7de35f8": {
+      "page": 93,
+      "batch": 4,
+      "row": 53,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "6 人间",
+          "value": 4500
+        }
+      ]
+    },
+    "gz-26f3b523ac81": {
+      "page": 93,
+      "batch": 4,
+      "row": 54,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 10000
+        }
+      ]
+    },
+    "gz-6d99b2340106": {
+      "page": 93,
+      "batch": 4,
+      "row": 55,
+      "type": "separate-unknown"
+    },
+    "gz-644a4c4a8b4c": {
+      "page": 93,
+      "batch": 4,
+      "row": 56,
+      "type": "separate-unknown"
+    },
+    "gz-154e3df7fba0": {
+      "page": 93,
+      "batch": 4,
+      "row": 57,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3000
+        }
+      ]
+    },
+    "gz-4bd7a49bbff9": {
+      "page": 93,
+      "batch": 4,
+      "row": 58,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3800
+        }
+      ]
+    },
+    "gz-fe1855fed592": {
+      "page": 94,
+      "batch": 4,
+      "row": 59,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3500
+        }
+      ]
+    },
+    "gz-6c4514a3a9a5": {
+      "page": 94,
+      "batch": 4,
+      "row": 60,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "博雅普高班",
+          "value": 12500
+        }
+      ],
+      "note": "其他项目另计"
+    },
+    "gz-1163d8ac48d3": {
+      "page": 94,
+      "batch": 4,
+      "row": 61,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 5000
+        }
+      ]
+    },
+    "gz-a30d8ce65bce": {
+      "page": 94,
+      "batch": 4,
+      "row": 62,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 5000
+        }
+      ]
+    },
+    "gz-5b9791a3dc28": {
+      "page": 94,
+      "batch": 4,
+      "row": 63,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 8000
+        }
+      ]
+    },
+    "gz-c09b01d52594": {
+      "page": 94,
+      "batch": 4,
+      "row": 64,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3500
+        }
+      ]
+    },
+    "gz-e28d29bb45ce": {
+      "page": 94,
+      "batch": 4,
+      "row": 65,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2800
+        }
+      ]
+    },
+    "gz-496f004fad5f": {
+      "page": 94,
+      "batch": 4,
+      "row": 66,
+      "type": "actual"
+    },
+    "gz-b83fdf742512": {
+      "page": 94,
+      "batch": 4,
+      "row": 67,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3600
+        }
+      ]
+    },
+    "gz-79d886cb6871": {
+      "page": 94,
+      "batch": 4,
+      "row": 68,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2900
+        }
+      ]
+    },
+    "gz-5ece925df52b": {
+      "page": 94,
+      "batch": 4,
+      "row": 69,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "6 人间",
+          "value": 3000
+        },
+        {
+          "label": "4 人间",
+          "value": 4500
+        }
+      ]
+    },
+    "gz-5270454882f7": {
+      "page": 94,
+      "batch": 4,
+      "row": 70,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 5000
+        }
+      ]
+    },
+    "gz-8f2b4d24314b": {
+      "page": 94,
+      "batch": 4,
+      "row": 71,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 1900
+        }
+      ]
+    },
+    "gz-502edaee8019": {
+      "page": 94,
+      "batch": 4,
+      "row": 72,
+      "type": "included"
+    },
+    "gz-850716c0e425": {
+      "page": 95,
+      "batch": 4,
+      "row": 73,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4100
+        }
+      ]
+    },
+    "gz-480b946f88e2": {
+      "page": 95,
+      "batch": 4,
+      "row": 74,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3000
+        }
+      ]
+    },
+    "gz-e9c4428f8ebc": {
+      "page": 95,
+      "batch": 4,
+      "row": 75,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 16000
+        }
+      ]
+    },
+    "gz-32aa2922deac": {
+      "page": 95,
+      "batch": 4,
+      "row": 76,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4000
+        }
+      ]
+    },
+    "gz-50162fac5f95": {
+      "page": 95,
+      "batch": 4,
+      "row": 77,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4000
+        }
+      ]
+    },
+    "gz-c9629340d263": {
+      "page": 95,
+      "batch": 4,
+      "row": 78,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 4500
+        }
+      ]
+    },
+    "gz-ba4c09ad93ff": {
+      "page": 95,
+      "batch": 4,
+      "row": 79,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 3900
+        }
+      ]
+    },
+    "gz-9360ea50fe2a": {
+      "page": 95,
+      "batch": 4,
+      "row": 80,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 1000
+        }
+      ]
+    },
+    "gz-e3076a688fd1": {
+      "page": 95,
+      "batch": 4,
+      "row": 81,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 1500
+        }
+      ]
+    },
+    "gz-95fae0f3d461": {
+      "page": 95,
+      "batch": 4,
+      "row": 82,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2000
+        }
+      ]
+    },
+    "gz-3a660d18a750": {
+      "page": 95,
+      "batch": 4,
+      "row": 83,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 2300
+        }
+      ]
+    },
+    "gz-c387e50bcad8": {
+      "page": 95,
+      "batch": 4,
+      "row": 84,
+      "type": "actual"
+    },
+    "gz-e0ddaaa292bb": {
+      "page": 95,
+      "batch": 4,
+      "row": 85,
+      "type": "actual"
+    },
+    "gz-1343082190ea": {
+      "page": 95,
+      "batch": 4,
+      "row": 86,
+      "type": "separate-unknown"
+    },
+    "gz-24f27c6f79f5": {
+      "page": 95,
+      "batch": 4,
+      "row": 87,
+      "type": "separate",
+      "period": "year",
+      "options": [
+        {
+          "label": "",
+          "value": 8000
+        }
+      ]
+    },
+    "gz-8163e303a174": {
+      "page": 95,
+      "batch": 4,
+      "row": 88,
+      "type": "separate",
+      "period": "term",
+      "options": [
+        {
+          "label": "",
+          "value": 1900
+        }
+      ]
+    }
+  }
+}

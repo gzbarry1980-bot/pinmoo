@@ -138,7 +138,7 @@ test('满分方案不再显示加分项', () => {
   const fullPlan = Array.from({ length: 15 }, (_, index) => ({ key: `perfect-${index}`, batch: index < 3 ? 2 : index < 9 ? 3 : 4, position: index < 3 ? index + 1 : index < 9 ? index - 2 : index - 8, schoolId: `perfect-school-${index}`, schoolName: `满分学校${index}` }));
   const analysis = {
     noneProbability: 5,
-    slotResults: fullPlan.map((slot, index) => ({ ...slot, state: 'forecast', chance: Math.min(95, 35 + index * 4), tier: index === 0 ? '冲刺' : index < 3 ? '匹配' : '保底' }))
+    slotResults: fullPlan.map((slot, index) => ({ ...slot, state: 'forecast', chance: index===3?35:index<6?60:85, backup:{ok:index>=6}, tier: index === 3 ? '冲刺' : index < 6 ? '匹配' : '保底' }))
   };
   const score = evaluatePlan({ ...profile, quotaEligible: true }, fullPlan, analysis);
   assert.equal(score.total, 100);
@@ -160,6 +160,7 @@ test('方案合理度不因中考绝对分数直接加减分', () => {
       ...slot,
       state: 'forecast',
       chance: index < 2 ? 35 : index < 6 ? 60 : 85,
+      backup: {ok:index>=6},
       tier: index < 2 ? '冲刺' : index < 6 ? '匹配' : '保底'
     }))
   };

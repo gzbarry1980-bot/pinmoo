@@ -9,7 +9,7 @@
     ],
     "publicMinimum": 515,
     "privateMinimum": 515,
-    "sourceId": "official-2021-score-bands"
+    "sourceId": "official-2021-control-lines"
   },
   "2022": {
     "gradients": [
@@ -21,7 +21,7 @@
     ],
     "publicMinimum": 545,
     "privateMinimum": 545,
-    "sourceId": "official-2022-score-bands"
+    "sourceId": "official-2022-control-lines"
   },
   "2023": {
     "gradients": [
@@ -33,7 +33,7 @@
     ],
     "publicMinimum": 545,
     "privateMinimum": 545,
-    "sourceId": "official-2023-score-bands"
+    "sourceId": "official-2023-control-lines"
   },
   "2024": {
     "gradients": [

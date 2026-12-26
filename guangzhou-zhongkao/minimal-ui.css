@@ -49,6 +49,17 @@
 .minimal-workspace:not([data-entry-mode="intent"]) #intentPlanning { display: none !important; }
 .minimal-workspace:not([data-entry-mode="score"]) .generate-actions { display: none; }
 .minimal-workspace .generate-actions #manualUnified { display: none; }
+body.minimal-workspace[data-entry-mode="manual"][data-workflow-step="profile"] .generate-actions { display: block; }
+body.minimal-workspace[data-entry-mode="manual"] .generate-actions #manualUnified { display: inline-flex; }
+body.minimal-workspace[data-entry-mode="manual"] .generate-actions :is(.strategy-switch,#generateUnified),
+body.minimal-workspace[data-mobile-actions="true"][data-entry-mode="manual"] .generate-actions,
+#verifyWorkspace #profile [hidden] { display: none !important; }
+body.minimal-workspace[data-zk-mode="replay"] :is(#targetPlanning,#intentPlanning,.strategy-switch,#generationStatus) { display:none !important; }
+body.minimal-workspace[data-zk-mode="replay"][data-entry-mode]:not([data-entry-mode="manual"]) .generate-actions { display:block; }
+body.minimal-workspace[data-zk-mode="replay"][data-mobile-actions="true"] .generate-actions { display:none !important; }
+#replayNotice:not([hidden]) { display:flex; align-items:center; gap:10px 16px; flex-wrap:wrap; background:#edf6f2; padding:14px 16px; border-radius:12px; margin-bottom:18px; }
+#replayNotice span { flex:1 1 235px; }
+#replayNotice button { flex:0 0 auto; }
 .minimal-workspace .strategy-switch { margin: 12px 0; }
 .minimal-workspace .compact-details { margin: 12px 0; padding: 12px 16px; }
 .minimal-workspace .compact-details > summary { padding: 0; min-height: 44px; }

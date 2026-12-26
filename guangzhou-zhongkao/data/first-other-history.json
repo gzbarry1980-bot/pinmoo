@@ -1,0 +1,1322 @@
+{
+  "parserVersion": "1.0.0",
+  "version": "f1645bd1fd5584a0",
+  "evidence": {
+    "2021": {
+      "year": 2021,
+      "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_7408833.html",
+      "sha256": "07a60700082d1ba6d18205d94f01ac411cb43b2bc6f021dec441295a56c4f611",
+      "fetchedAt": "2026-12-26T03:26:38.254Z",
+      "guide": "https://gzzk.gz.gov.cn/attachment/7/7453/7453022/7306030.pdf",
+      "guideSha": "1638dce15d354f9d98b057f619d9bb38e12ac4160b582815637bf9d125a2480d",
+      "notice": "https://gzzk.gz.gov.cn/zkzz/zkxx/zkzx/content/post_7404892.html",
+      "images": [
+        {
+          "url": "https://gzzk.gz.gov.cn/img/0/448/448159/7408833.png",
+          "sha256": "f3c4d3540fe2edf2c60bb1d2353ce4f2b75dc8a7b27e36fe2c1f3ccb6433754f",
+          "fetchedAt": "2026-12-26T06:57:44.193Z"
+        },
+        {
+          "url": "https://gzzk.gz.gov.cn/img/0/448/448156/7408833.png",
+          "sha256": "d535682f072f7e74c0e280c38ba3eaa11efd01aa91b54c4742dde75dedc7955d",
+          "fetchedAt": "2026-12-26T06:57:44.184Z"
+        },
+        {
+          "url": "https://gzzk.gz.gov.cn/img/0/448/448157/7408833.png",
+          "sha256": "268f9ed222e52047e3b1392aa71a8a2526d120a5d94d230238f9cac9a39273fe",
+          "fetchedAt": "2026-12-26T06:57:44.248Z"
+        }
+      ]
+    },
+    "2022": {
+      "year": 2022,
+      "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_8417077.html",
+      "sha256": "99a668d1d2599cc1d9b4f6ce5ee24da557a9adba8a22dac5ec76e9e8dd6c0f64",
+      "fetchedAt": "2026-12-26T03:26:38.320Z",
+      "guide": "https://gzzk.gz.gov.cn/attachment/7/7867/7867631/8291629.pdf",
+      "guideSha": "7ae1d8bb0e7999fb1e935b09c3864d592c077df580502d4ce115afbb7075a537",
+      "notice": "https://gzzk.gz.gov.cn/zkzz/zkxx/wjtz/content/post_8400937.html",
+      "images": [
+        {
+          "url": "https://gzzk.gz.gov.cn/img/0/686/686417/8417077.png",
+          "sha256": "a4cf6113de599ab5df9fff5295eaf588abe97edd210eae515ae3c52d0a9c9bcc",
+          "fetchedAt": "2026-12-26T06:57:44.338Z"
+        },
+        {
+          "url": "https://gzzk.gz.gov.cn/img/0/686/686418/8417077.png",
+          "sha256": "f45bca575d9b2a9f3ba83aa44eb6b66d3ebde2f4690fc76ab141cd5d437942b9",
+          "fetchedAt": "2026-12-26T06:57:44.315Z"
+        }
+      ]
+    },
+    "2023": {
+      "year": 2023,
+      "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9104642.html",
+      "sha256": "b33fbbad4d5acf698c8fed3ab09d1361b12ccf57f32f2c4f74f8a30d40bec287",
+      "fetchedAt": "2026-12-26T03:26:38.522Z",
+      "guide": "https://gzzk.gz.gov.cn/attachment/7/7297/7297107/8985395.pdf",
+      "guideSha": "8bf0ddde025bb3bd25601c375013f609b3b42fffce9c0b7aa470fbb0430d4237",
+      "notice": "https://gzzk.gz.gov.cn/zwgk/zwdt/content/post_9099528.html"
+    },
+    "2024": {
+      "year": 2024,
+      "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768845.html",
+      "sha256": "4db9e7b222b1518f9ce27ae248d6476639b012ff2323e9295a14b7c589b78e56",
+      "fetchedAt": "2026-12-26T03:26:38.600Z",
+      "guide": "https://gzzk.gz.gov.cn/attachment/7/7604/7604643/9655185.pdf",
+      "guideSha": "19bf6e38836d31d5e5e07b7db243222b370ec9816acc84a6a405868aaf8e85c8",
+      "notice": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_9768856.html"
+    },
+    "2025": {
+      "year": 2025,
+      "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10363521.html",
+      "sha256": "307f179ea91200568a52bec4e6a7f189eb5fecb2f255384242980380346bf14f",
+      "fetchedAt": "2026-12-26T03:26:38.687Z",
+      "guide": "https://gzzk.gz.gov.cn/attachment/7/7817/7817578/10269376.pdf",
+      "guideSha": "f6c58b4d789a4cc83fbc893468272515f8ab01b5abfe5af272463273cf64412f",
+      "notice": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10364453.html"
+    },
+    "2026": {
+      "year": 2026,
+      "url": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908006.html",
+      "sha256": "c8548227c74af226660a608262cf5be144facd56781afc380e441567e9e7a2b1",
+      "fetchedAt": "2026-12-26T03:26:38.775Z",
+      "guide": "https://gzzk.gz.gov.cn/attachment/8/8027/8027351/10816553.pdf",
+      "guideSha": "eae5a876f75d1feb4bdcb2777bf6c3abca7ae920b2147ec8f41e69c0eb8834d5",
+      "notice": "https://gzzk.gz.gov.cn/zkzz/zkxx/lnfs/content/post_10908375.html"
+    }
+  },
+  "records": [
+    {
+      "year": 2021,
+      "page": 78,
+      "number": 4,
+      "name": "广州外国语学校（统一计划）",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 214,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": 22,
+      "total": 260,
+      "beds": 260,
+      "publishedName": "广州外国语学校",
+      "schoolId": "gz-39546db6ee78",
+      "control": 690,
+      "metric": "最低分",
+      "local": {
+        "score": 724,
+        "rank": 43
+      },
+      "migrant": {
+        "score": 720,
+        "rank": 107
+      },
+      "english": 100,
+      "image": 0
+    },
+    {
+      "year": 2021,
+      "page": 78,
+      "number": 1,
+      "name": "广州市美术中学（美术类）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 300,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 45,
+      "publishedName": "广州市美术中学（美术）",
+      "schoolId": null,
+      "control": 515,
+      "metric": "最低分",
+      "local": {
+        "score": 526,
+        "rank": 142
+      },
+      "migrant": {
+        "score": 549,
+        "rank": 212
+      },
+      "professional": "合格",
+      "image": 0
+    },
+    {
+      "year": 2021,
+      "page": 78,
+      "number": 2,
+      "name": "广州市美术中学（传媒）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 30,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 4,
+      "publishedName": "广州市美术中学（传媒）",
+      "schoolId": null,
+      "control": 515,
+      "metric": "最低分",
+      "local": {
+        "score": 523,
+        "rank": 93
+      },
+      "migrant": {
+        "score": 555,
+        "rank": 43
+      },
+      "professional": "合格",
+      "image": 0
+    },
+    {
+      "year": 2021,
+      "page": 78,
+      "number": 3,
+      "name": "广州市岭南画派纪念中学",
+      "category": "艺术类",
+      "scope": "老三区",
+      "seats": 60,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 9,
+      "publishedName": "广州市岭南画派纪念中学",
+      "schoolId": "gz-1a2a72244663",
+      "control": 515,
+      "metric": "最低分",
+      "local": {
+        "score": 525,
+        "rank": 135
+      },
+      "migrant": {
+        "score": 533,
+        "rank": 192
+      },
+      "professional": "60",
+      "image": 0
+    },
+    {
+      "year": 2021,
+      "page": 78,
+      "number": 5,
+      "name": "广州市广外附设外语学校",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 38,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": "不限",
+      "publishedName": "广州市广外附设外语学校",
+      "schoolId": "gz-125e76c3ce5a",
+      "control": 690,
+      "metric": "最低分",
+      "combined": {
+        "score": 703,
+        "rank": 155
+      },
+      "english": 100,
+      "image": 1
+    },
+    {
+      "year": 2021,
+      "page": 79,
+      "number": 1,
+      "name": "广东华侨中学（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 80,
+      "rule": "普通高中第三梯度投档控制线",
+      "publishedName": "广东华侨中学（港澳子弟班）",
+      "schoolId": "gz-2d5bcaab3eb7",
+      "control": 610,
+      "minimum": {
+        "score": 662,
+        "rank": 229
+      },
+      "image": 2
+    },
+    {
+      "year": 2021,
+      "page": 79,
+      "number": 2,
+      "name": "广州市培英中学（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 80,
+      "rule": "普通高中第三梯度投档控制线",
+      "publishedName": "广州市培英中学（港澳子弟班）",
+      "schoolId": "gz-fc15993bef13",
+      "control": 610,
+      "minimum": {
+        "score": 610,
+        "rank": 81
+      },
+      "image": 2
+    },
+    {
+      "year": 2022,
+      "page": 89,
+      "number": 3,
+      "name": "广州外国语学校（统一计划）",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 324,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": 34,
+      "total": 380,
+      "beds": 380,
+      "publishedName": "广州外国语学校（统一计划）",
+      "schoolId": "gz-39546db6ee78",
+      "control": 710,
+      "metric": "末位分",
+      "local": {
+        "score": 738,
+        "rank": 106
+      },
+      "migrant": {
+        "score": 734,
+        "rank": 17
+      },
+      "english": 100,
+      "image": 0
+    },
+    {
+      "year": 2022,
+      "page": 89,
+      "number": 1,
+      "name": "广州市美术中学（美术类）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 300,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 45,
+      "publishedName": "广州市美术中学（美术类）",
+      "schoolId": null,
+      "control": 545,
+      "metric": "末位分",
+      "local": {
+        "score": 565,
+        "rank": 226
+      },
+      "migrant": {
+        "score": 552,
+        "rank": 168
+      },
+      "professional": "120",
+      "image": 0
+    },
+    {
+      "year": 2022,
+      "page": 89,
+      "number": 2,
+      "name": "广州市美术中学（传媒）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 30,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 4,
+      "publishedName": "广州市美术中学（传媒）",
+      "schoolId": null,
+      "control": 545,
+      "metric": "末位分",
+      "local": {
+        "score": 546,
+        "rank": 213
+      },
+      "migrant": {
+        "score": 601,
+        "rank": 6
+      },
+      "professional": "60",
+      "image": 0
+    },
+    {
+      "year": 2022,
+      "page": 89,
+      "number": 4,
+      "name": "广州市南武中学（岭南画派纪念校区）",
+      "category": "艺术类",
+      "scope": "老三区",
+      "seats": 60,
+      "rule": "普通高中第三梯度投档控制线",
+      "migrantCeiling": 18,
+      "publishedName": "广州市南武中学（岭南画派纪念校区）",
+      "schoolId": "gz-c12b967bf504",
+      "control": 630,
+      "metric": "末位分",
+      "local": {
+        "score": 630,
+        "rank": 197
+      },
+      "migrant": {
+        "score": 635,
+        "rank": 256
+      },
+      "professional": "60",
+      "image": 0
+    },
+    {
+      "year": 2022,
+      "page": 89,
+      "number": 5,
+      "name": "广州市实验外语学校（原广外外校）",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 50,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": "不限",
+      "publishedName": "广州市实验外语学校（原广外外校）",
+      "schoolId": "gz-969009ff4d33",
+      "control": 710,
+      "metric": "末位分",
+      "combined": {
+        "score": 717,
+        "rank": 111
+      },
+      "english": 100,
+      "image": 0
+    },
+    {
+      "year": 2022,
+      "page": 90,
+      "number": 1,
+      "name": "广东华侨中学（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 130,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广东华侨中学（港澳子弟班）",
+      "schoolId": "gz-2d5bcaab3eb7",
+      "control": 545,
+      "minimum": {
+        "score": 691,
+        "rank": 135
+      },
+      "lastPosition": 1,
+      "last": {
+        "score": 691,
+        "rank": 135
+      },
+      "image": 1
+    },
+    {
+      "year": 2022,
+      "page": 90,
+      "number": 2,
+      "name": "广州市培英中学（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 100,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广州市培英中学（港澳子弟班）",
+      "schoolId": "gz-fc15993bef13",
+      "control": 545,
+      "minimum": {
+        "score": 659,
+        "rank": 406
+      },
+      "lastPosition": 1,
+      "last": {
+        "score": 659,
+        "rank": 406
+      },
+      "image": 1
+    },
+    {
+      "year": 2022,
+      "page": 90,
+      "number": 3,
+      "name": "广州市花都区邝维煜纪念中学（雅正校区）（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 100,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广州市花都区邝维煜纪念中学（雅正校区）（港澳子弟班）",
+      "schoolId": "gz-d3a78288b0fe",
+      "control": 545,
+      "minimum": {
+        "score": 620,
+        "rank": 105
+      },
+      "lastPosition": 1,
+      "last": {
+        "score": 620,
+        "rank": 105
+      },
+      "image": 1
+    },
+    {
+      "year": 2023,
+      "page": 80,
+      "number": 3,
+      "name": "广州外国语学校（统一计划）",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 342,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": 35,
+      "total": 400,
+      "beds": 400,
+      "publishedName": "广州外国语学校（统一计划）",
+      "schoolId": "gz-39546db6ee78",
+      "control": 715,
+      "metric": "末位分",
+      "local": {
+        "score": 741,
+        "rank": 105
+      },
+      "migrant": {
+        "score": 733,
+        "rank": 22
+      },
+      "english": 100
+    },
+    {
+      "year": 2023,
+      "page": 80,
+      "number": 1,
+      "name": "广州市艺术中学（原市美术中学）（美术类）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 300,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 45,
+      "publishedName": "广州市艺术中学（原市美术中学）（美术类）",
+      "schoolId": null,
+      "control": 545,
+      "metric": "末位分",
+      "local": {
+        "score": 563,
+        "rank": 225
+      },
+      "migrant": {
+        "score": 545,
+        "rank": 182
+      },
+      "professional": "120"
+    },
+    {
+      "year": 2023,
+      "page": 80,
+      "number": 2,
+      "name": "广州市艺术中学（原市美术中学）（传媒）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 30,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 4,
+      "publishedName": "广州市艺术中学（原市美术中学）（传媒）",
+      "schoolId": null,
+      "control": 545,
+      "metric": "末位分",
+      "local": {
+        "score": 545,
+        "rank": 248
+      },
+      "migrant": {
+        "score": 561,
+        "rank": 12
+      },
+      "professional": "60"
+    },
+    {
+      "year": 2023,
+      "page": 80,
+      "number": 4,
+      "name": "广州市南武中学（岭南画派纪念校区）",
+      "category": "艺术类",
+      "scope": "老三区",
+      "seats": 60,
+      "rule": "普通高中第四梯度投档控制线",
+      "migrantCeiling": 18,
+      "publishedName": "广州市南武中学（岭南画派纪念校区）",
+      "schoolId": "gz-c12b967bf504",
+      "control": 595,
+      "metric": "末位分",
+      "local": {
+        "score": 634,
+        "rank": 231
+      },
+      "migrant": {
+        "score": 596,
+        "rank": 202
+      },
+      "professional": "60"
+    },
+    {
+      "year": 2023,
+      "page": 80,
+      "number": 5,
+      "name": "广州市实验外语学校",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 70,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": "不限",
+      "publishedName": "广州市实验外语学校",
+      "schoolId": "gz-83679ddacea6",
+      "control": 715,
+      "metric": "末位分",
+      "combined": {
+        "score": 715,
+        "rank": 374
+      },
+      "english": 100
+    },
+    {
+      "year": 2023,
+      "page": 81,
+      "number": 1,
+      "name": "广东华侨中学（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 250,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广东华侨中学（港澳子弟班）",
+      "schoolId": "gz-2d5bcaab3eb7",
+      "control": 545,
+      "minimum": {
+        "score": 672,
+        "rank": 317
+      },
+      "lastPosition": 1,
+      "last": {
+        "score": 672,
+        "rank": 317
+      }
+    },
+    {
+      "year": 2023,
+      "page": 81,
+      "number": 2,
+      "name": "广州市培英中学（鹤洞校区）（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 200,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广州市培英中学（鹤洞校区）（港澳子弟班）",
+      "schoolId": "gz-d0679fc04427",
+      "control": 545,
+      "minimum": {
+        "score": 635,
+        "rank": 102
+      },
+      "lastPosition": 2,
+      "last": {
+        "score": 645,
+        "rank": 104
+      }
+    },
+    {
+      "year": 2023,
+      "page": 81,
+      "number": 3,
+      "name": "广州市花都区邝维煜纪念中学（雅正校区）（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 150,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广州市花都区邝维煜纪念中学（雅正校区）（港澳子弟班）",
+      "schoolId": "gz-d3a78288b0fe",
+      "control": 545,
+      "minimum": {
+        "score": 621,
+        "rank": 207
+      },
+      "lastPosition": 1,
+      "last": {
+        "score": 621,
+        "rank": 207
+      }
+    },
+    {
+      "year": 2024,
+      "page": 88,
+      "number": 4,
+      "name": "广州外国语学校（统一计划）",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 230,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": 46,
+      "total": 600,
+      "beds": 600,
+      "publishedName": "广州外国语学校（统一计划）",
+      "schoolId": "gz-39546db6ee78",
+      "control": 702,
+      "metric": "末位分",
+      "local": {
+        "score": 731,
+        "rank": 142
+      },
+      "migrant": {
+        "score": 731,
+        "rank": 36
+      },
+      "english": 100
+    },
+    {
+      "year": 2024,
+      "page": 88,
+      "number": 1,
+      "name": "广州市艺术中学（越秀校区）（美术类）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 300,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 45,
+      "publishedName": "广州市艺术中学（越秀校区）（美术类）",
+      "schoolId": null,
+      "control": 502,
+      "metric": "末位分",
+      "local": {
+        "score": 503,
+        "rank": 182
+      },
+      "migrant": {
+        "score": 507,
+        "rank": 102
+      },
+      "professional": "180"
+    },
+    {
+      "year": 2024,
+      "page": 88,
+      "number": 2,
+      "name": "广州市艺术中学（黄埔校区）（传媒）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 130,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 19,
+      "publishedName": "广州市艺术中学（黄埔校区）（传媒）",
+      "schoolId": null,
+      "control": 502,
+      "metric": "末位分",
+      "local": {
+        "score": 505,
+        "rank": 118
+      },
+      "migrant": {
+        "score": 519,
+        "rank": 190
+      },
+      "professional": "60"
+    },
+    {
+      "year": 2024,
+      "page": 88,
+      "number": 3,
+      "name": "广州市艺术中学（黄埔校区）（美术类）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 325,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 49,
+      "publishedName": "广州市艺术中学（黄埔校区）（美术类）",
+      "schoolId": null,
+      "control": 502,
+      "metric": "末位分",
+      "local": {
+        "score": 513,
+        "rank": 90
+      },
+      "migrant": {
+        "score": 521,
+        "rank": 200
+      },
+      "professional": "180"
+    },
+    {
+      "year": 2024,
+      "page": 88,
+      "number": 5,
+      "name": "广州市南武中学（岭南画派纪念校区）",
+      "category": "艺术类",
+      "scope": "老三区",
+      "seats": 80,
+      "rule": "普通高中第三梯度投档控制线",
+      "migrantCeiling": 24,
+      "publishedName": "广州市南武中学（岭南画派纪念校区）",
+      "schoolId": "gz-c12b967bf504",
+      "control": 622,
+      "metric": "末位分",
+      "local": {
+        "score": 631,
+        "rank": 160
+      },
+      "migrant": {
+        "score": 632,
+        "rank": 51
+      },
+      "professional": "60"
+    },
+    {
+      "year": 2024,
+      "page": 88,
+      "number": 6,
+      "name": "广州市实验外语学校",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 70,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": "不限",
+      "publishedName": "广州市实验外语学校",
+      "schoolId": "gz-83679ddacea6",
+      "control": 702,
+      "metric": "末位分",
+      "combined": {
+        "score": 702,
+        "rank": 263
+      },
+      "english": 100
+    },
+    {
+      "year": 2024,
+      "page": 89,
+      "number": 1,
+      "name": "广东华侨中学（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 250,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广东华侨中学（港澳子弟班）",
+      "schoolId": "gz-2d5bcaab3eb7",
+      "control": 502,
+      "minimum": {
+        "score": 662,
+        "rank": 134
+      },
+      "lastPosition": 1,
+      "last": {
+        "score": 662,
+        "rank": 134
+      }
+    },
+    {
+      "year": 2024,
+      "page": 89,
+      "number": 2,
+      "name": "广州市培英中学（鹤洞校区）（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 200,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广州市培英中学（鹤洞校区）（港澳子弟班）",
+      "schoolId": "gz-d0679fc04427",
+      "control": 502,
+      "minimum": {
+        "score": 622,
+        "rank": 384
+      },
+      "lastPosition": 2,
+      "last": {
+        "score": 630,
+        "rank": 44
+      }
+    },
+    {
+      "year": 2024,
+      "page": 89,
+      "number": 3,
+      "name": "广州市花都区邝维煜纪念中学（雅正校区）（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 150,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广州市花都区邝维煜纪念中学（雅正校区）（港澳子弟班）",
+      "schoolId": "gz-d3a78288b0fe",
+      "control": 502,
+      "minimum": {
+        "score": 590,
+        "rank": 137
+      },
+      "lastPosition": 1,
+      "last": {
+        "score": 590,
+        "rank": 137
+      }
+    },
+    {
+      "year": 2025,
+      "page": 84,
+      "number": 4,
+      "name": "广州外国语学校（统一计划）",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 261,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": 62,
+      "total": 720,
+      "beds": 720,
+      "publishedName": "广州外国语学校（统一计划）",
+      "schoolId": "gz-39546db6ee78",
+      "control": 707,
+      "metric": "末位分",
+      "local": {
+        "score": 733,
+        "rank": 275
+      },
+      "migrant": {
+        "score": 733,
+        "rank": 188
+      },
+      "english": 100
+    },
+    {
+      "year": 2025,
+      "page": 84,
+      "number": 1,
+      "name": "广州市艺术中学（越秀校区）（美术类）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 300,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 45,
+      "publishedName": "广州市艺术中学（越秀校区）（美术类）",
+      "schoolId": null,
+      "control": 487,
+      "metric": "末位分",
+      "local": {
+        "score": 488,
+        "rank": 19
+      },
+      "migrant": {
+        "score": 489,
+        "rank": 157
+      },
+      "professional": "合格"
+    },
+    {
+      "year": 2025,
+      "page": 84,
+      "number": 2,
+      "name": "广州市艺术中学（黄埔校区）（传媒）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 148,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 22,
+      "publishedName": "广州市艺术中学（黄埔校区）（传媒）",
+      "schoolId": null,
+      "control": 487,
+      "metric": "末位分",
+      "local": {
+        "score": 488,
+        "rank": 132
+      },
+      "migrant": {
+        "score": 488,
+        "rank": 40
+      },
+      "professional": "合格"
+    },
+    {
+      "year": 2025,
+      "page": 84,
+      "number": 3,
+      "name": "广州市艺术中学（黄埔校区）（美术类）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 325,
+      "rule": "普通高中录取最低控制线",
+      "migrantCeiling": 48,
+      "publishedName": "广州市艺术中学（黄埔校区）（美术类）",
+      "schoolId": null,
+      "control": 487,
+      "metric": "末位分",
+      "local": {
+        "score": 522,
+        "rank": 22
+      },
+      "migrant": {
+        "score": 550,
+        "rank": 27
+      },
+      "professional": "合格"
+    },
+    {
+      "year": 2025,
+      "page": 84,
+      "number": 5,
+      "name": "广州市南武中学（岭南画派纪念校区）",
+      "category": "艺术类",
+      "scope": "老三区",
+      "seats": 80,
+      "rule": "普通高中第三梯度投档控制线",
+      "migrantCeiling": 24,
+      "publishedName": "广州市南武中学（岭南画派纪念校区）",
+      "schoolId": "gz-c12b967bf504",
+      "control": 627,
+      "metric": "末位分",
+      "local": {
+        "score": 627,
+        "rank": 283
+      },
+      "migrant": {
+        "score": 667,
+        "rank": 22
+      },
+      "professional": "合格"
+    },
+    {
+      "year": 2025,
+      "page": 84,
+      "number": 6,
+      "name": "广州市实验外语学校",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 70,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": "不限",
+      "publishedName": "广州市实验外语学校",
+      "schoolId": "gz-83679ddacea6",
+      "control": 707,
+      "metric": "末位分",
+      "combined": {
+        "score": 707,
+        "rank": 255
+      },
+      "english": 100
+    },
+    {
+      "year": 2025,
+      "page": 85,
+      "number": 1,
+      "name": "广东华侨中学（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 250,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广东华侨中学（港澳子弟班）",
+      "schoolId": "gz-2d5bcaab3eb7",
+      "control": 487,
+      "minimum": {
+        "score": 661,
+        "rank": 294
+      },
+      "lastPosition": 1,
+      "last": {
+        "score": 661,
+        "rank": 294
+      }
+    },
+    {
+      "year": 2025,
+      "page": 85,
+      "number": 2,
+      "name": "广州市培英中学（鹤洞校区）（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 200,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广州市培英中学（鹤洞校区）（港澳子弟班）",
+      "schoolId": "gz-d0679fc04427",
+      "control": 487,
+      "minimum": {
+        "score": 627,
+        "rank": 302
+      },
+      "lastPosition": 2,
+      "last": {
+        "score": 639,
+        "rank": 318
+      }
+    },
+    {
+      "year": 2025,
+      "page": 85,
+      "number": 3,
+      "name": "广州市花都区邝维煜纪念中学（雅正校区）（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 150,
+      "rule": "普通高中录取最低控制线",
+      "publishedName": "广州市花都区邝维煜纪念中学（雅正校区）（港澳子弟班）",
+      "schoolId": "gz-d3a78288b0fe",
+      "control": 487,
+      "minimum": {
+        "score": 587,
+        "rank": 310
+      },
+      "lastPosition": 2,
+      "last": {
+        "score": 626,
+        "rank": 369
+      }
+    },
+    {
+      "year": 2026,
+      "page": 58,
+      "number": 7,
+      "name": "广州外国语学校（统一计划）",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 273,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": 65,
+      "total": 760,
+      "beds": 760,
+      "publishedName": "广州外国语学校（统一计划）",
+      "schoolId": "gz-39546db6ee78",
+      "control": 712,
+      "metric": "末位分",
+      "local": {
+        "score": 731,
+        "rank": 118
+      },
+      "migrant": {
+        "score": 731,
+        "rank": 16
+      },
+      "english": 100
+    },
+    {
+      "year": 2026,
+      "page": 58,
+      "number": 1,
+      "name": "广州市艺术中学（越秀校区）（美术）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 324,
+      "rule": "公办普通高中录取最低控制线",
+      "migrantCeiling": 38,
+      "publishedName": "广州市艺术中学（越秀校区）（美术）",
+      "schoolId": null,
+      "control": 492,
+      "metric": "末位分",
+      "local": {
+        "score": 492,
+        "rank": 112
+      },
+      "migrant": {
+        "score": 492,
+        "rank": 32
+      },
+      "professional": "合格"
+    },
+    {
+      "year": 2026,
+      "page": 58,
+      "number": 4,
+      "name": "广州市艺术中学（黄埔校区）（音乐）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 60,
+      "rule": "公办普通高中录取最低控制线",
+      "migrantCeiling": 7,
+      "publishedName": "广州市艺术中学（黄埔校区）（音乐）",
+      "schoolId": null,
+      "control": 492,
+      "metric": "末位分",
+      "local": {
+        "score": 493,
+        "rank": 4
+      },
+      "migrant": {
+        "score": 504,
+        "rank": 93
+      },
+      "professional": "合格"
+    },
+    {
+      "year": 2026,
+      "page": 58,
+      "number": 2,
+      "name": "广州市艺术中学（黄埔校区）（美术）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 328,
+      "rule": "公办普通高中录取最低控制线",
+      "migrantCeiling": 39,
+      "publishedName": "广州市艺术中学（黄埔校区）（美术）",
+      "schoolId": null,
+      "control": 492,
+      "metric": "末位分",
+      "local": {
+        "score": 492,
+        "rank": 244
+      },
+      "migrant": {
+        "score": 514,
+        "rank": 195
+      },
+      "professional": "合格"
+    },
+    {
+      "year": 2026,
+      "page": 58,
+      "number": 3,
+      "name": "广州市艺术中学（黄埔校区）（书法）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 25,
+      "rule": "公办普通高中录取最低控制线",
+      "migrantCeiling": 3,
+      "publishedName": "广州市艺术中学（黄埔校区）（书法）",
+      "schoolId": null,
+      "control": 492,
+      "metric": "末位分",
+      "local": {
+        "score": 542,
+        "rank": 50
+      },
+      "migrant": {
+        "score": 563,
+        "rank": 144
+      },
+      "professional": "合格"
+    },
+    {
+      "year": 2026,
+      "page": 58,
+      "number": 5,
+      "name": "广州市艺术中学（黄埔校区）（舞蹈）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 30,
+      "rule": "公办普通高中录取最低控制线",
+      "migrantCeiling": 4,
+      "publishedName": "广州市艺术中学（黄埔校区）（舞蹈）",
+      "schoolId": null,
+      "control": 492,
+      "metric": "末位分",
+      "local": {
+        "score": 499,
+        "rank": 275
+      },
+      "migrant": {
+        "score": 494,
+        "rank": 148
+      },
+      "professional": "合格"
+    },
+    {
+      "year": 2026,
+      "page": 58,
+      "number": 6,
+      "name": "广州市艺术中学（黄埔校区）（播音主持）",
+      "category": "艺术类",
+      "scope": "全市",
+      "seats": 30,
+      "rule": "公办普通高中录取最低控制线",
+      "migrantCeiling": 3,
+      "publishedName": "广州市艺术中学（黄埔校区）（播音主持）",
+      "schoolId": null,
+      "control": 492,
+      "metric": "末位分",
+      "local": {
+        "score": 500,
+        "rank": 42
+      },
+      "migrant": {
+        "score": 573,
+        "rank": 79
+      },
+      "professional": "合格"
+    },
+    {
+      "year": 2026,
+      "page": 58,
+      "number": 8,
+      "name": "广州市南武中学（岭南画派纪念校区）",
+      "category": "艺术类",
+      "scope": "老三区",
+      "seats": 80,
+      "rule": "普通高中第四梯度投档控制线",
+      "migrantCeiling": 24,
+      "publishedName": "广州市南武中学（岭南画派纪念校区）",
+      "schoolId": "gz-c12b967bf504",
+      "control": 592,
+      "metric": "末位分",
+      "local": {
+        "score": 592,
+        "rank": 222
+      },
+      "migrant": {
+        "score": 607,
+        "rank": 431
+      },
+      "professional": "合格"
+    },
+    {
+      "year": 2026,
+      "page": 58,
+      "number": 9,
+      "name": "广州市实验外语学校",
+      "category": "外语类",
+      "scope": "全市",
+      "seats": 72,
+      "rule": "普通高中第一梯度投档控制线",
+      "migrantCeiling": "不限",
+      "publishedName": "广州市实验外语学校",
+      "schoolId": "gz-83679ddacea6",
+      "control": 712,
+      "metric": "末位分",
+      "combined": {
+        "score": 712,
+        "rank": 406
+      },
+      "english": 100
+    },
+    {
+      "year": 2026,
+      "page": 59,
+      "number": 1,
+      "name": "广东华侨中学（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 310,
+      "rule": "公办普通高中录取最低控制线",
+      "publishedName": "广东华侨中学（港澳子弟班）",
+      "schoolId": "gz-2d5bcaab3eb7",
+      "control": 492,
+      "minimum": {
+        "score": 664,
+        "rank": 485
+      },
+      "lastPosition": 1,
+      "last": {
+        "score": 664,
+        "rank": 485
+      }
+    },
+    {
+      "year": 2026,
+      "page": 59,
+      "number": 2,
+      "name": "广州市培英中学（鹤洞校区）（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 250,
+      "rule": "公办普通高中录取最低控制线",
+      "publishedName": "广州市培英中学（鹤洞校区）（港澳子弟班）",
+      "schoolId": "gz-d0679fc04427",
+      "control": 492,
+      "minimum": {
+        "score": 627,
+        "rank": 150
+      },
+      "lastPosition": 1,
+      "last": {
+        "score": 627,
+        "rank": 150
+      }
+    },
+    {
+      "year": 2026,
+      "page": 59,
+      "number": 3,
+      "name": "广州市花都区邝维煜纪念中学（校本部）（港澳子弟班）",
+      "category": "港澳子弟班",
+      "scope": "全市",
+      "seats": 160,
+      "rule": "公办普通高中录取最低控制线",
+      "publishedName": "广州市花都区邝维煜纪念中学（校本部）（港澳子弟班）",
+      "schoolId": "gz-b9a746e81797",
+      "control": 492,
+      "minimum": {
+        "score": 599,
+        "rank": 89
+      },
+      "lastPosition": 1,
+      "last": {
+        "score": 599,
+        "rank": 89
+      }
+    }
+  ]
+}
