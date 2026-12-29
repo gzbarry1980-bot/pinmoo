@@ -8,6 +8,7 @@ import { insightAuthor, insightClusters, insights } from '../src/data/insights.j
 import { nginxEvents } from './event-schema.mjs';
 import { practicalResources, resourceLibrary } from '../src/data/practical-resources.js';
 import { identityAssets } from './sync-site-identity.mjs';
+import { buildDiagnosis, diagnosisUrls } from './build-diagnosis.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
@@ -283,7 +284,7 @@ for (const filename of ['llms.txt', 'llms-full.txt']) {
   if (!content.includes(resourceLibrary.path)) await fs.writeFile(target, content.trimEnd() + '\n\n## Practical operating resources\n- [' + resourceLibrary.title + '](' + SITE.primaryDomain + resourceLibrary.path + '): ' + resourceLibrary.description + '\n', 'utf8');
 }
 const dataFiles = (await fs.readdir(path.join(root, 'src/data'))).filter(name => name.endsWith('.js')).sort().map(name => 'src/data/' + name);
-const versionFiles = ['src/styles.css', 'src/experience.css', 'src/polish-hero.css', 'src/site-runtime.js', 'src/static-main.js', 'src/components/geo-experience.js', 'src/components/consulting-upgrade.js', 'src/components/page-visual.js', 'src/components/case-deliverable.js', 'src/components/copy-text.js', ...dataFiles];
+const versionFiles = ['src/styles.css', 'src/experience.css', 'src/polish-hero.css', 'src/site-runtime.js', 'src/static-main.js', 'src/components/geo-experience.js', 'src/components/consulting-upgrade.js', 'src/components/insight-index.js', 'src/components/page-visual.js', 'src/components/case-deliverable.js', 'src/components/copy-text.js', ...dataFiles];
 const versionHash = createHash('sha256');
 for (const file of versionFiles) versionHash.update(file).update(await fs.readFile(path.join(root, file)));
 const assetVersion = versionHash.digest('hex').slice(0, 10);
@@ -316,10 +317,12 @@ function sitemapUrl(loc, lastmod, image) {
   return '  <url>\n    <loc>' + escapeXml(loc) + '</loc>' + imageBlock + '\n    <lastmod>' + escapeXml(lastmod) + '</lastmod>\n  </url>';
 }
 
+await buildDiagnosis(path.join(dist, 'diagnosis') + path.sep, true);
 const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
   buildRoutes
     .filter((meta) => meta.sitemap !== false && meta.indexable !== false && !meta.duplicate)
     .map((meta) => sitemapUrl(metaTagsForRoute(meta).canonical, meta.updated || '2026-07-10', imageForRoute(meta)))
+    .concat(diagnosisUrls.map(url => sitemapUrl(url, '2026-12-23')))
     .join('\n') +
   '\n</urlset>\n';
 await fs.writeFile(path.join(dist, 'sitemap.xml'), sitemap, 'utf8');

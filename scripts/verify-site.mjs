@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { metaTagsForRoute, routeMeta } from '../src/data/seo.js';
 import { SITE, HOME_COOPERATION_FAQS } from '../src/data/site.js';
 import { insightClusters, insights } from '../src/data/insights.js';
+import { diagnosisUrls } from './build-diagnosis.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
@@ -68,7 +69,8 @@ for (const meta of buildableMeta) {
   if (meta.indexable !== false && (robots.includes('noindex') || robots.includes('nofollow'))) fail(`${meta.file}: 可索引页包含 noindex/nofollow`);
 
   if (meta.path === '/' && meta.lang !== 'en') {
-    if (!html.includes('<title>品沐咨询｜品牌电商增长顾问｜广州电商咨询与GEO服务</title>')) fail('首页 title 未覆盖品牌电商增长与 GEO 服务');
+    if (!html.includes('<title>品沐咨询｜广州电商咨询顾问、品牌运营陪跑与 GEO 服务</title>')) fail('首页 title 未覆盖广州电商咨询、运营陪跑与 GEO 服务');
+    if (!html.includes('href="/services/brand-growth-consultant/"')) fail('首页缺少广州电商顾问服务链接');
     if (!html.includes('免费领取品牌 GEO 基础报告') || !html.includes('data-event="report_open"')) fail('首页缺少品牌 GEO 免费报告主 CTA');
     if (!html.includes('品牌GEO报告')) fail('首页缺少微信备注口令');
     if (!html.includes('报告结构示意，不代表客户结果')) fail('首页报告展示缺少示意声明');
@@ -128,7 +130,11 @@ const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) =>
 const pageUrls = sitemapUrls.filter((url) => !url.includes('/assets/'));
 const expectedSitemapUrls = routeMeta
   .filter((meta) => meta.sitemap !== false && meta.indexable !== false && !meta.duplicate)
-  .map((meta) => metaTagsForRoute(meta).canonical);
+  .map((meta) => metaTagsForRoute(meta).canonical).concat(diagnosisUrls);
+for (const url of diagnosisUrls) {
+  const html = await fs.readFile(path.join(dist, new URL(url).pathname, 'index.html'), 'utf8');
+  if (!pageUrls.includes(url) || !html.includes('rel="canonical" href="'+url+'"') || html.includes('noindex')) fail('诊断页索引不正确: '+url);
+}
 if (new Set(pageUrls).size !== pageUrls.length) fail('sitemap 包含重复 URL');
 if (pageUrls.length !== expectedSitemapUrls.length) fail(`sitemap 页面数不正确: ${pageUrls.length}/${expectedSitemapUrls.length}`);
 for (const url of pageUrls) {

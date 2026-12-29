@@ -15,15 +15,32 @@ const ogUrl = ORIGIN + SITE.ogImage;
 const phone = '+86-' + SITE.phone;
 const contentDate = '2026-07-10';
 
+function listingMeta({ path, topic, page }) {
+  const category = insightClusters.find(cluster => cluster.id === topic);
+  const group = category ? category.title + '洞察' : '经营洞察';
+  const cards = indexArticles(topic).slice((page - 1) * INSIGHT_PAGE_SIZE, page * INSIGHT_PAGE_SIZE);
+  const latest = cards.map(article => article.updated).sort().at(-1);
+  const title = topic === 'decision' && page === 1
+    ? '电商顾问、陪跑与代运营如何选择｜品沐咨询服务选择指南'
+    : group + '｜第' + page + '页｜品沐咨询';
+  return {
+    path, file: path.slice(1) + 'index.html', title,
+    description: `品沐咨询${group}第${page}页：${cards.slice(0, 3).map(article => article.shortTitle).join('；')}。`,
+    name: group, insightIndex: true, indexTopic: topic, indexPage: page,
+    updated: topic === 'decision' && page === 1 ? '2026-12-24' : latest,
+    priority: '0.6', changefreq: 'weekly'
+  };
+}
+
 export const routeMeta = [
   {
     path: '/',
     file: 'index.html',
-    title: '品沐咨询｜品牌电商增长顾问｜广州电商咨询与GEO服务',
-    description: '品沐咨询为消费品牌提供电商战略诊断、运营陪跑、商品页面优化、内容投放、数据复盘、会员复购、AI经营工具与GEO服务，帮助品牌从被发现走向成交和持续增长。',
+    title: '品沐咨询｜广州电商咨询顾问、品牌运营陪跑与 GEO 服务',
+    description: '品沐咨询位于广州越秀，为消费品牌提供天猫、京东等平台的经营诊断与运营陪跑。从商品转化、投放和退款到品牌 GEO，查看匿名案例，免费自测店铺或预约顾问。',
     keywords: ['广州电商咨询公司', '品牌电商增长顾问', '电商战略诊断', '运营陪跑', '天猫店铺诊断', '商品页面优化', '投放复盘', '品牌GEO优化', 'AI经营周报'],
     name: '首页',
-    updated: '2026-10-13',
+    updated: '2026-12-28',
     priority: '1.0',
     changefreq: 'weekly'
   },
@@ -45,7 +62,7 @@ export const routeMeta = [
     title: '品牌电商增长咨询服务｜战略诊断、运营陪跑与GEO｜品沐咨询',
     description: '品沐咨询提供电商战略诊断、平台运营陪跑、商品与页面优化、内容种草、投放数据复盘、会员私域、AI工具与GEO服务，明确工作范围与交付成果。',
     name: '服务介绍',
-    updated: '2026-10-13',
+    updated: '2026-12-24',
     priority: '0.9',
     changefreq: 'monthly'
   },
@@ -74,7 +91,7 @@ export const routeMeta = [
   {
     path: resourceLibrary.path,
     file: 'resources/operating-templates/index.html',
-    title: '电商经营实用资料｜周会、退款、投放与GEO自查表｜品沐咨询',
+    title: '电商顾问面谈比选表、周会与退款排查模板下载｜品沐咨询',
     description: resourceLibrary.description,
     name: resourceLibrary.title,
     templateLibrary: true,
@@ -90,17 +107,11 @@ export const routeMeta = [
     name: '经营洞察',
     keywords: ['电商咨询怎么选', '电商顾问靠谱吗', '店铺诊断', '运营陪跑', '店铺转化率', '经营周报', '退款治理', '投放ROI复盘', 'AI经营周报', 'GEO ROI'],
     insightIndex: true,
-    updated: '2026-10-13',
+    updated: '2026-12-24',
     priority: '0.85',
     changefreq: 'weekly'
   },
-  ...insightIndexRoutes.filter(item => item.path !== '/insights/').map(item => ({
-    path: item.path, file: item.path.slice(1) + 'index.html',
-    title: (item.topic === 'all' ? '经营洞察' : insightClusters.find(cluster => cluster.id === item.topic).title + '洞察') + '｜第' + item.page + '页｜品沐咨询',
-    description: '按问题查阅品沐咨询的电商经营、商品转化、品牌搜索与GEO文章。',
-    name: '经营洞察', insightIndex: true, indexTopic: item.topic, indexPage: item.page,
-    updated: '2026-10-24', priority: '0.6', changefreq: 'weekly'
-  })),
+  ...insightIndexRoutes.filter(item => item.path !== '/insights/').map(listingMeta),
   ...insights.map((article) => ({
     path: '/insights/' + article.slug + '/',
     file: 'insights/' + article.slug + '/index.html',
@@ -127,9 +138,9 @@ export const routeMeta = [
     path: '/about/',
     file: 'about/index.html',
     title: '关于品沐咨询｜鲍俊文 沐风｜广州品沐咨询有限公司',
-    description: SITE.positioning,
+    description: `${SITE.company}旗下的品沐咨询由${SITE.principal.displayName}主理，办公在广州越秀区中华国际广场。了解顾问团队如何与品牌配合开展经营诊断、天猫京东运营陪跑和专项复盘。`,
     name: '关于品沐',
-    updated: '2026-10-13',
+    updated: '2026-12-24',
     priority: '0.8',
     changefreq: 'monthly'
   },
@@ -195,10 +206,10 @@ routeMeta.push(
   {
     path: '/en/services/',
     file: 'en/services/index.html',
-    title: 'Services | PINMOO Consulting',
-    description: 'PINMOO provides China e-commerce diagnosis, strategy, operation coaching and review across platform selection, product mix, content seeding, page conversion, ads, livestream and membership growth.',
+    title: 'E-commerce Consulting in Guangzhou | Tmall and JD | PINMOO',
+    description: 'Work with a Guangzhou e-commerce consultant to review Tmall and JD store performance, advertising and refunds. See deliverables and how we work with your team or agency.',
     name: 'Services',
-    updated: '2026-10-13',
+    updated: '2026-12-24',
     priority: '0.9',
     changefreq: 'monthly',
     lang: 'en',
@@ -220,9 +231,9 @@ routeMeta.push(
     path: '/en/about/',
     file: 'en/about/index.html',
     title: 'About PINMOO Consulting | Guangzhou Pinmoo Consulting Co., Ltd.',
-    description: 'Learn about Guangzhou Pinmoo Consulting Co., Ltd. and its practical China e-commerce consulting services across strategy diagnosis, operation coaching, store diagnosis, page optimization, content seeding and data review.',
+    description: 'Meet PINMOO principal Bao Junwen and learn how our Guangzhou team works with consumer brands on e-commerce in China, online or in person by appointment.',
     name: 'About',
-    updated: '2026-10-13',
+    updated: '2026-12-24',
     priority: '0.8',
     changefreq: 'monthly',
     lang: 'en',
@@ -445,10 +456,10 @@ function websiteNode() {
 function breadcrumbNode(meta) {
   const homeName = meta.lang === 'en' ? 'Home' : '首页';
   const caseName = meta.lang === 'en' ? 'Case Studies' : '项目经验';
-  const casePath = meta.lang === 'en' && !meta.international ? '/en/cases/' : '/cases/';
+  const casePath = meta.lang === 'en' && SITE.domain === SITE.primaryDomain ? '/en/cases/' : '/cases/';
   const serviceName = meta.lang === 'en' ? 'Services' : '服务介绍';
-  const servicePath = meta.lang === 'en' && !meta.international ? '/en/services/' : '/services/';
-  const items = [{ '@type': 'ListItem', position: 1, name: homeName, item: meta.lang === 'en' && !meta.international ? absolute('/en/') : ORIGIN + '/' }];
+  const servicePath = meta.lang === 'en' && SITE.domain === SITE.primaryDomain ? '/en/services/' : '/services/';
+  const items = [{ '@type': 'ListItem', position: 1, name: homeName, item: meta.lang === 'en' && SITE.domain === SITE.primaryDomain ? absolute('/en/') : ORIGIN + '/' }];
   if (meta.path !== '/') {
     if (meta.path.startsWith('/cases/') && meta.path !== '/cases/') {
       items.push({ '@type': 'ListItem', position: 2, name: caseName, item: absolute(casePath) });
@@ -500,24 +511,27 @@ function leadServiceNode(meta) {
     '@type': 'Service',
     '@id': absolute(meta.path) + '#service',
     name: leadPage.title,
-    serviceType: parent?.title || leadPage.title,
+    serviceType: leadPage.guide ? leadPage.title : parent?.title || leadPage.title,
     category: parent?.title,
     description: leadPage.metaDescription || meta.description,
-    abstract: leadPage.directAnswer,
     url: absolute(meta.path),
     provider: { '@id': ORIGIN + '/#organization' },
-    areaServed: ['中国'],
+    areaServed: leadPage.guide ? [SITE.addressLocality, '中国'] : ['中国'],
+    ...(leadPage.guide ? {
+      serviceOutput: leadPage.deliverables.map(name => ({ '@type': 'CreativeWork', name })),
+      mainEntityOfPage: { '@id': absolute(meta.path) + '#webpage' }
+    } : {}),
     audience: [
       { '@type': 'BusinessAudience', name: '品牌方' },
       { '@type': 'BusinessAudience', name: '电商运营服务商' },
       { '@type': 'BusinessAudience', name: '电商运营负责人' }
     ],
     keywords: leadPage.searchIntent.join(', '),
-    isPartOf: parent ? { '@id': ORIGIN + '/services/#' + parent.id } : { '@id': ORIGIN + '/#website' },
+    ...(parent ? { isRelatedTo: { '@id': ORIGIN + '/services/#' + parent.id } } : {}),
     potentialAction: {
       '@type': 'CommunicateAction',
-      name: meta.lang === 'en' ? 'Book a diagnosis' : '预约基础诊断',
-      target: absolute('/contact/')
+      name: meta.lang === 'en' ? 'Book a diagnosis' : leadPage.guide ? '微信咨询顾问' : '预约基础诊断',
+      target: absolute(meta.lang === 'en' ? '/en/contact/' : '/contact/')
     }
   };
 }
@@ -647,9 +661,9 @@ function personNode(meta) {
   return {
     '@type': 'Person',
     '@id': ORIGIN + '/about/#mufeng',
-    name: '鲍俊文',
-    alternateName: ['沐风', 'BarryBao'],
-    jobTitle: '品沐咨询主理人',
+    name: SITE.principal.name,
+    alternateName: SITE.principal.aliases,
+    jobTitle: SITE.principal.title,
     image: ORIGIN + '/assets/mufeng-profile.jpg',
     worksFor: { '@id': ORIGIN + '/#organization' },
     description: '鲍俊文，公开别名沐风、BarryBao，主理品沐咨询，面向消费品牌提供电商经营诊断、运营陪跑、页面优化、投放复盘和AI经营工具服务。',
@@ -786,7 +800,15 @@ function webPageNode(meta) {
     keywords: routeKeywords(meta)
   };
   if (meta.aiTool) node.mainEntity = { '@id': absolute(meta.path) + '#software' };
-  if (meta.leadSlug) node.mainEntity = { '@id': absolute(meta.path) + '#service' };
+  if (meta.leadSlug) {
+    node.mainEntity = { '@id': absolute(meta.path) + '#service' };
+    const page = leadPageForMeta(meta);
+    if (page?.directAnswer) node.abstract = page.directAnswer;
+    if (page?.guide) {
+      node.relatedLink = page.guide.reading.map(([, href]) => absolute(href));
+      node.mentions = [{ '@id': ORIGIN + '/about/#mufeng' }, ...page.guide.cases.map(slug => ({ '@id': absolute('/cases/' + slug + '/') + '#article' }))];
+    }
+  }
   if (meta.caseSlug) node.mainEntity = { '@id': absolute(meta.path) + '#article' };
   if (insight) node.mainEntity = { '@id': absolute(meta.path) + '#article' };
   if (resourcePage) {

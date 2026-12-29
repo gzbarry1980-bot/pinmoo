@@ -427,14 +427,23 @@
       ]
     },
     {
-      "name": "天猫京东运营顾问",
+      "name": "广州电商陪跑",
       "url": "https://pinmooconsulting.com/services/tmall-jd-consultant/",
       "keywords": [
+        "广州电商陪跑",
+        "广州电商运营顾问",
         "天猫运营顾问",
-        "京东运营顾问",
-        "平台运营陪跑",
-        "电商运营顾问"
-      ]
+        "京东运营顾问"
+      ],
+      "description": "电商陪跑适合有人执行、但经营动作缺少复查的品牌。品沐咨询协助天猫、京东团队定优先级、核对数据并跟进结果，店长负责安排执行，库存和预算由品牌授权人决定。",
+      "updated": "2026-12-24",
+      "deliverables": [
+        "月度运营计划与优先事项",
+        "周会行动表与负责人",
+        "活动前后对照记录",
+        "下周期建议与未决问题"
+      ],
+      "resource": "https://pinmooconsulting.com/resources/operating-templates/#weekly-review"
     },
     {
       "name": "抖音小红书内容种草",
@@ -457,14 +466,23 @@
       ]
     },
     {
-      "name": "品牌增长顾问",
+      "name": "广州电商顾问",
       "url": "https://pinmooconsulting.com/services/brand-growth-consultant/",
       "keywords": [
+        "广州电商顾问",
+        "广州电商咨询顾问",
         "品牌增长顾问",
-        "电商增长顾问",
-        "运营陪跑",
-        "品牌电商增长"
-      ]
+        "电商经营诊断"
+      ],
+      "description": "广州品沐咨询有限公司由鲍俊文（沐风）主理，为消费品牌提供电商顾问服务。如果已有团队，但不确定先改什么，可以先做一次经营诊断；需要持续跟进执行和复盘，再考虑运营陪跑。",
+      "updated": "2026-12-24",
+      "deliverables": [
+        "经营问题与资料缺口清单",
+        "商品与预算优先级建议",
+        "执行分工和复查日期",
+        "阶段复盘记录（陪跑）"
+      ],
+      "resource": "https://pinmooconsulting.com/resources/operating-templates/#advisor-brief"
     },
     {
       "name": "GEO 生成式引擎优化",
@@ -517,10 +535,19 @@
       "url": "https://pinmooconsulting.com/services/tmall-refund-rate-analysis/",
       "keywords": [
         "天猫退款率分析",
-        "店铺退款率高怎么办",
+        "女装退货率高怎么办",
         "商品退款治理",
-        "退款金额高于成交"
-      ]
+        "同批订单退款率"
+      ],
+      "description": "本期发生的退款用于看售后压力；判断一款货是否卖得更好，要把退款还原到原支付订单，按同一观察时长比较。广州品沐咨询会把高风险 SKU 对应到商品、页面、客服或履约，分别提出复查动作。",
+      "updated": "2026-12-24",
+      "deliverables": [
+        "退款原因与原订单归属表",
+        "高风险 SKU 及待核查证据",
+        "页面与客服修改清单",
+        "周度复盘记录与观察截止日"
+      ],
+      "resource": "https://pinmooconsulting.com/resources/operating-templates/#refund-review"
     },
     {
       "name": "电商投放 ROI 复盘",

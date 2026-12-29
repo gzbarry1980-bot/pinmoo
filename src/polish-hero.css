@@ -240,7 +240,7 @@ body.modal-open {
   animation: studio-polish-enter 280ms 80ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-.studio-hero.studio-hero-polished .hero-wechat-cta {
+.studio-hero.studio-hero-polished :is(.hero-wechat-cta,.hero-diagnosis-cta) {
   min-height: 48px;
   padding: 0 26px;
   border-radius: 999px;
@@ -253,10 +253,11 @@ body.modal-open {
   transition: background-color 160ms ease, transform 120ms ease, box-shadow 160ms ease;
 }
 
-.studio-hero.studio-hero-polished .hero-wechat-cta:active {
+.studio-hero.studio-hero-polished :is(.hero-wechat-cta,.hero-diagnosis-cta):active {
   transform: scale(0.98);
 }
 
+.studio-hero.studio-hero-polished .hero-diagnosis-cta + .hero-wechat-cta,
 .studio-hero.studio-hero-polished .hero-report-cta {
   min-height: 48px;
   padding: 0 22px;
@@ -276,11 +277,12 @@ body.modal-open {
 }
 
 @media (hover: hover) {
-  .studio-hero.studio-hero-polished .hero-wechat-cta:hover {
+  .studio-hero.studio-hero-polished :is(.hero-wechat-cta,.hero-diagnosis-cta):hover {
     background: #d83d37;
     transform: translateY(-1px);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 14px 28px rgba(198, 53, 47, 0.42);
   }
+  .studio-hero.studio-hero-polished .hero-diagnosis-cta + .hero-wechat-cta:hover,
   .studio-hero.studio-hero-polished .hero-report-cta:hover {
     background: rgba(255, 255, 255, 0.18);
     border-color: rgba(255, 255, 255, 0.62);
@@ -1655,7 +1657,19 @@ body:has(.studio-hero) .geo-process-grid article {
 }
 
 /* 4. Responsive Tablet & Mobile Polish */
-@media (max-width: 1100px) {
+.site-header nav a[href="/diagnosis/"] {
+  color: #b8322e;
+  font-weight: 700;
+}
+
+/* Show the second WeChat button only when it fits beside the reading column. */
+@media (max-width: 1679px) {
+  .floating-contact {
+    display: none;
+  }
+}
+
+@media (max-width: 1279px) {
   .site-header .header-shell {
     grid-template-columns: 184px minmax(0, 1fr) auto;
     gap: 10px;
@@ -1667,12 +1681,27 @@ body:has(.studio-hero) .geo-process-grid article {
     padding: 8px 8px;
     font-size: 14px;
   }
+}
+
+@media (min-width: 1051px) and (max-width: 1139px) {
+  .site-header .logo-frame-header {
+    width: 174px;
+  }
+  .site-header .desktop-nav {
+    gap: 4px;
+  }
+  .site-header .desktop-nav a {
+    padding-inline: 5px;
+  }
+}
+
+@media (max-width: 1200px) {
   .home-facts-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 1050px) {
   .site-header {
     top: 10px;
     width: calc(100% - 24px);
@@ -1681,11 +1710,13 @@ body:has(.studio-hero) .geo-process-grid article {
   .site-header .header-shell {
     height: 54px;
     width: calc(100% - 24px);
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) auto auto;
   }
-  .site-header .desktop-nav,
-  .site-header .header-actions {
+  .site-header .desktop-nav {
     display: none;
+  }
+  .site-header .header-actions {
+    display: flex;
   }
   .site-header .mobile-menu-btn {
     display: inline-flex;
@@ -1703,6 +1734,8 @@ body:has(.studio-hero) .geo-process-grid article {
   }
   .site-header .mobile-nav-panel.open {
     display: block;
+    max-height: calc(100dvh - 80px);
+    overflow-y: auto;
   }
   .site-header .mobile-nav-panel nav {
     display: grid;
@@ -1721,6 +1754,18 @@ body:has(.studio-hero) .geo-process-grid article {
     border-radius: 14px;
     background: #c6352f;
     color: #fff;
+  }
+}
+
+@media (max-width: 767px) {
+  html {
+    scroll-padding-bottom: calc(72px + env(safe-area-inset-bottom));
+  }
+  .site-header .header-shell {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .site-header .header-actions {
+    display: none;
   }
   .studio-hero.studio-hero-polished .studio-backdrop {
     object-position: 56% center;
@@ -1756,6 +1801,18 @@ body:has(.studio-hero) .geo-process-grid article {
     align-items: stretch;
     gap: 10px;
   }
+  .studio-hero.studio-hero-polished .geo-hero-actions:has(.hero-diagnosis-cta) {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+  }
+  .studio-hero.studio-hero-polished .hero-diagnosis-cta {
+    grid-column: 1 / -1;
+    justify-content: center;
+  }
+  .studio-hero.studio-hero-polished .hero-diagnosis-cta ~ .btn {
+    padding: 0 6px;
+    font-size: 14px;
+  }
   .studio-hero.studio-hero-polished .hero-wechat-cta,
   .studio-hero.studio-hero-polished .hero-report-cta {
     width: 100%;
@@ -1784,9 +1841,6 @@ body:has(.studio-hero) .geo-process-grid article {
   }
   .wechat-modal-qr {
     width: 168px;
-  }
-  .floating-contact {
-    display: none;
   }
   .mobile-consult {
     position: fixed;
@@ -1938,4 +1992,57 @@ body:has(.studio-hero) .geo-process-grid article {
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* Annual planning game on the Chinese homepage. */
+.home-life-entry {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) auto;
+  grid-template-areas: "mark title action" "mark text action";
+  gap: 7px 20px;
+  align-items: center;
+  margin-top: 18px;
+  padding: 24px 28px;
+  border: 1px solid #e7dac2;
+  border-radius: 14px;
+  background: radial-gradient(#daba7e2b .8px,transparent .9px) 0 0/6px 6px,linear-gradient(100deg,#fffaf1,#fff3db);
+  text-decoration: none;
+  text-align: left;
+  color: #1b2432;
+  scroll-margin-top: 116px;
+}
+.home-life-entry:hover, .home-life-entry:focus-visible { border-color: #c27547; text-decoration: none; }
+.home-life-entry:focus-visible { outline: 3px solid #1e3a5f; outline-offset: 4px; }
+.home-life-mark { grid-area: mark; }
+.home-life-copy { grid-area: title; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; }
+.home-life-entry h3 { color: #221e19; margin: 0; font-size: 23px; line-height: 1.35; }
+.home-life-copy span { font-size: 14px; font-weight: 600; color: #91401e; }
+.home-life-entry p { grid-area: text; margin: 0; line-height: 1.75; font-size: 15px; color: #50483e; text-wrap: pretty; }
+.home-life-action {
+  grid-area: action;
+  min-height: 46px;
+  padding: 10px 18px;
+  border-radius: 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: #17263c;
+  color: #fff;
+  font-weight: 650;
+  font-size: 15px;
+  white-space: nowrap;
+}
+.home-life-entry:hover .home-life-action, .home-life-entry:focus-visible .home-life-action { background: #973618; }
+@media (max-width: 740px) {
+  .home-life-entry {
+    grid-template-columns: 44px minmax(0,1fr);
+    grid-template-areas: "mark title" "text text" "action action";
+    gap: 13px;
+    padding: 20px;
+  }
+  .home-life-mark { width: 44px; height: 44px; }
+  .home-life-entry h3 { font-size: 20px; }
+  .home-life-copy { display: grid; }
+  .home-life-copy span { font-size: 13px; }
 }

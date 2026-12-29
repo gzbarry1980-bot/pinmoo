@@ -725,3 +725,55 @@ body:has(.studio-hero) .problem-path-section { padding-top:32px; }
 #insightResults>div{min-width:0}
 #insightResults>div>.insight-card{height:100%}
 @media(max-width:767px){.home-advisor{grid-template-columns:1fr;gap:20px}.home-advisor h2{font-size:24px}.service-capabilities-three{grid-template-columns:1fr}}
+
+/* Customer decision guides share the service hero, cases and FAQ components. */
+.advisor-actions { display:flex; align-items:center; flex-wrap:wrap; gap:8px 24px; margin-top:22px; }
+.advisor-actions a:not(.btn) { display:inline-flex; min-height:44px; align-items:center; font-weight:600; color:#116a60; text-decoration:underline; text-underline-offset:5px; }
+.page-hero .advisor-actions a:not(.btn) { color:white; }
+.advisor-layout { display:grid; grid-template-columns:minmax(0, 2fr) minmax(300px, 1fr); gap:7%; align-items:start; }
+.advisor-layout p { font-size:16px; line-height:1.9; color:#434e54; margin:10px 0; }
+.advisor-method h2,.advisory-guide + .faq-section h2 { font-size:30px; line-height:1.4; }
+.advisor-layout .advisor-opening { font-size:18px; margin:18px 0 28px; }
+.advisor-layout h2,.advisor-layout h3 { margin:0; }
+.advisor-layout h3,.advisor-contact h2 { font-size:21px; line-height:1.5; }
+.advisor-layout ul,.advisor-layout ol { list-style:none; padding:0; margin:0; }
+.advisor-layout .text-link { display:inline-flex; align-items:center; min-height:44px; line-height:1.6; }
+.advisor-steps li { border-top:1px solid #d2dddb; padding:24px 0 16px; display:grid; grid-template-columns:52px 1fr; }
+.advisor-steps li>span { color:#ae302b; font-size:21px; font-weight:600; line-height:1.5; }
+.advisor-steps p,.advisor-example p { margin-bottom:0; }
+.advisor-example { border-left:3px solid #167a6e; padding:6px 0 0 24px; margin:20px 0 48px; }
+.advisor-layout .advisor-deliverables { margin:22px 0 28px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.advisor-deliverables li { display:flex; gap:10px; align-items:baseline; }
+.advisor-deliverables svg { flex:none; align-self:flex-start; margin-top:4px; color:#11746a; }
+.advisor-material { background:#f2f7f6; padding:24px; }
+.advisor-material .advisor-actions { margin-top:4px; }
+.advisor-contact { padding-left:32px; border-left:1px solid #d2dddb; }
+.advisor-profile { display:flex; align-items:center; gap:16px; margin-bottom:26px; font-size:14px; color:#14665f; }
+.advisor-profile strong { display:block; color:#18262c; font-size:18px; margin-bottom:4px; }
+.advisor-profile img { object-fit:cover; border-radius:50%; }
+.advisor-contact .advisor-office { font-size:15px; margin:20px 0 4px; }
+.advisor-contact nav { border-top:1px solid #d2dddb; margin-top:22px; padding-top:22px; }
+.advisor-contact nav h3 { margin:0 0 10px; }
+.advisor-contact li { margin-bottom:5px; }
+.advisor-credit { font-size:14px; line-height:1.75; color:#546068; margin:24px 0 0; }
+#mufeng { scroll-margin-top:112px; }
+.advisor-reading-links { display:flex; flex-wrap:wrap; gap:0 24px; margin-top:10px; }
+.advisor-reading-links a { display:inline-flex; align-items:center; min-height:44px; color:#14665f; font-weight:600; }
+.advisor-reading-links a:hover { text-decoration:underline; text-underline-offset:4px; }
+.practical-resource-grid .practical-resource-card:last-child:nth-child(odd) { grid-column:1 / -1; }
+@media (max-width:920px) {
+  .advisor-layout { grid-template-columns:1fr; gap:36px; }
+  .advisor-contact { border-left:none; border-top:1px solid #d2dddb; padding:28px 0 0; }
+  .advisor-profile { margin-bottom:20px; }
+}
+@media (max-width:600px) {
+  .advisor-method h2,.advisory-guide + .faq-section h2 { font-size:24px; }
+  .advisor-layout .advisor-opening { font-size:16px; }
+  .advisor-layout h3,.advisor-contact h2 { font-size:19px; }
+  .advisor-actions { gap:6px 16px; }
+  .advisor-steps li { grid-template-columns:36px 1fr; }
+  .advisor-steps li>span { font-size:18px; }
+  .advisor-example { padding-left:15px; margin-bottom:32px; }
+  .advisor-layout .advisor-deliverables { grid-template-columns:1fr; gap:10px; }
+  .advisor-material { padding:18px; }
+}

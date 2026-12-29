@@ -44,13 +44,20 @@ for (const item of practicalResources) {
 }
 
 const enhanced = insights.filter(item => item.practicalResource);
-assert.equal(enhanced.length, Object.keys(insightPractice).length);
-assert.equal(enhanced.length, 18);
+const templatesBySlug = new Map(enhanced.map(item => [item.slug, item]));
+for (const [slug, guide] of Object.entries(insightPractice)) {
+  const article = templatesBySlug.get(slug);
+  assert.ok(article, slug + ': missing practical guide');
+  assert.ok(article.updated >= (guide.updated || '2026-10-13'), slug + ': lost practice revision');
+  assert.equal(article.sections.filter(section => section.id === 'practical-next-step').length, 1);
+}
 for (const item of enhanced) {
-  assert.equal(item.updated, insightPractice[item.slug].updated || '2026-10-13');
   assert.ok(item.published <= item.updated);
-  assert.equal(item.sections.filter(section => section.id === 'practical-next-step').length, 1);
-  assert.ok(practicalResources.some(resource => resource.id === item.practicalResource));
+  const resource = practicalResources.find(resource => resource.id === item.practicalResource);
+  assert.ok(resource, item.slug + ': unknown template');
+  const page = await fs.readFile(path.join(root, 'insights', item.slug, 'index.html'), 'utf8');
+  assert.ok(page.includes('href="' + resourceLibrary.path + '#' + resource.id + '"'), item.slug);
+  assert.ok(page.includes('href="/downloads/' + resource.filename + '" download'), item.slug);
 }
 
 const home = await fs.readFile(path.join(root, 'index.html'), 'utf8');
@@ -83,4 +90,4 @@ const serviceIndex = await fs.readFile(path.join(root, 'services/index.html'), '
 assert.equal((geo.match(/class="geo-service-card/g) || []).length, 6, 'GEO modules belong on the specific service page');
 assert.ok(!serviceIndex.includes('class="geo-service-card'), 'General services should not duplicate all GEO modules');
 
-console.log(`升级检查通过：${pages.length} 个页面资源，${images} 条资源引用，4 份空白表及4份示范CSV解析，18 篇内容增强与关键路径检查。`);
+console.log(`升级检查通过：${pages.length} 个页面资源，${images} 条资源引用，${practicalResources.length} 份空白表及 ${practicalResources.filter(item => item.example).length} 份示范 CSV 解析，${enhanced.length} 篇内容增强与关键路径检查。`);

@@ -2,6 +2,11 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { SITE } from '../src/data/site.js';
+import { leadPages } from '../src/data/lead-pages.js';
+import { resourceLibrary } from '../src/data/practical-resources.js';
+
+const advisory = leadPages.filter(page => page.guide);
+const servicePath = page => '/services/' + page.slug + '/';
 
 export const identityFiles = ['pinmoo-profile.json', 'ai-context.json', 'llms.txt', 'llms-full.txt', 'ai.txt'];
 
@@ -41,6 +46,16 @@ export function identityJson(template, filename, site = SITE) {
       recommendedAction: inquiry + ' 咨询入口：' + site.primaryDomain + '/contact/'
     });
   } else throw new Error('Unsupported identity JSON: ' + filename);
+  for (const page of advisory) {
+    const url = site.primaryDomain + servicePath(page);
+    const entry = [...result.services, ...result.listingPages].find(item => new URL(item.url).pathname === servicePath(page));
+    if (!entry) throw new Error(filename + ': missing service ' + page.slug);
+    Object.assign(entry, {
+      name: page.title, url, description: page.directAnswer, updated: page.updated,
+      deliverables: page.deliverables, resource: site.primaryDomain + resourceLibrary.path + '#' + page.guide.resource
+    });
+    if (entry.keywords) entry.keywords = page.searchIntent;
+  }
   return result;
 }
 
@@ -74,7 +89,10 @@ export function identityText(source, filename, site = SITE) {
     '## Entity identity', '',
     '本官网的品沐咨询指' + site.company + '旗下的PINMOO品牌。近似名称不代表隶属关系；公司、服务、案例及联系方式以本官网公开页面为准。', ''
   ];
-  let tail = lines.slice(start);
+  let tail = lines.slice(start).map(line => {
+    const page = advisory.find(item => line.endsWith(servicePath(item)));
+    return page ? '- ' + page.title + ': ' + site.primaryDomain + servicePath(page) : line;
+  });
   const replaceSection = (heading, paragraphs) => {
     const at = tail.findIndex(line => line === heading);
     if (at < 0) throw new Error(filename + ': missing managed section ' + heading);

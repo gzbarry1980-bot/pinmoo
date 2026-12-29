@@ -294,6 +294,15 @@ function initReportTabs() {
   select(0);
 }
 
+function normalizeInsightQuery(value) {
+  return value.normalize('NFKC').toLowerCase()
+    .replace(/电商(?:咨询|运营|增长)顾问/g, '电商顾问')
+    .replace(/电商运营陪跑/g, '电商陪跑')
+    .replace(/(?:如何|怎样)/g, '怎么')
+    .replace(/(?:怎么收费|多少钱|费用|报价)/g, '收费')
+    .replace(/[?？]/g, '');
+}
+
 function initPaginatedInsightSearch() {
   const input = document.getElementById('insightSearch');
   const grid = document.getElementById('insightResults');
@@ -314,17 +323,27 @@ function initPaginatedInsightSearch() {
     location.replace(target.href);
     return;
   }
+  // Index once; only clone matched cards so typing does not rebuild the whole library.
+  const entries = [...template.content.children]
+    .filter(card => grid.dataset.topic === 'all' || card.dataset.searchTopic === grid.dataset.topic)
+    .map(card => ({
+      card,
+      title: normalizeInsightQuery(card.querySelector('h3').textContent),
+      text: normalizeInsightQuery(card.textContent + ' ' + (card.dataset.terms || ''))
+    }));
   const update = () => {
-    const words = input.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+    const words = normalizeInsightQuery(input.value).trim().split(/\s+/).filter(Boolean);
     let count = 0;
     if (words.length) {
-      const fragment = template.content.cloneNode(true);
-      for (const wrapper of [...fragment.children]) {
-        const matches = (grid.dataset.topic === 'all' || wrapper.dataset.searchTopic === grid.dataset.topic) && words.every(word => wrapper.textContent.toLocaleLowerCase().includes(word));
-        if (!matches) wrapper.remove();
-        else { wrapper.querySelector('.reveal')?.classList.remove('reveal'); count++; }
-      }
-      grid.replaceChildren(fragment);
+      const found = entries.filter(entry => words.every(word => entry.text.includes(word)));
+      const leading = title => words.every(word => title.includes(word)) ? title.length : Number.MAX_SAFE_INTEGER;
+      found.sort((a, b) => leading(a.title) - leading(b.title));
+      count = found.length;
+      grid.replaceChildren(...found.map(({card}) => {
+        const copy = card.cloneNode(true);
+        copy.querySelector('.reveal')?.classList.remove('reveal');
+        return copy;
+      }));
       output.textContent = count + ' 篇匹配文章';
     } else {
       grid.innerHTML = initial;

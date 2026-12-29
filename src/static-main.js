@@ -533,7 +533,49 @@ function relatedCasesForLead(page) {
   return picked.slice(0, 3);
 }
 
+function AdvisoryPage(page) {
+  const { guide } = page;
+  const resource = resourceForId(guide.resource);
+  const examples = guide.cases.map(slug => CaseCard(getCaseBySlug(slug))).join('');
+  const [exampleTitle, exampleBody, exampleLink, exampleUrl] = guide.example;
+  const steps = guide.steps.map(([title, text, label, href], i) =>
+    `<li><span aria-hidden="true">0${i + 1}</span><div><h3>${title}</h3><p>${text}</p><a class="text-link" href="${href}">${label} ↗</a></div></li>`).join('');
+  const questions = page.faq.map(({ q, a }) =>
+    `<details class="customer-faq"><summary>${q}</summary><p>${a}</p></details>`).join('');
+  const links = guide.reading.map(([label, href]) =>
+    `<li><a class="text-link" href="${href}">${label} ↗</a></li>`).join('');
+  const consultation = '<a class="btn btn-primary" href="/contact/" data-open-wechat data-event="consult_open" data-placement="body">微信咨询顾问 ' + icon('ArrowRight', 17) + '</a>';
+  return PageHero(page.title, page.subtitle, false,
+    `<div class="advisor-actions">${consultation}<a href="/diagnosis/${guide.tool[1]}/">${guide.tool[0]} ↗</a></div>`) +
+    `<section class="section advisory-guide"><div class="container advisor-layout">
+      <div class="advisor-method">
+        <h2>${guide.heading}</h2><p class="advisor-opening">${page.directAnswer}</p>
+        <ol class="advisor-steps">${steps}</ol>
+        <div class="advisor-example"><h3>${exampleTitle}</h3><p>${exampleBody}</p><a class="text-link" href="${exampleUrl}">${exampleLink} ↗</a></div>
+        <h2>合作前，先约定交付物</h2>
+        <ul class="advisor-deliverables">${page.deliverables.map(item => '<li>' + icon('CheckCircle2', 19) + item + '</li>').join('')}</ul>
+        <div class="advisor-material"><h3>${resource.title}</h3><p>${resource.description}</p>
+          <div class="advisor-actions"><a href="/downloads/${resource.filename}" download data-event="resource_download">下载空白表 ↓</a><a href="${resourceLibrary.path}#${resource.id}">查看填写示例 ↗</a></div>
+        </div>
+      </div>
+      <aside class="advisor-contact" aria-label="咨询与准备">
+        <a class="advisor-profile" href="/about/#mufeng"><img src="/assets/mufeng-profile.jpg" width="72" height="72" alt="${SITE.principal.name}"><span><strong>${SITE.principal.name}（${SITE.principal.aliases[0]}）</strong>${SITE.principal.title} ↗</span></a>
+        <h2>第一次聊，准备什么？</h2><p>${page.proof}</p>
+        <p class="advisor-office">${SITE.company}<br>${SITE.address}<br>微信 / 手机：<a href="tel:${SITE.phone}">${SITE.phoneDisplay}</a></p>
+        <a class="text-link" href="/contact/">联系与预约面谈 ↗</a>
+        <nav aria-label="相关经营问题"><h3>接着看</h3><ul>${links}</ul></nav>
+      </aside>
+    </div></section>
+    <section class="section faq-section"><div class="container narrow-container"><h2>签约前常问的问题</h2><div class="customer-faq-list">${questions}</div>
+      <p class="advisor-credit">品沐咨询整理，AI 辅助撰写 · 更新于 <time datetime="${page.updated}">${page.updated}</time>。服务范围与费用以双方约定为准。</p>
+    </div></section>
+    <section class="section cases-preview"><div class="container">${SectionIntro('相关项目经验', '按问题看顾问做了什么，以及团队怎样跟进。')}<div class="home-case-grid">${examples}</div>
+      <div class="center-actions">${consultation}</div>
+    </div></section>`;
+}
+
 function LandingPage(page) {
+  if (page.guide) return AdvisoryPage(page);
   const intent = page.searchIntent.map(function(item) { return '<span>' + item + '</span>'; }).join('');
   const pain = page.painPoints.map(li).join('');
   const diagnosis = page.diagnosis.map(li).join('');

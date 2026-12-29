@@ -54,6 +54,7 @@ export const NAV_ITEMS = [
   { label: '服务介绍', href: '/services/', match: '/services' },
   { label: '案例展示', href: '/cases/', match: '/cases' },
   { label: '经营洞察', href: '/insights/', match: '/insights', zhOnly: true },
+  { label: 'AI经营诊断', href: '/diagnosis/', match: '/diagnosis', zhOnly: true },
   { label: '关于品沐', href: '/about/', match: '/about' },
   { label: '联系我们', href: '/contact/', match: '/contact' }
 ];
