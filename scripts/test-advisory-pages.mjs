@@ -30,6 +30,15 @@ test('local advisor is reachable from entry pages and every advertised service i
   assert.ok((await readPage('/about/')).body.includes('id="mufeng"'));
 });
 
+test('the visible product services link to the same womenswear case as the refund guide', async () => {
+  const path = '/cases/womenswear-refund-optimization/';
+  const { body } = await readPage('/services/');
+  const card = body.split('</article>').find(block => block.includes('href="#service-family-2"'));
+  assert.ok(card?.includes('href="' + path + '">') && card.includes('女装退款'), 'missing visible case link');
+  assert.ok((await readPage('/services/tmall-refund-rate-analysis/')).body.includes('href="' + path + '"'));
+  assert.ok((await readPage(path)).body.includes('高客单女装'));
+});
+
 test('advisory scope, public answers and identity files agree with visible HTML', async () => {
   const sitemap = await files('/sitemap.xml');
   for (const page of pages) {

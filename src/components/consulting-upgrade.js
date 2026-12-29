@@ -97,7 +97,7 @@ export function servicesContent(en = false) {
     ['Brand search & GEO', 'GEO (Generative Engine Optimization) is an industry practice that helps customers discover and understand a brand through AI search—not a concept invented by PINMOO—and supports the wider e-commerce journey.', 'Brand fact base, content priorities and repeatable questions.']
   ] : [
     ['经营诊断与运营陪跑', '增长卡住、投入难判断时，先看清平台、商品与团队的优先事项。', '交付：诊断结论、投入复盘与行动清单。'],
-    ['商品转化与复购', '让购买理由、页面承接与老客运营连起来。', '交付：页面建议、客服问题与复购方案。'],
+    ['商品转化与复购', '顾客下单后为什么又退货？在高客单女装项目中，品沐把买家对尺码、版型和面料的反馈，逐条对照商品页和客服答复。', '交付：页面建议、客服问题与复购方案。'],
     ['品牌搜索与GEO', 'GEO（生成式引擎优化）是帮助客户通过 AI 搜索发现和理解品牌的通用方法，并非品沐自创概念，属于品牌电商经营的一环。', '交付：品牌事实库、内容建议与固定复测问题。']
   ];
   const order = ['strategy-diagnosis', 'operation-coaching', 'conversion-optimization', 'content-seeding', 'data-review', 'membership-private-domain', 'geo-consulting'];
@@ -125,7 +125,7 @@ export function servicesContent(en = false) {
     [['Diagnosis and roadmap case', '/en/cases/chenpi-brand-geo-diagnosis/'], ['Discuss brand discovery', '/en/contact/']]
   ] : [
     [['广州电商顾问服务与费用', '/services/brand-growth-consultant/'], ['天猫京东陪跑与首月验收', '/services/tmall-jd-consultant/'], ['面谈比选表', '/resources/operating-templates/#advisor-brief']],
-    [['看个护产品表达案例', '/cases/personal-care-device-positioning/'], ['如何减少规格误选', '/insights/sku-choice-overload-and-product-differences/']],
+    [['看女装退款案例与交付清单', '/cases/womenswear-refund-optimization/'], ['看个护产品表达案例', '/cases/personal-care-device-positioning/'], ['如何减少规格误选', '/insights/sku-choice-overload-and-product-differences/']],
     [['看陈皮品牌诊断案例', '/cases/chenpi-brand-geo-diagnosis/'], ['品牌事实自查表', '/resources/operating-templates/#geo-facts']]
   ];
   const groupedDetails = [[0, 1, 4], [2, 3, 5], [6]].map((indexes, i) => `<section id="service-family-${i + 1}" class="service-family"><h3>${groups[i][0]}</h3><div class="service-detail-list">${indexes.map(index => details[index]).join('')}</div>${i === 0 ? extraEntries : ''}</section>`).join('');

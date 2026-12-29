@@ -62,7 +62,7 @@ export const routeMeta = [
     title: '品牌电商增长咨询服务｜战略诊断、运营陪跑与GEO｜品沐咨询',
     description: '品沐咨询提供电商战略诊断、平台运营陪跑、商品与页面优化、内容种草、投放数据复盘、会员私域、AI工具与GEO服务，明确工作范围与交付成果。',
     name: '服务介绍',
-    updated: '2026-12-24',
+    updated: '2026-12-29',
     priority: '0.9',
     changefreq: 'monthly'
   },
